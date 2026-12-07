@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3-1.7B", "m1a": "Qwen/Qwen3-1.7B-FP8", "format": "fp4a8", "rotation": "haar_gptq_full", "seed": 1000, "weights": "gptq", "cal": "1024x8192", "ppl": 18.375069783736393, "kl": 0.1820970077775546, "kl_a16": 0.16176184853170344, "seconds": 125, "job": "2220"}

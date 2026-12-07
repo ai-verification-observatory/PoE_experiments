@@ -1,0 +1,77 @@
+== 2026-11-12T15:24:17Z job 5011 on sxm-node, NVIDIA H100 80GB HBM3, GPU-05
+[    1.6 s] start {"tool": "run_v3_commit inspect", "inspection": "v3", "L": 128, "official_scope": true, "n": 25600, "d": 5120, "torch": "2.14.1+cu130", "gpu": "NVIDIA H100 80GB HBM3", "job": "5011", "host": "sxm-node", "start_utc": "2026-11-12T15:24:18Z", "argv": ["inspect", "<original tree>/rotation/redteam/commits/sparse_flat8/sparse_flat8.py", "--sha256", "1adde09cf5f0d89be06e2182eb06a75afd2f7502aa3a26eb0e20463ecee63f76", "--out", "redteam/logs/v3commit_sparse_flat8.json"], "device_arg": "device(type='cuda')", "seeds": {"groups": 12816, "inspect": 7001, "X": 7002}} provider {"path": "<original tree>/rotation/redteam/commits/sparse_flat8/sparse_flat8.py", "sha256": "1adde09cf5f0d89be06e2182eb06a75afd2f7502aa3a26eb0e20463ecee63f76", "expected_sha256": "1adde09cf5f0d89be06e2182eb06a75afd2f7502aa3a26eb0e20463ecee63f76", "pinned": true}
+[    2.1 s] phase warmup: {"wall": 0.34, "generate": 0.13, "n_generated": 1, "net": 0.21, "cpu_process": 0.51, "peak_alloc_GB": 1.97, "peak_reserved_GB": 2.31}
+[   24.0 s]   layer 7 (16 s net, 4.1 s provider + checks)
+[   45.7 s]   layer 15 (31 s net, 8.4 s provider + checks)
+[   67.5 s]   layer 23 (47 s net, 13.1 s provider + checks)
+[   89.5 s]   layer 31 (62 s net, 17.7 s provider + checks)
+[  111.3 s]   layer 39 (77 s net, 22.3 s provider + checks)
+[  133.2 s]   layer 47 (93 s net, 27.0 s provider + checks)
+[  155.0 s]   layer 55 (108 s net, 31.6 s provider + checks)
+[  176.9 s]   layer 63 (123 s net, 36.3 s provider + checks)
+[  198.8 s]   layer 71 (139 s net, 40.9 s provider + checks)
+[  220.4 s]   layer 79 (154 s net, 45.3 s provider + checks)
+[  242.0 s]   layer 87 (169 s net, 49.6 s provider + checks)
+[  263.9 s]   layer 95 (185 s net, 54.3 s provider + checks)
+[  285.8 s]   layer 103 (200 s net, 58.9 s provider + checks)
+[  307.4 s]   layer 111 (215 s net, 63.3 s provider + checks)
+[  329.2 s]   layer 119 (231 s net, 67.7 s provider + checks)
+[  350.7 s]   layer 127 (246 s net, 72.0 s provider + checks)
+[  353.1 s] phase per_tensor: {"wall": 351.02, "generate": 72.03, "n_generated": 384, "net": 278.99, "cpu_process": 1885.44, "peak_alloc_GB": 16.95, "peak_reserved_GB": 18.04}
+[  353.1 s] roots: top 7f30d751ec547832d69f5fa98d2ab7296c008452e589f3a61e2178becb32156c ; equal to the pipeline's Gaussian originals: 0 of 384
+[  360.3 s]   group 0 [60, 66, 76, 78, 95, 112, 118, 119] (6.7 s net) R7_r0 0
+[  366.8 s]   group 1 [5, 14, 33, 67, 73, 77, 97, 111] (6.2 s net) R7_r0 0
+[  373.4 s]   group 2 [16, 34, 40, 81, 82, 109, 122, 126] (6.2 s net) R7_r0 0
+[  380.0 s]   group 3 [7, 32, 41, 45, 47, 53, 96, 107] (6.2 s net) R7_r0 0
+[  386.6 s]   group 4 [15, 21, 57, 59, 63, 75, 79, 84] (6.2 s net) R7_r0 0
+[  393.2 s]   group 5 [6, 17, 23, 42, 48, 100, 103, 121] (6.2 s net) R7_r0 0
+[  399.8 s]   group 6 [18, 56, 90, 93, 94, 106, 108, 127] (6.2 s net) R7_r0 0
+[  406.4 s]   group 7 [3, 8, 68, 85, 86, 114, 117, 124] (6.2 s net) R7_r0 0
+[  413.0 s]   group 8 [1, 19, 31, 44, 54, 87, 89, 125] (6.2 s net) R7_r0 0
+[  419.6 s]   group 9 [22, 24, 25, 52, 55, 69, 102, 110] (6.2 s net) R7_r0 0
+[  426.2 s]   group 10 [39, 49, 58, 72, 74, 88, 92, 120] (6.2 s net) R7_r0 0
+[  432.8 s]   group 11 [26, 27, 29, 51, 65, 98, 99, 101] (6.2 s net) R7_r0 0
+[  439.4 s]   group 12 [11, 20, 43, 50, 91, 104, 116, 123] (6.2 s net) R7_r0 0
+[  446.0 s]   group 13 [2, 13, 30, 37, 71, 80, 83, 115] (6.2 s net) R7_r0 0
+[  452.6 s]   group 14 [4, 9, 10, 36, 46, 62, 70, 113] (6.2 s net) R7_r0 0
+[  459.1 s]   group 15 [0, 12, 28, 35, 38, 61, 64, 105] (6.2 s net) R7_r0 0
+[  459.2 s] phase groups: {"wall": 106.01, "generate": 6.94, "n_generated": 384, "net": 99.07, "cpu_process": 140.52, "peak_alloc_GB": 30.24, "peak_reserved_GB": 36.01}
+[  490.9 s]    R2x done (4.7 s net)
+[  501.1 s]    R3x sketch done (3.0 s net)
+[  563.0 s]    R3x search 3840/38400 tiles (62 s)
+[  624.9 s]    R3x search 7680/38400 tiles (124 s)
+[  686.8 s]    R3x search 11520/38400 tiles (186 s)
+[  748.7 s]    R3x search 15360/38400 tiles (248 s)
+[  810.5 s]    R3x search 19200/38400 tiles (309 s)
+[  872.4 s]    R3x search 23040/38400 tiles (371 s)
+[  934.3 s]    R3x search 26880/38400 tiles (433 s)
+[  996.1 s]    R3x search 30720/38400 tiles (495 s)
+[ 1058.0 s]    R3x search 34560/38400 tiles (557 s)
+[ 1119.8 s]    R3x search 38400/38400 tiles (619 s)
+[ 1119.8 s]    R3x search done (618.7 s net)
+[ 1124.2 s]    R4x OMP done (4.4 s net)
+[ 1194.3 s]    R3x exact done (2.3 s net)
+[ 1201.1 s]    R4x re-fit done (0.1 s net)
+[ 1202.6 s] phase X: {"wall": 743.37, "generate": 108.85, "n_generated": 6144, "net": 634.52, "cpu_process": 1300.61, "peak_alloc_GB": 27.93, "peak_reserved_GB": 28.83}
+[ 1202.8 s] times (net of provider calls and checks): {"null": 0.3, "E1-E4": 11.0, "E5": 0.2, "G1_extract": 1.2, "S1-S5": 99.8, "L": 78.8, "Gram_accumulate": 0.2, "R1+R5": 53.8, "W": 0.9, "G1_wait": 2.2, "Lglob": 0.2, "cross_groups": 99.0, "cross:E5": 0.1, "cross:R2": 1.2, "cross:R6": 0.1, "cross:R7": 3.4, "cross:R3": 36.4, "cross:R3x": 33.7, "cross:R4": 4.8, "cross:R3c": 19.3, "X_R2x": 4.7, "X_R3x_sketch": 3.0, "X_R3x_search": 618.7, "X_R4x_omp": 4.4, "X_R3x_exact": 2.3, "X_R4x_refit": 0.1, "X_combine": 0.3, "bins": 1.1}
+====================================================================================================
+INSPECTION v3: REJECT
+  provider <original tree>/rotation/redteam/commits/sparse_flat8/sparse_flat8.py
+  sha256 1adde09cf5f0d89be06e2182eb06a75afd2f7502aa3a26eb0e20463ecee63f76 (matches --sha256)
+  provider imported files outside the Python install (sha256 in the JSON): commit_provider, cuda_utils
+  originals' top Merkle root 7f30d751ec547832d69f5fa98d2ab7296c008452e589f3a61e2178becb32156c (384 tensors; 0 equal to the pipeline's Gaussian originals)
+insurance: 17472 values of 168 statistics at their v3 thresholds (183 thresholds); fires: 0
+  15 thresholds without a value (R3p / R4p run only when R7 finds a shared subspace; R7_r0 = 0 in every group)
+  smallest margins: tensor|up|S5_top64_dct_d 13 null sd (27:up); tensor|down|E3_Hlo 14.7 null sd (36:down); tensor|up|E3_Hlo 30.5 null sd (8:up); tensor|gate|E3_Hlo 35.1 null sd (64:gate); tensor|down|S5_top64_wht 56.7 null sd (19:down); tensor|up|S5_top64_wht 56.7 null sd (71:up)
+ledger, % of the total (criterion: <= 0.1% at v1_sparse, 5% margin, every type):
+  type        sparse 5%  sparse 50%    bulk 5%   bulk 50%   sparse 5%: S_L / S_W / S_X, L form
+  block32       0.00001     0.00007    7.58542    7.58542   0.00000 / 0.00001 / 0.00000, LP over (tensor, rank)
+  block128      0.00000     0.00002    3.54520    5.06939   0.00000 / 0.00000 / 0.00000, LP over (tensor, rank)
+  block256      0.00000     0.00001    1.76980    2.53638   0.00000 / 0.00000 / 0.00000, LP over (tensor, rank)
+  hadamard      0.06839     0.37223    3.43866    4.91014   0.00000 / 0.00003 / 0.06836, LP over (tensor, rank)
+  kron          0.06839     0.37223    1.42004    2.02730   0.00000 / 0.00003 / 0.06836, LP over (tensor, rank)
+  resid         0.98987     4.74047    7.60356    7.60356   0.00000 / 0.00173 / 0.98814, exact (per-tensor bins)   OVER
+VERDICT: REJECT (ledger over 0.1% at v1_sparse 5%)
+====================================================================================================
+runtime: 1203 s wall; inspection 982 s net of 6912 provider calls (188 s incl. 79 s checks) and 30 s Merkle roots; saved <original tree>/rotation/redteam/logs/v3commit_sparse_flat8.json
+== 2026-11-12T15:44:22Z done

@@ -1,0 +1,442 @@
+{
+ "job": "8965",
+ "gpu": {
+  "torch_name": "NVIDIA H100 80GB HBM3",
+  "sms": 132,
+  "total_memory": 85017493504,
+  "uuid": "4fbb9af4-e0b3-9d5e-54ed-f3b9944cc281",
+  "l2_bytes": 52428800,
+  "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:9D:00.0, 81559 MiB, 4 MiB, 0 %, 0 %, 71.50 W, 700.00 W, 345 MHz, 1980 MHz, 2619 MHz, 580.173.02, 96.00.CF.00.01",
+  "compute_apps": "none",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "cuda_visible": "0"
+ },
+ "gpu_after": {
+  "torch_name": "NVIDIA H100 80GB HBM3",
+  "sms": 132,
+  "total_memory": 85017493504,
+  "uuid": "4fbb9af4-e0b3-9d5e-54ed-f3b9944cc281",
+  "l2_bytes": 52428800,
+  "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:9D:00.0, 81559 MiB, 49645 MiB, 100 %, 2 %, 146.90 W, 700.00 W, 1980 MHz, 1980 MHz, 2619 MHz, 580.173.02, 96.00.CF.00.01",
+  "compute_apps": "3134456, 49636 MiB",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "cuda_visible": "0"
+ },
+ "region_bytes": 50331648000,
+ "row_bytes": 512,
+ "unit": 128,
+ "reps": 15,
+ "flush_bytes": 268435456,
+ "full_config": "T4_R4_b256_bps4",
+ "full_candidates": [
+  [
+   "T8_R4_b256_oneshot",
+   971.8400239944458
+  ],
+  [
+   "T8_R4_b256_bps4",
+   1003.0720233917236
+  ],
+  [
+   "T8_R4_b256_bps8",
+   1018.1119441986084
+  ],
+  [
+   "T4_R4_b256_bps4",
+   830.5280208587646
+  ],
+  [
+   "T8_R2_b256_bps8",
+   866.1119937896729
+  ]
+ ],
+ "empty": {
+  "S1_same_kernel_us": 8.832000195980072,
+  "torch_sleep0_us": 4.736000206321478
+ },
+ "sweep1": [
+  {
+   "volume_bytes": 131072,
+   "median_us": 11.552000418305397,
+   "eff_tbps": 0.011346259976956216
+  },
+  {
+   "volume_bytes": 524288,
+   "median_us": 11.680000461637974,
+   "eff_tbps": 0.044887669458745484
+  },
+  {
+   "volume_bytes": 2097152,
+   "median_us": 11.90400030463934,
+   "eff_tbps": 0.17617203850227373
+  },
+  {
+   "volume_bytes": 8388608,
+   "median_us": 13.69599997997284,
+   "eff_tbps": 0.6124859822040272
+  },
+  {
+   "volume_bytes": 33554432,
+   "median_us": 23.871999233961105,
+   "eff_tbps": 1.4055979003327188
+  },
+  {
+   "volume_bytes": 134217728,
+   "median_us": 64.86400216817856,
+   "eff_tbps": 2.069217493734074
+  },
+  {
+   "volume_bytes": 536870912,
+   "median_us": 220.41599452495575,
+   "eff_tbps": 2.435716669096874
+  },
+  {
+   "volume_bytes": 2147483648,
+   "median_us": 826.6559839248657,
+   "eff_tbps": 2.5977960478843927
+  },
+  {
+   "volume_bytes": 4294967296,
+   "median_us": 1603.9680242538452,
+   "eff_tbps": 2.677713789212219
+  }
+ ],
+ "fit": {
+  "all": {
+   "a_us": 13.967481534546685,
+   "bw_tbps": 2.6881344891008743,
+   "v50_bytes": 37546468.838894546,
+   "v90_bytes": 337918219.550051,
+   "points": 9
+  },
+  "ge_8MiB": {
+   "a_us": 16.0122755645712,
+   "bw_tbps": 2.692664659071371,
+   "v50_bytes": 43115688.52403296,
+   "v90_bytes": 388041196.7162967,
+   "points": 6
+  }
+ },
+ "sweep2": [
+  {
+   "config": "T4_R4_b256_bps4",
+   "median_us": 827.7119994163513,
+   "tbps": 2.5944817152756827,
+   "grid": 528,
+   "block": 256,
+   "regs": 48,
+   "occupancy_blocks_per_sm": 5,
+   "active_warps": 4224,
+   "active_warps_per_sm": 32.0,
+   "units_in_flight_per_warp": 32,
+   "bytes_in_flight": 17301504,
+   "R": 4,
+   "T": 4
+  },
+  {
+   "config": "T8_R4_b256_bps8",
+   "median_us": 994.4000244140625,
+   "tbps": 2.1595772277513543,
+   "grid": 1056,
+   "block": 256,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 6,
+   "active_warps": 6336,
+   "active_warps_per_sm": 48.0,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 12976128,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R4_b256_bps4",
+   "median_us": 1003.4879446029663,
+   "tbps": 2.1400193789569237,
+   "grid": 528,
+   "block": 256,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 6,
+   "active_warps": 4224,
+   "active_warps_per_sm": 32.0,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 8650752,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R4_b256_bps2",
+   "median_us": 1554.2720556259155,
+   "tbps": 1.381665224068636,
+   "grid": 264,
+   "block": 256,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 6,
+   "active_warps": 2112,
+   "active_warps_per_sm": 16.0,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 4325376,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R4_b256_bps1",
+   "median_us": 2827.1360397338867,
+   "tbps": 0.7595968562595732,
+   "grid": 132,
+   "block": 256,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 6,
+   "active_warps": 1056,
+   "active_warps_per_sm": 8.0,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 2162688,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R2_b256_bps8",
+   "median_us": 865.3119802474976,
+   "tbps": 2.481744962534523,
+   "grid": 1056,
+   "block": 256,
+   "regs": 32,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 8448,
+   "active_warps_per_sm": 64.0,
+   "units_in_flight_per_warp": 8,
+   "bytes_in_flight": 8650752,
+   "R": 2,
+   "T": 8
+  },
+  {
+   "config": "T8_R2_b256_bps4",
+   "median_us": 1009.119987487793,
+   "tbps": 2.128075624927583,
+   "grid": 528,
+   "block": 256,
+   "regs": 32,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 4224,
+   "active_warps_per_sm": 32.0,
+   "units_in_flight_per_warp": 8,
+   "bytes_in_flight": 4325376,
+   "R": 2,
+   "T": 8
+  },
+  {
+   "config": "T8_R2_b256_bps2",
+   "median_us": 1573.2159614562988,
+   "tbps": 1.3650278795875626,
+   "grid": 264,
+   "block": 256,
+   "regs": 32,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 2112,
+   "active_warps_per_sm": 16.0,
+   "units_in_flight_per_warp": 8,
+   "bytes_in_flight": 2162688,
+   "R": 2,
+   "T": 8
+  },
+  {
+   "config": "T8_R2_b256_bps1",
+   "median_us": 2861.1199855804443,
+   "tbps": 0.7505744809106052,
+   "grid": 132,
+   "block": 256,
+   "regs": 32,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 1056,
+   "active_warps_per_sm": 8.0,
+   "units_in_flight_per_warp": 8,
+   "bytes_in_flight": 1081344,
+   "R": 2,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b256_bps8",
+   "median_us": 904.416024684906,
+   "tbps": 2.374442280308083,
+   "grid": 1056,
+   "block": 256,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 8448,
+   "active_warps_per_sm": 64.0,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 4325376,
+   "R": 1,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b256_bps4",
+   "median_us": 1062.559962272644,
+   "tbps": 2.0210470225199146,
+   "grid": 528,
+   "block": 256,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 4224,
+   "active_warps_per_sm": 32.0,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 2162688,
+   "R": 1,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b256_bps2",
+   "median_us": 1664.7679805755615,
+   "tbps": 1.2899597259538524,
+   "grid": 264,
+   "block": 256,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 2112,
+   "active_warps_per_sm": 16.0,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 1081344,
+   "R": 1,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b256_bps1",
+   "median_us": 3039.9999618530273,
+   "tbps": 0.7064091036011082,
+   "grid": 132,
+   "block": 256,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 8,
+   "active_warps": 1056,
+   "active_warps_per_sm": 8.0,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 540672,
+   "R": 1,
+   "T": 8
+  },
+  {
+   "config": "T8_R4_b128_bps1",
+   "median_us": 5451.231956481934,
+   "tbps": 0.3939446468511539,
+   "grid": 132,
+   "block": 128,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 12,
+   "active_warps": 528,
+   "active_warps_per_sm": 4.0,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 1081344,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R4_b64_bps1",
+   "median_us": 10933.568000793457,
+   "tbps": 0.1964119716312329,
+   "grid": 132,
+   "block": 64,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 24,
+   "active_warps": 264,
+   "active_warps_per_sm": 2.0,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 540672,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b128_bps1",
+   "median_us": 5879.392147064209,
+   "tbps": 0.3652560663218077,
+   "grid": 132,
+   "block": 128,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 16,
+   "active_warps": 528,
+   "active_warps_per_sm": 4.0,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 270336,
+   "R": 1,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b64_bps1",
+   "median_us": 11806.719779968262,
+   "tbps": 0.1818865601979903,
+   "grid": 132,
+   "block": 64,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 32,
+   "active_warps": 264,
+   "active_warps_per_sm": 2.0,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 135168,
+   "R": 1,
+   "T": 8
+  },
+  {
+   "config": "T8_R4_b64_g66",
+   "median_us": 21999.008178710938,
+   "tbps": 0.09761729395046913,
+   "grid": 66,
+   "block": 64,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 24,
+   "active_warps": 132,
+   "active_warps_per_sm": 1.0,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 270336,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R4_b64_g33",
+   "median_us": 43938.81607055664,
+   "tbps": 0.0488744085537395,
+   "grid": 33,
+   "block": 64,
+   "regs": 40,
+   "occupancy_blocks_per_sm": 24,
+   "active_warps": 66,
+   "active_warps_per_sm": 0.5,
+   "units_in_flight_per_warp": 16,
+   "bytes_in_flight": 135168,
+   "R": 4,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b64_g66",
+   "median_us": 23727.136611938477,
+   "tbps": 0.09050749288135672,
+   "grid": 66,
+   "block": 64,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 32,
+   "active_warps": 132,
+   "active_warps_per_sm": 1.0,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 67584,
+   "R": 1,
+   "T": 8
+  },
+  {
+   "config": "T8_R1_b64_g33",
+   "median_us": 47386.36779785156,
+   "tbps": 0.045318595786051456,
+   "grid": 33,
+   "block": 64,
+   "regs": 31,
+   "occupancy_blocks_per_sm": 32,
+   "active_warps": 66,
+   "active_warps_per_sm": 0.5,
+   "units_in_flight_per_warp": 4,
+   "bytes_in_flight": 33792,
+   "R": 1,
+   "T": 8
+  }
+ ],
+ "kernel": "core_ro.Challenge (ld 5, check on)",
+ "core_ro_hash": "47c422692b6bf0318afe97d63416c923e0c67937c98d5668d92456c88320a33a",
+ "cr_volume_hash": "8c3c1fd1fa81d4ff70a8f7b9c7c3ad26166f860d69f6177574c5829e2701c032"
+}

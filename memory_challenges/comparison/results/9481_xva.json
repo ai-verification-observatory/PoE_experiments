@@ -1,0 +1,449 @@
+{
+ "job": "9481",
+ "module": "cr_xva",
+ "module_hash": "79b4b5aea6d1aa51987bd1c697b4357db373ff110fee6ca80716abdfd43c6ac3",
+ "source_tag": "a475da8478",
+ "cr_chain_hash": "5f6bbcf5343c144e71c21ad551b018f7a99135e4b90a3ac945c8a670abb1ac7d",
+ "gpu": {
+  "torch_name": "NVIDIA H100 80GB HBM3",
+  "sms": 132,
+  "total_memory": 85017493504,
+  "uuid": "50b1db84-500f-6403-1d61-6ebfc4d68a2a",
+  "l2_bytes": 52428800,
+  "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:C3:00.0, 81559 MiB, 4 MiB, 0 %, 0 %, 71.66 W, 700.00 W, 840 MHz, 1980 MHz, 2619 MHz, 580.173.02",
+  "compute_apps": "none",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "cuda_visible": "0"
+ },
+ "gpu_after": {
+  "torch_name": "NVIDIA H100 80GB HBM3",
+  "sms": 132,
+  "total_memory": 85017493504,
+  "uuid": "50b1db84-500f-6403-1d61-6ebfc4d68a2a",
+  "l2_bytes": 52428800,
+  "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:C3:00.0, 81559 MiB, 48877 MiB, 100 %, 100 %, 552.14 W, 700.00 W, 1980 MHz, 1980 MHz, 2619 MHz, 580.173.02",
+  "compute_apps": "93650, 48868 MiB",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "cuda_visible": "0"
+ },
+ "region": "48,000 MiB finite E4M3 (cr_chain filler seed)",
+ "region_int64_sum": "0x32ffa5a6867dee10",
+ "reps": 21,
+ "flush_bytes": 268435456,
+ "points": [
+  {
+   "shape": "A",
+   "variant": "A2_chain",
+   "bytes": 5190451200,
+   "reps": 21,
+   "median_main_us": 1916.640043258667,
+   "median_hash_us": 2.848000032827258,
+   "median_total_us": 1919.5200433023274,
+   "min_total_us": 1913.2480330299586,
+   "max_total_us": 1933.18394664675,
+   "tbps_total": 2.7040359480020784,
+   "x_readonly": 1.0015026295906684,
+   "x_bulk": 1.1194781922578347,
+   "main_x_readonly": 1.0,
+   "verify": {
+    "ok": true,
+    "problems": [],
+    "nonce": 3369649080,
+    "s": 0.3,
+    "lanes_replayed": 12,
+    "addresses_checked": 115200
+   },
+   "info": {
+    "regs": 38,
+    "local_bytes": 0,
+    "ctas_per_sm": 6,
+    "grid": 528,
+    "smem": 0,
+    "resident_warps": 4224,
+    "coresident": true
+   },
+   "timed_nonces": [
+    981051985,
+    1536292430,
+    2161917263,
+    3573115888,
+    3406691355,
+    1324815613,
+    1796205163,
+    242402152,
+    118415460,
+    4026462786,
+    3758562898,
+    3177174843,
+    2343070300,
+    2769748958,
+    3330790580,
+    1732053544,
+    1733071798,
+    292158988,
+    3547099749,
+    1248377012,
+    4286508803
+   ],
+   "power": {
+    "power_w_energy": 629.4,
+    "power_w_nvml_median": 625.44,
+    "clock_mhz_median": 1980,
+    "clock_mhz_min": 1980,
+    "frac_sw_power_cap": 0.0,
+    "frac_hw_slowdown": 0.0,
+    "samples": 69,
+    "window_s": 1.439,
+    "launches": 781,
+    "us_per_launch_window": 1842.57
+   }
+  },
+  {
+   "shape": "A",
+   "variant": "A1_chase",
+   "bytes": 5190451200,
+   "reps": 21,
+   "median_main_us": 2302.9439449310303,
+   "median_hash_us": 2.848000032827258,
+   "median_total_us": 2305.887944996357,
+   "min_total_us": 2293.7279648613185,
+   "max_total_us": 2319.423952139914,
+   "tbps_total": 2.250955520741144,
+   "x_readonly": 1.203088682774201,
+   "x_bulk": 1.344810791229171,
+   "main_x_readonly": 1.2015526614040528,
+   "verify": {
+    "ok": true,
+    "problems": [],
+    "nonce": 3660017582,
+    "s": 0.1,
+    "chains_replayed": 12,
+    "probes_checked": 115200,
+    "replay_s": 0.1,
+    "last_timed": {
+     "ok": true,
+     "nonce": 1583904848,
+     "chains_replayed": 12,
+     "probes_checked": 115200,
+     "replay_s": 0.1
+    }
+   },
+   "info": {
+    "regs": 45,
+    "local_bytes": 0,
+    "smem": 16392,
+    "ctas_per_sm": 5,
+    "grid": 528,
+    "threads": 256,
+    "coresident": true,
+    "total_blocks": 12,
+    "nb": 11,
+    "granules": 750
+   },
+   "timed_nonces": [
+    1172870567,
+    3408656789,
+    3340787556,
+    423704337,
+    1236554757,
+    3076700293,
+    2464486704,
+    1847163786,
+    1848525987,
+    1644750069,
+    3132946258,
+    1618725559,
+    1682308762,
+    4209060838,
+    3333325632,
+    2159822949,
+    944211474,
+    250391406,
+    462718638,
+    120874947,
+    1583904848
+   ],
+   "power": {
+    "power_w_energy": 620.9,
+    "power_w_nvml_median": 636.158,
+    "clock_mhz_median": 1980,
+    "clock_mhz_min": 1980,
+    "frac_sw_power_cap": 0.0,
+    "frac_hw_slowdown": 0.0,
+    "samples": 65,
+    "window_s": 1.493,
+    "launches": 650,
+    "us_per_launch_window": 2297.25
+   }
+  },
+  {
+   "shape": "A",
+   "variant": "A3_nomix",
+   "bytes": 5190451200,
+   "reps": 21,
+   "median_main_us": 1960.5439901351929,
+   "median_hash_us": 28.704000636935234,
+   "median_total_us": 1989.472011104226,
+   "min_total_us": 1982.143985107541,
+   "max_total_us": 1997.2159937024117,
+   "tbps_total": 2.6089591464617383,
+   "x_readonly": 1.037999815407034,
+   "x_bulk": 1.1602746938275836,
+   "main_x_readonly": 1.0229067252512791,
+   "verify": {
+    "ok": true,
+    "problems": [],
+    "nonce": 1632408829,
+    "s": 0.9,
+    "fp_err": 2.802689092619271e-07,
+    "lanes_replayed": 12,
+    "addresses_checked": 115200,
+    "exact": {
+     "n": 1843200,
+     "diff_exact": 1790124,
+     "diff_rne": 1441553,
+     "zero": 0,
+     "bins": {
+      "-2": [
+       829,
+       764,
+       764
+      ],
+      "-1": [
+       1572,
+       1437,
+       1437
+      ],
+      "0": [
+       3186,
+       2891,
+       2891
+      ],
+      "1": [
+       6402,
+       5848,
+       5848
+      ],
+      "2": [
+       12969,
+       11792,
+       11792
+      ],
+      "3": [
+       25811,
+       23355,
+       23355
+      ],
+      "4": [
+       52074,
+       47276,
+       47276
+      ],
+      "5": [
+       102340,
+       94264,
+       86738
+      ],
+      "6": [
+       200907,
+       189125,
+       156781
+      ],
+      "7": [
+       373874,
+       360053,
+       272093
+      ],
+      "8": [
+       565383,
+       557352,
+       427414
+      ],
+      "9": [
+       436391,
+       434641,
+       354145
+      ],
+      "10": [
+       60522,
+       60466,
+       50184
+      ],
+      "-3": [
+       380,
+       341,
+       341
+      ],
+      "11": [
+       131,
+       131,
+       106
+      ],
+      "-5": [
+       110,
+       98,
+       98
+      ],
+      "-4": [
+       206,
+       188,
+       188
+      ],
+      "-6": [
+       47,
+       44,
+       44
+      ],
+      "-9": [
+       6,
+       6,
+       6
+      ],
+      "-7": [
+       35,
+       31,
+       31
+      ],
+      "-11": [
+       2,
+       2,
+       2
+      ],
+      "-13": [
+       2,
+       2,
+       2
+      ],
+      "-8": [
+       19,
+       16,
+       16
+      ],
+      "-10": [
+       1,
+       1,
+       1
+      ],
+      "-12": [
+       1,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "info": {
+    "regs": 50,
+    "local_bytes": 0,
+    "ctas_per_sm": 4,
+    "grid": 528,
+    "smem": 1024,
+    "resident_warps": 4224,
+    "coresident": true
+   },
+   "timed_nonces": [
+    1250466910,
+    651673494,
+    2378626961,
+    2887838109,
+    1071486551,
+    3973903599,
+    2253209316,
+    1337937409,
+    3202302289,
+    1817402036,
+    990326955,
+    3073051747,
+    1220333212,
+    2090732646,
+    3239566751,
+    4267201551,
+    1872600108,
+    1591497516,
+    311789268,
+    1825342965,
+    417565362
+   ],
+   "power": {
+    "power_w_energy": 678.6,
+    "power_w_nvml_median": 693.233,
+    "clock_mhz_median": 1950,
+    "clock_mhz_min": 1725,
+    "frac_sw_power_cap": 0.806,
+    "frac_hw_slowdown": 0.0,
+    "samples": 67,
+    "window_s": 1.474,
+    "launches": 753,
+    "us_per_launch_window": 1957.52
+   }
+  },
+  {
+   "shape": "A",
+   "variant": "bulk",
+   "bytes": 5190451200,
+   "reps": 21,
+   "median_main_us": 1711.7760181427002,
+   "median_hash_us": 2.848000032827258,
+   "median_total_us": 1714.6560393739492,
+   "min_total_us": 1707.9040040262043,
+   "max_total_us": 1724.5439519174397,
+   "tbps_total": 3.027109274869568,
+   "x_readonly": 0.8946155776118999,
+   "x_bulk": 1.0,
+   "main_x_readonly": 0.8931129369666839,
+   "verify": {
+    "ok": true,
+    "problems": [],
+    "nonce": 1109339522,
+    "s": 0.0,
+    "offset": 18515468288
+   },
+   "info": {
+    "regs": 32,
+    "local_bytes": 0,
+    "smem": 0,
+    "ctas_per_sm": 8,
+    "grid": 1056,
+    "threads": 256
+   },
+   "timed_nonces": [
+    3210539666,
+    1019344772,
+    1056493765,
+    3094018709,
+    3945631842,
+    3192317429,
+    336620413,
+    3749033090,
+    3152632152,
+    1087498677,
+    2612352736,
+    711011494,
+    3735428645,
+    396410372,
+    513319403,
+    1770718199,
+    2428112771,
+    3577994089,
+    2862126058,
+    1895989664,
+    3199748337
+   ],
+   "power": {
+    "power_w_energy": 548.4,
+    "power_w_nvml_median": 571.177,
+    "clock_mhz_median": 1980,
+    "clock_mhz_min": 1980,
+    "frac_sw_power_cap": 0.0,
+    "frac_hw_slowdown": 0.0,
+    "samples": 62,
+    "window_s": 1.473,
+    "launches": 874,
+    "us_per_launch_window": 1684.86
+   }
+  }
+ ],
+ "all_verified": true
+}

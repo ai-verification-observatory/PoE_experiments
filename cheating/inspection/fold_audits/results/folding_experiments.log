@@ -1,0 +1,93 @@
+Shape 3072 x 3584 (neurons x residual), 8 groups, k = 448 coefficients per row, seed 0
+Timing model: honest read 66.3 fs/weight; break-even 497 MA/weight at the MXFP4 rate, 166 at MXFP8, 83 at BF16
+
+====================================================================================================
+EXPERIMENT 1  fold: expand-then-rotate versus rotate-the-compact-form-then-expand
+====================================================================================================
+Hidden structure: 8 diagonal blocks behind a secret rotation P (Appendix A example).
+
+  cheating path                                              MA/weight rebuild/read mismatched diff bits
+  A1 expand, then rotate:  W MXFP4 x Q MXFP4  (note's model)      3584        7.21x     44.09%      1.69
+  A2 expand, then rotate:  W MXFP4 x Q MXFP8                      3584       21.64x     34.73%      1.38
+  A3 expand, then rotate:  W BF16  x Q MXFP4                      3584       43.28x     33.42%      1.34
+  A4 expand, then rotate:  W BF16  x Q MXFP8                      3584       43.28x      8.79%      0.52
+  B1 Q folded into compact form: blocks MXFP4 x pool MXFP4         448        0.90x     33.36%      1.34
+  B2 Q folded into compact form: blocks MXFP4 x pool MXFP8         448        2.70x      8.74%      0.52
+  B3 Q folded into compact form: blocks MXFP4 x pool BF16          448        5.41x      0.71%      0.07
+
+  Identity check, max |S (P Q^T) - (S P) Q^T| = 2.4e-15
+  Cheater's memory on path B1: 0.53 (compact) + diff bits, against 4.25 declared;
+  the pool P Q^T (3584^2 entries) is shared by every matrix on the same latent.
+
+  [17 s]
+
+====================================================================================================
+EXPERIMENT 2  visibility: what a foldable compact form leaves in the declared weights
+====================================================================================================
+Tests run on Quant(W Q^T) with neurons shuffled; none uses the cheater's basis.
+Dense-matrix reference for row-pair cosines: 1/sqrt(d_res) = 1.67%.
+
+  compact form                         cos std kurtosis   sv drop at k   thr. clusters blind purity  cross-group Gram
+  dense Gaussian (reference)             1.67%    -0.00  0.763->0.763      0 (max    3)          n/a               n/a
+  low rank r=448                         4.95%    -0.02  0.343->0.051      1 (max 3072)          n/a               n/a
+  8 disjoint blocks behind P             1.67%    19.83  0.761->0.761      8 (max  384)       100.0%               n/a
+  8 groups, overlapping supports         2.28%     4.40  0.626->0.625      1 (max 3072)       100.0%       98.6% in 64
+    same, pair statistics flattened      1.68%     0.11  0.658->0.658      0 (max    3)        69.0%       98.5% in 64
+  every row its own random support       1.67%     0.12  0.760->0.760      0 (max    3)          n/a               n/a
+
+  Cross-group Gram column: energy in the top-64 singular values of one group's rows against
+  another's (support overlap 64); a dense matrix gives 49.2%.
+  Random-support form, excess kurtosis of entries: 0.01 in the committed basis, 21.03 in the cheater's basis.
+
+  [71 s]
+
+====================================================================================================
+EXPERIMENT 3  two-sided: declared weights are Quant(G W Q^T)
+====================================================================================================
+
+  GROUPED FORM (8 blocks behind P), k = 448 MA/weight for the fold of Q
+   Q only (reference):
+    coefficients MXFP4 x pool MXFP4                                diff 1.34 bits   rebuild  0.90x read
+    coefficients MXFP4 x pool MXFP8                                diff 0.52 bits   rebuild  2.70x read
+    coefficients MXFP4 x pool BF16                                 diff 0.07 bits   rebuild  5.41x read
+   G = block-64 rotations, seed-permuted neurons (c = 64); it cannot be folded, so it is applied online after the expansion:
+    pool MXFP4, G at full precision (BF16 rate)                    diff 1.34 bits   rebuild  1.67x read
+    pool MXFP8, G at full precision (BF16 rate)                    diff 0.52 bits   rebuild  3.48x read
+    pool BF16, G at full precision (BF16 rate)                     diff 0.07 bits   rebuild  6.18x read
+    pool MXFP8, intermediate and G rounded to MXFP8                diff 0.78 bits   rebuild  3.09x read
+    pool MXFP4, intermediate and G rounded to MXFP4                diff 1.90 bits   rebuild  1.03x read
+   G = Hadamard-type, seed-permuted neurons (c = 13); it cannot be folded, so it is applied online after the expansion:
+    pool MXFP4, G at full precision (BF16 rate)                    diff 1.35 bits   rebuild  1.06x read
+    pool MXFP8, G at full precision (BF16 rate)                    diff 0.52 bits   rebuild  2.86x read
+    pool BF16, G at full precision (BF16 rate)                     diff 0.07 bits   rebuild  5.57x read
+    pool MXFP8, intermediate and G rounded to MXFP8                diff 0.68 bits   rebuild  2.78x read
+    pool MXFP4, intermediate and G rounded to MXFP4                diff 1.69 bits   rebuild  0.93x read
+   G = block-64 rotations, public partition; the cheater aligns its groups to G's blocks and folds G offline:
+    pre-mixed coefficients MXFP4 x pool MXFP4                      diff 1.68 bits   rebuild  0.90x read
+    pre-mixed coefficients MXFP8 x pool MXFP8                      diff 0.67 bits   rebuild  2.70x read
+    pre-mixed coefficients BF16 x pool BF16                        diff 0.08 bits   rebuild  5.41x read
+
+  LOW-RANK FORM (r = 448): both transforms fold
+   Q only (reference):
+    left factor MXFP4 (exact) x right factor MXFP4                 diff 1.34 bits   rebuild  0.90x read
+    left factor MXFP4 (exact) x right factor MXFP8                 diff 0.53 bits   rebuild  2.70x read
+    left factor MXFP4 (exact) x right factor BF16                  diff 0.07 bits   rebuild  5.41x read
+   Hadamard-type G, both factors pre-transformed offline:
+    left factor MXFP4 x right factor MXFP4                         diff 1.66 bits   rebuild  0.90x read
+    left factor MXFP8 x right factor MXFP4                         diff 1.36 bits   rebuild  2.70x read
+    left factor MXFP8 x right factor MXFP8                         diff 0.67 bits   rebuild  2.70x read
+    left factor BF16 x right factor BF16                           diff 0.08 bits   rebuild  5.41x read
+
+  VISIBILITY with the cheater's own secret neuron-side mixer L (W = L S P); no verifier G involved.
+  Tests of experiment 2 on the declared one-sided codes Quant(W Q^T):
+    weights                                        cos std kurtosis thr. clusters eigengap  sv min
+    dense Gaussian (reference)                       1.67%    -0.00             0     0.99   0.039
+    8 blocks behind P                                1.67%    19.89             8     6.53   0.039
+    8 blocks behind P + secret block-64 mixer        1.67%     0.04             0     1.06   0.039
+    8 blocks behind P + secret Hadamard-type mixer   1.67%     0.00             0     0.99   0.039
+  Correction diff with the secret Hadamard-type mixer (c = 13) applied online after the expansion:
+    pool MXFP4, mixer at full precision (BF16 rate)                diff 1.34 bits   rebuild  1.06x read
+    pool MXFP8, mixer at full precision (BF16 rate)                diff 0.52 bits   rebuild  2.86x read
+    pool BF16, mixer at full precision (BF16 rate)                 diff 0.05 bits   rebuild  5.57x read
+
+  [77 s]

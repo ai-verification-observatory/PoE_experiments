@@ -1,0 +1,92 @@
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8", "rotation": "published", "seed": 0, "ppl": 16.677031054395922, "kl": null}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8", "rotation": "rtn", "seed": 0, "ppl": 16.67708366836262, "kl": 0.0007226608791873114, "cal": null}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8", "rotation": "fold_rtn", "seed": 0, "ppl": 16.904108022329886, "kl": 0.0076229094177790255, "cal": null}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8", "rotation": "haar_rtn", "seed": 1000, "ppl": 17.342333672225003, "kl": 0.030839102642094735, "cal": null}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 16.72560968153498, "kl": 0.011104273312721942, "cal": "1024x8192"}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8", "rotation": "published", "seed": 0, "ppl": 9.768065446658452, "kl": null}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8", "rotation": "rtn", "seed": 0, "ppl": 9.76832086712793, "kl": 0.0006160509636562862, "cal": null}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8", "rotation": "fold_rtn", "seed": 0, "ppl": 9.765612396947501, "kl": 0.003928988254763292, "cal": null}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8", "rotation": "haar_rtn", "seed": 1000, "ppl": 9.888441995609622, "kl": 0.014986324846074822, "cal": null}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 9.805617187797397, "kl": 0.0051189244637910945, "cal": "1024x8192"}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4", "rotation": "published", "seed": 0, "ppl": 23.213147109071702, "kl": null}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4", "rotation": "rtn", "seed": 0, "ppl": 23.364254700405233, "kl": 0.005601065940372409, "cal": null}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4", "rotation": "regptq", "seed": 0, "ppl": 23.258054218461634, "kl": 0.0045859672758832, "cal": "256x2048"}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1000, "ppl": 36.92252021936255, "kl": 0.5335403129305558, "cal": null}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1000, "ppl": 25.190631320550057, "kl": 0.10035807875580595, "cal": "256x2048"}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4", "rotation": "published", "seed": 0, "ppl": 18.10167106163079, "kl": null}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4", "rotation": "rtn", "seed": 0, "ppl": 18.03915481824255, "kl": 0.004353879426360771, "cal": null}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4", "rotation": "regptq", "seed": 0, "ppl": 18.070447638427527, "kl": 0.00457458754953199, "cal": "256x2048"}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1000, "ppl": 26.254302038827007, "kl": 0.5001636424994085, "cal": null}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1000, "ppl": 21.651204206503447, "kl": 0.21594222161498486, "cal": "256x2048"}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4", "rotation": "regptq_full", "seed": 0, "ppl": 18.02826852335197, "kl": 0.0045577903666261, "cal": "1024x8192"}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 21.938529409236622, "kl": 0.2085510947148743, "cal": "1024x8192"}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4", "rotation": "published", "seed": 0, "ppl": 10.054868514119017, "kl": null}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4", "rotation": "rtn", "seed": 0, "ppl": 10.062611731790522, "kl": 0.005486238727816501, "cal": null}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4", "rotation": "regptq", "seed": 0, "ppl": 10.107490716932277, "kl": 0.006468439195350606, "cal": "256x2048"}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1000, "ppl": 11.449188214108785, "kl": 0.20290953296536518, "cal": null}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1000, "ppl": 10.487015528056842, "kl": 0.07422905592552673, "cal": "256x2048"}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 10.489901892031785, "kl": 0.061707436310470425, "cal": "1024x8192"}
+{"model": "RedHatAI/Qwen3-14B-quantized.w4a16", "format": "m1b_int4", "rotation": "published", "seed": 0, "ppl": 8.932087940273519, "kl": null}
+{"model": "RedHatAI/Qwen3-14B-quantized.w4a16", "format": "m1b_int4", "rotation": "rtn", "seed": 0, "ppl": 9.000900781467529, "kl": 0.029302642120637136, "cal": null}
+{"model": "RedHatAI/Qwen3-14B-quantized.w4a16", "format": "m1b_int4", "rotation": "regptq", "seed": 0, "ppl": 9.222816397417823, "kl": 0.039098837926554345, "cal": "256x2048"}
+{"model": "RedHatAI/Qwen3-14B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1000, "ppl": 10.27738237775839, "kl": 0.2112409249712446, "cal": null}
+{"model": "RedHatAI/Qwen3-14B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1000, "ppl": 9.353480522254202, "kl": 0.07451604107967166, "cal": "256x2048"}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "published", "seed": 0, "ppl": 8.901149354827988, "kl": null}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "rtn", "seed": 0, "ppl": 8.936368840804432, "kl": 0.0017467740837632008, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "regptq", "seed": 0, "ppl": 8.9340601744776, "kl": 0.002307233362880403, "cal": "256x2048"}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1000, "ppl": 9.450515824926478, "kl": 0.11995455551333817, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1000, "ppl": 9.246093679286107, "kl": 0.043788378798909226, "cal": "256x2048"}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "published", "seed": 0, "ppl": 277.36921989699965, "kl": null}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "haar_bf16", "seed": 1000, "ppl": 276.3652587973201, "kl": 0.04480794865617999, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "published", "seed": 0, "ppl": 7.819481465117747, "kl": null}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "rtn", "seed": 0, "ppl": 7.822039138833044, "kl": 0.00280784141831009, "cal": null}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "rtn", "seed": 0, "ppl": 277.36921989699965, "kl": 0.0, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "regptq", "seed": 0, "ppl": 7.827197732657209, "kl": 0.004070236907683178, "cal": "256x2048"}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "regptq_full", "seed": 0, "ppl": 277.36921989699965, "kl": 0.0, "cal": "1024x8192"}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "fold_rtn", "seed": 0, "ppl": 171.3022864819206, "kl": 0.3435515239288822, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1000, "ppl": 8.668096247477042, "kl": 0.19228869551382358, "cal": null}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "fold_gptq_full", "seed": 0, "ppl": 312.7800518878875, "kl": 0.14729581580374027, "cal": "1024x8192"}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "haar_rtn", "seed": 1000, "ppl": 278.84070597252304, "kl": 0.6554966317658082, "cal": null}
+{"model": "openai/gpt-oss-20b", "format": "gpt_oss_mxfp4", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 450.4014457524183, "kl": 0.22505163762065103, "cal": "1024x8192"}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1000, "ppl": 8.023365897333184, "kl": 0.0763154821857104, "cal": "256x2048"}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1001, "ppl": 9.919642372033596, "kl": 0.12937965588739692, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1001, "ppl": 9.177529104515166, "kl": 0.042616465875563184, "cal": "256x2048"}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1002, "ppl": 9.431624655681643, "kl": 0.12220020881209306, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1002, "ppl": 9.099380617394441, "kl": 0.0417635707547738, "cal": "256x2048"}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1001, "ppl": 8.443808768568806, "kl": 0.17923171449185116, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1001, "ppl": 8.021193809811896, "kl": 0.07727293625772436, "cal": "256x2048"}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_rtn", "seed": 1002, "ppl": 8.482436416862344, "kl": 0.17786957219454155, "cal": null}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq", "seed": 1002, "ppl": 8.015785912335717, "kl": 0.07703986887705867, "cal": "256x2048"}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 9.187208488664904, "kl": 0.035506206544131606, "cal": "1024x8192"}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 7.9488970257935145, "kl": 0.06717926895670852, "cal": "1024x8192"}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 25.691618422909386, "kl": 0.0969851735631722, "cal": "1024x8192"}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "published", "seed": 0, "ppl": 23.450025777932563, "kl": 0.017480985560414847}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8_w8a8", "rotation": "published", "seed": 0, "ppl": 16.875166583880752, "kl": 0.058548949436845577}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "rtn", "seed": 0, "ppl": 23.604552470403625, "kl": 0.028325250688039448, "cal": null, "kl_a16": 0.021504608199953975}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8_w8a8", "rotation": "rtn", "seed": 0, "ppl": 16.873983264377404, "kl": 0.021447517025103845, "cal": null, "kl_a16": 0.058732582524629935}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "haar_rtn", "seed": 1000, "ppl": 36.901822437644036, "kl": 0.5367220089851383, "cal": null, "kl_a16": 0.5405684519116914}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8_w8a8", "rotation": "fold_rtn", "seed": 0, "ppl": 16.171107489131085, "kl": 0.06777642305501799, "cal": null, "kl_a16": 0.06387986307558806}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8_w8a8", "rotation": "haar_rtn", "seed": 1000, "ppl": 17.15735672850083, "kl": 0.08038020495035966, "cal": null, "kl_a16": 0.060550460247045385}
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 25.870322933401347, "kl": 0.1121903257831225, "cal": "1024x8192", "kl_a16": 0.10549969666168407}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "published", "seed": 0, "ppl": 18.020760986042834, "kl": 0.030464203927245557}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "rtn", "seed": 0, "ppl": 17.94617691012996, "kl": 0.036626501553921685, "cal": null, "kl_a16": 0.03346769368293289}
+{"model": "Qwen/Qwen3-1.7B-FP8", "format": "m1a_fp8_w8a8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 16.53567255117882, "kl": 0.06527240810944036, "cal": "1024x8192", "kl_a16": 0.04510767982829531}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "haar_rtn", "seed": 1000, "ppl": 26.1615106295223, "kl": 0.5236255848879457, "cal": null, "kl_a16": 0.5260088034938706}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8_w8a8", "rotation": "published", "seed": 0, "ppl": 9.925425629447675, "kl": 0.06893036268837113}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8_w8a8", "rotation": "rtn", "seed": 0, "ppl": 9.936469237002028, "kl": 0.022719305785737737, "cal": null, "kl_a16": 0.06805569611937463}
+{"model": "RedHatAI/Qwen3-1.7B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 24.056750807474508, "kl": 0.2876020234913493, "cal": "1024x8192", "kl_a16": 0.2845623862411432}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8_w8a8", "rotation": "fold_rtn", "seed": 0, "ppl": 9.840037831184288, "kl": 0.07648761434326769, "cal": null, "kl_a16": 0.07742245184484202}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "published", "seed": 0, "ppl": 9.943076227822383, "kl": 0.039147155251104654}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8_w8a8", "rotation": "haar_rtn", "seed": 1000, "ppl": 9.806970527260718, "kl": 0.06803047872486497, "cal": null, "kl_a16": 0.05182093483794883}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "rtn", "seed": 0, "ppl": 9.934276008613638, "kl": 0.037612006206540406, "cal": null, "kl_a16": 0.0433898048978581}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "haar_rtn", "seed": 1000, "ppl": 11.220096128279454, "kl": 0.21733991402093528, "cal": null, "kl_a16": 0.21685253845870814}
+{"model": "Qwen/Qwen3-8B-FP8", "format": "m1a_fp8_w8a8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 9.747250122330103, "kl": 0.059950607720968135, "cal": "1024x8192", "kl_a16": 0.042050220236058464}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "format": "m1b_int4_w4a8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 10.362502064882671, "kl": 0.0901658338165656, "cal": "1024x8192", "kl_a16": 0.08377677869028037}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "published", "seed": 0, "ppl": 8.889184228243929, "kl": 0.029663586884402158}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "rtn", "seed": 0, "ppl": 8.919963704250586, "kl": 0.02454840257567316, "cal": null, "kl_a16": 0.0306428115893179}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "haar_rtn", "seed": 1000, "ppl": 9.36448095464426, "kl": 0.13860643579718773, "cal": null, "kl_a16": 0.14025891857957865}
+{"model": "m1_results/checkpoints/Qwen3-14B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 9.031502639825385, "kl": 0.061973236803316636, "cal": "1024x8192", "kl_a16": 0.06533861765933724}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "published", "seed": 0, "ppl": 7.935617801529474, "kl": 0.05305892010694838}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "rtn", "seed": 0, "ppl": 7.947116893517269, "kl": 0.04375574154334355, "cal": null, "kl_a16": 0.05441519150689688}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "haar_rtn", "seed": 1000, "ppl": 8.681396156454657, "kl": 0.2284941698902691, "cal": null, "kl_a16": 0.22055796523995672}
+{"model": "m1_results/checkpoints/Qwen3-32B-w4a16-asym-g64", "format": "m1b_int4_w4a8", "rotation": "haar_gptq_full", "seed": 1000, "ppl": 8.023842959286812, "kl": 0.11619206760706527, "cal": "1024x8192", "kl_a16": 0.11024299737122446}

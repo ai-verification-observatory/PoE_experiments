@@ -1,0 +1,16 @@
+== job 9076 on sxm-node, GPU 0, GPU-04, CUDA_VISIBLE_DEVICES=0
+== python infer_redteam/ri_sparse7.py diagv --set sparse_kron --f 0.125
+== HK_GPU_PCI 9d:00
+<original tree>/infer_redteam/ri_sparse7.py:330: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  C = torch.from_numpy(np.ascontiguousarray(codes[l, :R])).to(dev)
+21:47:34   sparse_kron f=0.125: 9 passes of 4 layers x 512 rows
+21:47:34     gather: 37.1 us per pass (x 9 = 334)
+21:47:34     gemms: 81.8 us per pass (x 9 = 736)
+21:47:34     values: 45.8 us per pass (x 9 = 412)
+21:47:34     literal: 540.8 us
+21:47:34     step: 2032.9 us
+21:47:34     gather: 36.0 us per pass (x 9 = 324)
+21:47:34     gemms: 81.7 us per pass (x 9 = 735)
+21:47:34     values: 45.4 us per pass (x 9 = 408)
+21:47:34     literal: 540.3 us
+21:47:34     step: 2019.9 us

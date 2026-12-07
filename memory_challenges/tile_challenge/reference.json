@@ -1,0 +1,203 @@
+{
+ "NS": 20,
+ "table_MB": 39.3216,
+ "quick": false,
+ "hash": {
+  "test_vectors_pass": true,
+  "schedule_np_vs_py_mismatches": 0,
+  "response_compressions": 2,
+  "table_compressions": 160,
+  "seg_seed_compressions": 1
+ },
+ "determinism": {
+  "per_key": [
+   {
+    "key": 0,
+    "R": "46bdef102322ae055006292a1a5c002ae0ec7783ba90bd2729ae3faf6cda6f26",
+    "np_shuffled": true,
+    "np_chunk7": true,
+    "torch": true,
+    "repeat": true,
+    "S_equal_all": true
+   },
+   {
+    "key": 1,
+    "R": "8b4408d61eb3dc199d8aa0cfe2ddaa85250c73db2b4c323b1ef5cc59262ed07e",
+    "np_shuffled": true,
+    "np_chunk7": true,
+    "torch": true,
+    "repeat": true,
+    "S_equal_all": true
+   },
+   {
+    "key": 2,
+    "R": "9c12da87881cd4bf4fb782e55785acdf3ee54e0f036bb7e04ada2cf5ccdbfb75",
+    "np_shuffled": true,
+    "np_chunk7": true,
+    "torch": true,
+    "repeat": true,
+    "S_equal_all": true
+   }
+  ],
+  "distinct_R_over_keys": 3,
+  "bulk_chunk_invariant": true,
+  "bulk_differs_from_sparse": true,
+  "e4m3_table_np_eq_torch": true
+ },
+ "mapping_full_scale": {
+  "G_count": 9830400,
+  "bijection": true,
+  "in_bounds": true,
+  "aligned_128": true,
+  "one_tile": true,
+  "down_view_same_bytes": true,
+  "segments_partition_each_tensor": true,
+  "group_is_layer_div_8": true,
+  "units_read": 9830400,
+  "bytes_read": 1258291200
+ },
+ "coverage": {
+  "gate": {
+   "samples": 10000000,
+   "share_min": 0.0249077,
+   "share_max": 0.0251023,
+   "chi2_df39": 36.178488,
+   "p": 0.5992789105134624,
+   "per_unit_hit_rate_min": 0.0184,
+   "per_unit_hit_rate_max": 0.0308
+  },
+  "up": {
+   "samples": 10000000,
+   "share_min": 0.0248795,
+   "share_max": 0.0250906,
+   "chi2_df39": 33.959151999999996,
+   "p": 0.6988078638073627,
+   "per_unit_hit_rate_min": 0.0183,
+   "per_unit_hit_rate_max": 0.0312
+  },
+  "down_pos0": {
+   "samples": 10000000,
+   "share_min": 0.024884,
+   "share_max": 0.0251045,
+   "chi2_df39": 38.895872000000004,
+   "p": 0.47456789527698995,
+   "per_unit_hit_rate_min": 0.019,
+   "per_unit_hit_rate_max": 0.032
+  },
+  "down_pos1": {
+   "samples": 10000000,
+   "share_min": 0.0248867,
+   "share_max": 0.0251258,
+   "chi2_df39": 44.650112,
+   "p": 0.24637654407037962,
+   "per_unit_hit_rate_min": 0.0176,
+   "per_unit_hit_rate_max": 0.0312
+  },
+  "down_pos2": {
+   "samples": 10000000,
+   "share_min": 0.0248815,
+   "share_max": 0.0251358,
+   "chi2_df39": 34.424679999999995,
+   "p": 0.678491411159298,
+   "per_unit_hit_rate_min": 0.0193,
+   "per_unit_hit_rate_max": 0.0323
+  },
+  "down_pos3": {
+   "samples": 10000000,
+   "share_min": 0.0248864,
+   "share_max": 0.025079,
+   "chi2_df39": 35.053256000000005,
+   "p": 0.6505047082908972,
+   "per_unit_hit_rate_min": 0.0193,
+   "per_unit_hit_rate_max": 0.0315
+  },
+  "down_pos4": {
+   "samples": 10000000,
+   "share_min": 0.0248352,
+   "share_max": 0.0250868,
+   "chi2_df39": 38.874712,
+   "p": 0.47552237141697773,
+   "per_unit_hit_rate_min": 0.0194,
+   "per_unit_hit_rate_max": 0.0309
+  },
+  "P(u_gate == u_up, same neuron)": 0.0250174,
+  "P(u_down_pos0 == u_down_pos1, same row)": 0.0249535,
+  "expected_equal_rate": 0.025,
+  "k0_vectorised_spotcheck": true,
+  "mod40_bias_relative": 9.313225780849255e-09
+ },
+ "coverage_small_table_one_key_exact": {
+  "gate": 0.025,
+  "up": 0.025,
+  "down": 0.025
+ },
+ "sensitivity_end_to_end": {
+  "gate": {
+   "trials": 120,
+   "challenged_flip_changes_R": 120,
+   "only_its_group_changes": 120,
+   "unchallenged_flip_leaves_R": 120
+  },
+  "up": {
+   "trials": 120,
+   "challenged_flip_changes_R": 120,
+   "only_its_group_changes": 120,
+   "unchallenged_flip_leaves_R": 120
+  },
+  "down": {
+   "trials": 120,
+   "challenged_flip_changes_R": 120,
+   "only_its_group_changes": 120,
+   "unchallenged_flip_leaves_R": 120
+  }
+ },
+ "sensitivity_unit": {
+  "uniform": {
+   "bitflip_tests": 3072000,
+   "bitflip_unchanged": 0,
+   "swap_tests": 360000,
+   "swap_unchanged": 0
+  },
+  "zeros": {
+   "bitflip_tests": 3072000,
+   "bitflip_unchanged": 0,
+   "swap_tests": 0,
+   "swap_unchanged": 0
+  },
+  "e4m3_gauss": {
+   "bitflip_tests": 3072000,
+   "bitflip_unchanged": 0,
+   "swap_tests": 360000,
+   "swap_unchanged": 0
+  },
+  "keys": 1000,
+  "expected_unchanged_rate": "2^-32 per test"
+ },
+ "keys": {
+  "keys": 1000,
+  "duplicate_positions_total": 0,
+  "expected_duplicates": 0.04760921001434326,
+  "distinct_differences_over_keys": {
+   "A[0]-A[1]": 1000,
+   "A[0]-A[16]": 1000,
+   "A[5]-A[600]": 1000,
+   "A[17]-A[33]": 1000,
+   "A[100]-A[116]": 1000
+  },
+  "top_byte_chi2_df255": 249.77519999999998,
+  "p": 0.5805812143047389
+ },
+ "preimage": {
+  "unknown_bits_across_units": 24,
+  "distinct_S0": 16777216,
+  "of": 16777216,
+  "unknown_16bit_field_in_one_word_distinct_terms": 65536,
+  "preimage_bytes": 128,
+  "preimage_bits": 1024,
+  "groups": 16,
+  "challenged_units_per_group_full": 614400,
+  "challenged_bits_per_group_full": 629145600,
+  "e4m3_gauss_table_byte_entropy_bits": 6.477138818512419
+ },
+ "seconds": 31.627915143966675
+}

@@ -1,0 +1,6569 @@
+{
+ "what": "declared block-FP8 codes, blue v1 transform application (independent U for up), transform block32",
+ "complete": true,
+ "checks_pass": true,
+ "created_utc": "2026-11-12T12:21:10Z",
+ "job": "4841",
+ "format": {
+  "codes": "uint8: E4M3 (torch.float8_e4m3fn) bit patterns, row-major (out, in); never 0x7F / 0xFF",
+  "scales": "float32 little-endian, row-major (out / 128, in / 128), one per 128 x 128 tile",
+  "weight": "e4m3(code) * scale of its tile"
+ },
+ "order": "layer by layer: gate, up, down",
+ "layers": 128,
+ "shapes": {
+  "gate": [
+   25600,
+   5120
+  ],
+  "up": [
+   25600,
+   5120
+  ],
+  "down": [
+   5120,
+   25600
+  ]
+ },
+ "transform": "v1: Q Haar; P random; U, V blockdiag of one shared Haar 32x32 per layer and side; U_up independent of U_gate, same type",
+ "table": [
+  {
+   "layer": 0,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L000_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L000_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "80334c661f93917bd8468fffb2dc46946e50d4b829e0b81adb32650e6e1aa6c8",
+   "scales_root": "6c9ff35980806dbeea127ec7d1203dcf98804e25d6c5ba9c0c6ade2d1939820c"
+  },
+  {
+   "layer": 0,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L000_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L000_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "14819be0e8e735288d2f3a4c12250a785562acb939486d58cc49dd7048bc29b6",
+   "scales_root": "196a402e81868f4239fc9dad888c94ceec0fa6875d2fc061a6d092fa2a95edc3"
+  },
+  {
+   "layer": 0,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L000_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L000_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "ef529c7b5f1220ad1df994b4193830c98bc822e3870a86418372ed8bd2e0b300",
+   "scales_root": "ba91a4ccbb70fcae88671cc10a4253b767ef1acd9c6fe2c133c214b8bdfbf93e"
+  },
+  {
+   "layer": 1,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L001_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L001_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d6a16dc67b482f614b8dda94d69de7cfcd700b1f4e9052c17bdfd9d095ccaf46",
+   "scales_root": "582eb95d633aea59e955b8c5ba5796798b6d6423ec1c5523d4c1c96690a6ac9e"
+  },
+  {
+   "layer": 1,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L001_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L001_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "399020bfdd50ffb94e7a6d17f8503b4818e42906fd17583daafd871ee82a356b",
+   "scales_root": "392b98e6e4c4851be35377b0d3a2db9d6b573785c9196532859d34beecc90015"
+  },
+  {
+   "layer": 1,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L001_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L001_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "09111141fe8877a0a1e5f07dfdd0b3fc55e3be1e2b20b237843ac26c43db33d6",
+   "scales_root": "d0926b1c3e1bad98d78ed261cbc06d6137399f8c1507cefcd255c5172836d5b1"
+  },
+  {
+   "layer": 2,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L002_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L002_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6a1fd6c669ca5ef3823630885048a426883fe8ba4a2b829b25090e6b7e613daa",
+   "scales_root": "0e4959b8231a1a846df5ae64ff618f0d7aedf47906638e7cc1b59e18aec71f8f"
+  },
+  {
+   "layer": 2,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L002_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L002_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "7d1a3b728fece98345354991f407469c16ffa0fa0cd65acffeb4ae77671f4c5f",
+   "scales_root": "dce9254fadb0f5e099bb78a0045e3c680ebc3500059c43980c6ca080b9b3cfe0"
+  },
+  {
+   "layer": 2,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L002_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L002_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "63ffa3770af65e733952eafdd3fa67afedae493befaea9fb93d48dd236f51a1a",
+   "scales_root": "66a90a679aa76c29094367cf3190e406494392016a717b9105fe93c1c23eb085"
+  },
+  {
+   "layer": 3,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L003_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L003_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0055bf221ec5df70ee133def30f6adf432681789c7f972383f2749cc67384566",
+   "scales_root": "b1a7e14ba88c41c87853b2ce73b1a3d3f8b3373b0015a259996b62c6e49d731e"
+  },
+  {
+   "layer": 3,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L003_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L003_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b7f311075fb559e85a73c304622a769f63a5d677ed1dc7e0a68d484c12f5bfaf",
+   "scales_root": "0e4b6a279eebe8b7ba17da85120c7b17acc88fa44045932a874917cb19236ee3"
+  },
+  {
+   "layer": 3,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L003_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L003_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "c43016138b1b3394b52d3753ec4e3077683b8ee50b73553168fc9e03c1b1f791",
+   "scales_root": "77d9bdef470715f99c23e98fc8784969320b66fc2cb9f704a24a5127c6d195d9"
+  },
+  {
+   "layer": 4,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L004_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L004_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c030f148c8a8658d92b05e60e788b643a255a1dad39405f234b9641e85cf6fec",
+   "scales_root": "293903187f18d8cc6b3f28f85ec0b6d85d0b2fe1c986c97654d2b6d86648662c"
+  },
+  {
+   "layer": 4,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L004_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L004_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e301fcd266d34db8a6be2da8843f1ed77133c65569266182026d6b0859a1de47",
+   "scales_root": "1d9a93b2339f44945229e8703903b91539c8a29eec024f83e5fe7c3e9be85401"
+  },
+  {
+   "layer": 4,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L004_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L004_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "9be20b20cb5a5ee7138c666bb3e1271ac7090195f700e6ae6d83fcce2d7903fc",
+   "scales_root": "e70be08e226ff6721ee2a56d9548e086e34b1f11ed1269716884162ef73bb856"
+  },
+  {
+   "layer": 5,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L005_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L005_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "904fbdc4b6d41169fce4d5f1059fed944f5eaa080e47cafdb03bccca3b6381ac",
+   "scales_root": "a8a1e73a00d54c793702aedef1527352530fbffb84d2b7d1e5301247e972c7bb"
+  },
+  {
+   "layer": 5,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L005_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L005_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "57d46ce99c56d3b8c63396ea4aea64bdd1b0ff75d43f2130faa90e66eeb7adfa",
+   "scales_root": "f0cb9f4c49faacda250481d25f8c1a609d7f3a66c3ad64d537369846b110c8a0"
+  },
+  {
+   "layer": 5,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L005_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L005_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "b7707a6bd64ca32cb08a449f2f6adad0580c9bcbf0737ddd7b709beb95dfc57a",
+   "scales_root": "7d37aa3d9171d5793f0a4c8f3b084d20565c4046c28e48c711168a511a3122c0"
+  },
+  {
+   "layer": 6,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L006_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L006_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0b8c38c103e4dde55b00876a8d8fd1952033236053097de658e664999bd3486f",
+   "scales_root": "c198db09ba7be7eaff46dd16ccb08818842d667a8bc80d2e6d7e17e844fabf1d"
+  },
+  {
+   "layer": 6,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L006_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L006_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "54ed5b67c82e21bde10ddd7f6ceab8612fca099f02f3a2852262120a86ebbfb3",
+   "scales_root": "0fecac61ec0c8496a04aeb1b81bde5d36edf5265e34c21d0b5819bba75129930"
+  },
+  {
+   "layer": 6,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L006_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L006_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "cd23f11afc7365718452d4a83d16cc602f665e99d1813c34b0a1d3b30eee4e5c",
+   "scales_root": "ca9103e9520b776ea26f74d7f927af963ea52c522ed8220bc99c072ba95ded22"
+  },
+  {
+   "layer": 7,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L007_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L007_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "743bfc46339995f49d734dfdb1c0c6ec53475b749a6e62ce14a07c3f9fb019c8",
+   "scales_root": "4571586eddf56950b3dade7e44a1785f856c33ce5853ac4c9da7c5975a2eeb84"
+  },
+  {
+   "layer": 7,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L007_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L007_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a3a6d38943e0fde154d6a9be1a7f29fdc2935fd16388d22e533187666e55eb38",
+   "scales_root": "58bc0855312b288b0ebfe140e25b8b64ec0fb9b969f4b779bc14ba82b843c9f2"
+  },
+  {
+   "layer": 7,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L007_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L007_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "1f7cec133b2b2ff4f2160c340b3f2949f434f85123795c27ce5d3a7407428320",
+   "scales_root": "4a00992c4ab639f0b346ae5a25fceedd869d17b1b0f50a0fd9a0b43fe32e3096"
+  },
+  {
+   "layer": 8,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L008_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L008_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "222136a3202f14a8823f065458d2926d7837c92db0c1dd3978e8f8b070303b0a",
+   "scales_root": "79cfd5a54fefd216bd0d098cc8b37fbed7edb9f07989f2e1d6d193814d093b75"
+  },
+  {
+   "layer": 8,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L008_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L008_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0a9edaf81729c71cb7cbb5b7bc1e33fe0eaa8d4f2a0c071499ac668ed608aa70",
+   "scales_root": "4b0b400633815423d38c9d253987e0e7096b0c610aa1b76bfba7c615b78feb5b"
+  },
+  {
+   "layer": 8,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L008_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L008_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "1d4be57e9403dadc566bbbd525c4a3545a3f4cc0ac187c5e45307878690b20ed",
+   "scales_root": "0d1bb8b68d87efcb89cb7c4b36263b24fd2ba70be8b96f85ccb25fa2959bbcd7"
+  },
+  {
+   "layer": 9,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L009_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L009_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "25ef2e328b0e782e4c1822aecafc172a51208b8f3f67977fda2b146d6a72186a",
+   "scales_root": "99fbc2896b2f0ca927159f704fd2840cf50841936d7acf056daf030d9f67deaf"
+  },
+  {
+   "layer": 9,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L009_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L009_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "afeff6f9d67235bfe1aeb58710644e227a673d6f0fd4571c8d94f196cd1573fc",
+   "scales_root": "fc3b3052f9435bee5febc75acc917e7414ff6f9fb31d050a86cb73df6adb5bd7"
+  },
+  {
+   "layer": 9,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L009_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L009_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "b5d5cf10a650dbd277bb3b3cb623d2b439e14b78beb31bbf84348d77fa614e83",
+   "scales_root": "86f1f4bbc28835a4a1e987aa051aa20873b3126b6ac36319eace667389fd6701"
+  },
+  {
+   "layer": 10,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L010_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L010_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4912aa8da0c00a80ac13b020820cc12cc723483635750b95a1bd512582d205af",
+   "scales_root": "e551ca770a7942ccb442f16e80fe8ce887c3ae24dcb8b3bf976263047d9a593c"
+  },
+  {
+   "layer": 10,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L010_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L010_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d46ecf769b539fb538bd51680325516203a1299d9a42ecb9101de20ed6589317",
+   "scales_root": "a74201f1958dfa58300941283a35d9b109d133124ed6cbb772ac2a5dd8c1d118"
+  },
+  {
+   "layer": 10,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L010_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L010_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "6fadeb4b1121ed64f83026baf27385be764d398ca98a3c08f0fbc1b56b1bc492",
+   "scales_root": "725fd4eb3bf6285aa5efa2934c8cce024f7d1950ebdd88d11c44a3853d71974d"
+  },
+  {
+   "layer": 11,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L011_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L011_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b588ca095cb247129e0ad0c221f297d4ab98bef17c3d6c408696ffba05886850",
+   "scales_root": "99f78b067e3a9cc35557bacafd4416b97199a5aa3ab5e528f555af2efe8c7b15"
+  },
+  {
+   "layer": 11,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L011_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L011_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f0ecde967fa0104882f53e09252df91bf9aec707e8b27de535b95a0b6d435055",
+   "scales_root": "d946b76cf504f6f40dd5156425f86deac209618ec0cc5d98d114bf70797d8621"
+  },
+  {
+   "layer": 11,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L011_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L011_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "40f8a0d39e9cf107314f2001ff54a6f55238bd300f825625f1c93d915bb475e3",
+   "scales_root": "da4e9b737fc36d3620b1f50c6228cac63946ab3617817f68c1d80406eeee586f"
+  },
+  {
+   "layer": 12,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L012_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L012_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "bdba0fac881e4f8855fcc4333fcda98cb8606d2815ed4c62f1d73d600c6f002a",
+   "scales_root": "cfa423e31b533dda36cd9ea940b10f66acb82e5bac39a00f7dda0cf95d0975c3"
+  },
+  {
+   "layer": 12,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L012_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L012_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6b0489973d1240cace4c37f39d5ed801c31df56eed85a458387c0e142244d64c",
+   "scales_root": "40e810e91d941226636adbd647d40f217f6a2dfe40308e641611b9b8b75b9f09"
+  },
+  {
+   "layer": 12,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L012_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L012_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "63bcce6c1cd5a2da61b339829c655b83d16fe1090a3fff8513d7dab46cb0ecf2",
+   "scales_root": "1f755aef8da9e6e8dee8dae028781aec57dd24b0355739bc8940d0751f32e95a"
+  },
+  {
+   "layer": 13,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L013_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L013_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "61eb21026da47307b434e2570f6851061f9fc46ab7e329db872cfe08dbab8e2b",
+   "scales_root": "4d92de9c5ab8a2dee056ee970f7effb0d30c50bc57ef34181efae6c4696d8193"
+  },
+  {
+   "layer": 13,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L013_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L013_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b153768d7dc31811652a5de732fddfb425e9af27007531788e9a2ba007caf7d1",
+   "scales_root": "5551e2b11d38000bfb4672e63e65f5ce7bb1755c42dd04c0f4f21f81634454c4"
+  },
+  {
+   "layer": 13,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L013_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L013_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "37172c746c57c99952c825ed864331d0ae338c41104ebc03d0b27402f3a90b41",
+   "scales_root": "04cd9e82181f06465dfef44ce9c20ac6e1e0db8c987fd2a61847ba06ec2c28b1"
+  },
+  {
+   "layer": 14,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L014_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L014_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "174c30d5a4798acc31c848534977a59c1c5833ff6f3a9058d8fc7705229ff6a2",
+   "scales_root": "e52e1dcaa5323a425d6c2a5886971dc74ba7168d047a7e1b9178f04f1a59ae41"
+  },
+  {
+   "layer": 14,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L014_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L014_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f0224ebf6beba7d37532ae8b59afbb9cfe9c5721908a2cbc7143c5381c92964d",
+   "scales_root": "5e970062a29b6b8b00bb7a7d30aa5abcb333ed8070f9103420c20383e2e1d44f"
+  },
+  {
+   "layer": 14,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L014_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L014_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2dc7f062ffc2b271cbb102c33f73be2f19a7aa528cd320e7dca2a31c465330de",
+   "scales_root": "665078d364ee4b7a6e203285dbce87929d879866601c9d24f215b29df69015dd"
+  },
+  {
+   "layer": 15,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L015_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L015_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "7575c899ed180781ae7a750f82ccafec2dd6391f426543c3e2b04bd28155faf7",
+   "scales_root": "9dfd7c144a7eda920563b15b98785eb7d1b4d06450f14f63786b922bf042fb05"
+  },
+  {
+   "layer": 15,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L015_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L015_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "57ce3849502bccab6525aa6b5056dd0d2bf27ff1c9f68b068ea27c918d07e113",
+   "scales_root": "20f77c6e3f8d4697fd946c5b8a9916e4867c572e32af66b037d89ee3bebb119b"
+  },
+  {
+   "layer": 15,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L015_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L015_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "6e92f9fbc8719b0123ffa031e9d11625cbc7c8703fabc990f373e011dbc76d70",
+   "scales_root": "0ba648c176a0a81b63c9141f3f17ba6938bbbb1e8921dfdcd914e3898be387e5"
+  },
+  {
+   "layer": 16,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L016_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L016_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "dc18d672e40827213a20795e715dc2ac171a836479879b6cd4595c372214f779",
+   "scales_root": "3a0fb0e25612bc1a213ee7f84b9079bb3a9400b47274affaba2aa824c766500f"
+  },
+  {
+   "layer": 16,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L016_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L016_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "94a18eaa5e904908b8f9f5fb2a7b2562697e19d09de1c480f6e04a17775131ae",
+   "scales_root": "a000933e1e475305ddd68a801c11c516de78bda5b8089dee8e3643f444226e44"
+  },
+  {
+   "layer": 16,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L016_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L016_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "ff69d7f47246c81986ff7e4b591e64d94251a52a2704084b5a7d5e2f9dc127af",
+   "scales_root": "b60efe0e7a2698c46d79a5f99c19113321c57e5a92531ff0c93037ac95396a85"
+  },
+  {
+   "layer": 17,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L017_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L017_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1503ad8a01bb6f05db0e548d9d2e37978d656d94182d585ff386da6ec5d13f2b",
+   "scales_root": "15b3c336058234dae7cca0b111992f2034077867e393efea839fd2da4abddee2"
+  },
+  {
+   "layer": 17,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L017_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L017_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e9f8a57c53d992ae3d1af08e1566885ccb81060c6f200a95cf419715ed1e29ae",
+   "scales_root": "53b6e96fda99a77722d37b1477672d1fdda678cb272a12b7f04765d93b4cf317"
+  },
+  {
+   "layer": 17,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L017_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L017_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2b0231973965e7a9e328593533671be7e87625c651c191f1284adfe4c32f75ba",
+   "scales_root": "49722863651958c4f20335820cc6c045f9e938e93dc3bc6865a99eaaded35d9e"
+  },
+  {
+   "layer": 18,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L018_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L018_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "31e334b53de68872afb06b605628121d9534e43b8fc0edf2cfaf6c76733be4df",
+   "scales_root": "e4640fb2ee5e595cf9fb9bd025e4c8adc88913050e8ea9039a9de5dd539c86da"
+  },
+  {
+   "layer": 18,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L018_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L018_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "09b642b20377f1d109c398777bb8397d19df8ea456194874fe087eeb7395dcb2",
+   "scales_root": "ffd8ab873ebd74450e8877567d114e7021684a63b6a9372f4eb31272f8c25025"
+  },
+  {
+   "layer": 18,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L018_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L018_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "8b6f35af5f281e9a85bcfdfa336c321e74fc739ac7a81727c05f4e46264fa12d",
+   "scales_root": "269d922a8eb20b628a8d61b6c0107d2f589b08699e55e967439e33cc3fa059b9"
+  },
+  {
+   "layer": 19,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L019_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L019_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1dc0714f04e522c13e26c293cc43f1e4590f92b96840c54a90b9bb2a9e56d6e3",
+   "scales_root": "e4b08c9883f2ad95e0fbe0929951a8540ea53bc984760c84389fab6605ea6034"
+  },
+  {
+   "layer": 19,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L019_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L019_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5c934fd1a36b290f79c2576b73ecbff48de61f9c9218ee082db282d0cdb81959",
+   "scales_root": "b869b5596b2fa28fa110ce98c4197ff03bc7b16d7236d4116380bdcbd7cf85af"
+  },
+  {
+   "layer": 19,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L019_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L019_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "b944833d9aee500dc2988310e3f4a24c12fc99c227528d0b46ff4fb5deb365db",
+   "scales_root": "7652879f999d3c83548e63c69a2e325082a4f7f867ebf7be4e238e42ca42eee4"
+  },
+  {
+   "layer": 20,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L020_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L020_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "852f92666c9aa465187a687b27eecc9eb07ee4749653a394deb52785891e0d33",
+   "scales_root": "2969b74a5857dbca5d03157de850936849137f729ca4d482cac7265aad155d7f"
+  },
+  {
+   "layer": 20,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L020_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L020_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "40035e63b06e39122e42f9a0997508bd505ee4fb289c11ac0396fed6cc9d0957",
+   "scales_root": "aad87023f3dc7559c1925f6145ae1a2ba6b89111c6eecfa66c647f4db45fc632"
+  },
+  {
+   "layer": 20,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L020_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L020_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2d4ed478a1ed17629b1e0ccf551878fee3189444b556ccc53ddc11defac1b270",
+   "scales_root": "17d65b53dd45822457742b377f2aae4c1a5157a9f3fde96ffd1e7ee359a884ab"
+  },
+  {
+   "layer": 21,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L021_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L021_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c278bcb641077ad1eb3917062735f25a4b40a941d9d9ccc71da1bbb1567e007c",
+   "scales_root": "43843c6e50854960ec6f65762440adf571b4549095d7a0934217f337553a088d"
+  },
+  {
+   "layer": 21,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L021_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L021_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4bce52342c283ad27bd6283ed2a40d94755f99a0d440a552a90e7f2e7c41ff90",
+   "scales_root": "e2d974ef3d8568b4a55f50b5cac023d7418a9ab1c9e2c7e2cb4981c7d913e2c7"
+  },
+  {
+   "layer": 21,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L021_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L021_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "fccb701879439da18a1bfcaf76f992cf5ab7cf1f5547ffaef61c162ea709f81b",
+   "scales_root": "bb27537924c15fbf8a3f290b92924d5a03b145db68f24a567ae487caa0284df8"
+  },
+  {
+   "layer": 22,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L022_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L022_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6328aae0bfb9c4d66865b7b06f95ce3e7ac0b33c218f88b8f5f92451e99e0fb5",
+   "scales_root": "58195ada2608e8b578fab34b85345873b7fc3866d5b440a756ac6ad4b492e0fc"
+  },
+  {
+   "layer": 22,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L022_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L022_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0885bbc95132496f2bc9743ee7dddbb50d8bf60828f459729216407f58a8aed4",
+   "scales_root": "9fabeac60a59a32ba55a0a391d0bbaa12df7ec647e7472e07ac67c7991a71597"
+  },
+  {
+   "layer": 22,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L022_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L022_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "f1df3c4e8d331a7de37aed0d102441df327585539587ced9697c8902f5e4c67f",
+   "scales_root": "962f34b5613ef524e4fd325aa95d41806f27d85b6b43e4fba14cb277a6c1660d"
+  },
+  {
+   "layer": 23,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L023_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L023_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "75337b37bc1f1e59902155edff29e3bee89b318e0bf0a73dde99703103f0ad01",
+   "scales_root": "152d65bee0b8b5a9e4da4031984889bae4370fd1003b5feb0574e37e83ae2a00"
+  },
+  {
+   "layer": 23,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L023_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L023_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5c40b7a09b46af6683bf6fef9cd89cfa5bc33f8072e0feadc598787e6f320c27",
+   "scales_root": "75c511f077e97cf981a541048504abb5d396a501a09ddea870a6f7c776509ebc"
+  },
+  {
+   "layer": 23,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L023_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L023_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "833cc9e75081ace8983607d0721c548491ed05d70a301eedc4d433d175846f5b",
+   "scales_root": "75545e1fc02d57fc7cd3fb3c696eef710f8cb1a6804b7a6e589d9be40bf7808d"
+  },
+  {
+   "layer": 24,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L024_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L024_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "aa61142b11cbaf194e5e2d0e36410b99e6e9cf86bdd273cbdd233180b879e20b",
+   "scales_root": "4e9db59d488484446ff66e25aa2fe6c19daf454f54e90d3f571700ad7b43a809"
+  },
+  {
+   "layer": 24,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L024_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L024_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "3ee8062c22558cb6386ddbe3b649fb419f09a79414e3226aec7459ffa50d2a67",
+   "scales_root": "bde7b9d0e68f342d35e840e58dbded1d82894ef2061c1ad8b8df3eec391865db"
+  },
+  {
+   "layer": 24,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L024_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L024_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "a078a25be0d3971776b5872516b766d4d50696ce1cb429eba1d148cb57be9e65",
+   "scales_root": "d8710cdfeb7f6b83829413670cc5e2c8a6ae85b793e8d6a6969ec687d2f439c7"
+  },
+  {
+   "layer": 25,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L025_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L025_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2222c6fee2086e1019e6d538c5680d27109245cdbc45e4636fa63971ec28087f",
+   "scales_root": "268d7ec06bd8fcaf43acdee8cc7e30e1da4ca079eb3882db3c2b50191c5bfc6d"
+  },
+  {
+   "layer": 25,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L025_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L025_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8b746f1aecb8f42d65b63708bb89c7ce3290effc74d2c56414934fe52aae650e",
+   "scales_root": "3e8a6e21c1dfadf2239c01bd448ea9aa508e270999e89dd3b7508463c5895e52"
+  },
+  {
+   "layer": 25,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L025_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L025_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "94be1b2d8ef371745b3385b324dca4892534a9bb4c80b8dce908dab5199369f9",
+   "scales_root": "d9a607cb0b6708253a113c24b74a9cc0f48cd7b8ab7ac81038d971aaf3519d67"
+  },
+  {
+   "layer": 26,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L026_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L026_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1c3790256b31a721c5185c49c534b0eebe5014e29b238a84146eea106e0d580e",
+   "scales_root": "ce73bed8a29d55d9ccef2f40cb8c854750bd53503430f6ed549d4058630f00e0"
+  },
+  {
+   "layer": 26,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L026_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L026_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "77bfdcb9d73fe8bdc6a800b4cd53d23e8e176b9bc003a89e01fe5748f91f1719",
+   "scales_root": "da3ec47e2d1a39a0f9a4bf57658e23e8569a1c8624212024143a947643ee9d77"
+  },
+  {
+   "layer": 26,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L026_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L026_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2b39a5cea4bffe6a731b732b5ac54478af54860d446b90d40a8023dd9de74764",
+   "scales_root": "d5a4edfb9b08e3500acd91e24c66487cce9aecea8a3ec9d92611e39141308c56"
+  },
+  {
+   "layer": 27,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L027_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L027_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "fcf2cac4a6a6f9694fc958a4a8645c6feea9963000a7197e50e317766d311dad",
+   "scales_root": "5766392db2d97a0cf902daf07d6ca9fd2a1d865b1a8f3c9ad13eaf8fb6d19dc3"
+  },
+  {
+   "layer": 27,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L027_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L027_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "bf4f406cbac58799fb4f367339e8160a28234531dc124f7af2a95d79b89d4315",
+   "scales_root": "110ce778ff9a937a654b82f366ee9705cc6003eab54cc83a19abfe72a91b8449"
+  },
+  {
+   "layer": 27,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L027_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L027_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "23afaaccbba3e6bfc56647e42d73132bb6e101afaff216ec2705824a5c01b02b",
+   "scales_root": "ea6f30ced7f3c8d19aee51d1459dd6fe430c8e045578ced5d2b27f478017d62c"
+  },
+  {
+   "layer": 28,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L028_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L028_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4f397cfaad6aac82bf3ed81f9e69c5b5434d653cc359ea726aa569e12163bfa5",
+   "scales_root": "57c0bc86f7cd62d087c7f890bbaf6621d2491e45686b60061772abadd3724b6b"
+  },
+  {
+   "layer": 28,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L028_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L028_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "94c84bf7483e651f141b7b6f5d91e160e2a0fa555e79ab95e1ce09524655f18b",
+   "scales_root": "90001cfe9346e693872c1d32670545050e55093645004e601b32e3aadbfeee4b"
+  },
+  {
+   "layer": 28,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L028_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L028_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "319c334897aee9f5fc3cae7fcd0550a918b3adc5c792f722dd5d6bafd67a40f6",
+   "scales_root": "17379beb1ac9ff9cad853041a03b2b65ccce6c737516aa52852d745071660ed6"
+  },
+  {
+   "layer": 29,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L029_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L029_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ae47fafcb5f34d2c6e01b78097ebe196fb1af8499a17a4c406bb5194341a75d6",
+   "scales_root": "48efed85494d11f28a2ea6d6e53a94c16258be8d7ddb65f1fe5ee20c33f5e7c7"
+  },
+  {
+   "layer": 29,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L029_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L029_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "9a90697594b5cc6fddf932864fefbd7a8c797974673bef7d3f80b91a13304816",
+   "scales_root": "599bc23eb8d3aac7427c4a493a8b66132fd18abe17e9aac3577c8840f9b3bbdc"
+  },
+  {
+   "layer": 29,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L029_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L029_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2a641fe5db5c655b0314aed2f68c3d5288a87b35d4289a705fd3f4227a837a4d",
+   "scales_root": "4bcb6330849521833cd78bf86a17d634b6786e36f0ae65d467a1040d8b38c75a"
+  },
+  {
+   "layer": 30,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L030_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L030_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ad447edcfcf0f544a6038b89c83f537cda587f6424d327be264a265b3a9b4e5e",
+   "scales_root": "884f88e20af904179dd1662fc57059ec27cbfc1a10c1efc9210c457390a0d4ea"
+  },
+  {
+   "layer": 30,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L030_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L030_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "05aa0c543fa5309a4d09ab80a064d5a3d8872781a46af0e30f9000408f4f5afd",
+   "scales_root": "d9712dd0dc45d42927a029a6478accad21361a58ff81f0cb50397a8406334268"
+  },
+  {
+   "layer": 30,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L030_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L030_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "e00e8c0e4d1bcaee27819903054e694068726a5fc785ca13f9b76104d9be124b",
+   "scales_root": "070556d53f5024a39e7aaa30d39ef8ea94e37f5bcac8774db7393a371d5edc9c"
+  },
+  {
+   "layer": 31,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L031_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L031_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f1bb11b51f44ba88ed927aef51b0af97e26a273913dc7c8594a8ad3ef5e58fd0",
+   "scales_root": "e40842179aa6b794bba7a0ef0d9eb0856346bfc78d4254d5e2eaeaf808f2301e"
+  },
+  {
+   "layer": 31,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L031_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L031_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8f568b9da3463f0735a4f5076ea877dbab2920f8be14f27845945ffbe3a51257",
+   "scales_root": "ce0981c93b242712bb92ae64b6407a8a0bd118da8cb391563d96c17a7a50c6e0"
+  },
+  {
+   "layer": 31,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L031_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L031_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "e92a2d67a9557f1937797ebf5ca6f67550a5df1194501524ee00700e057207fb",
+   "scales_root": "e715116856e4811ca7bf600324602db9692967f3b755d565122ffa043484f856"
+  },
+  {
+   "layer": 32,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L032_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L032_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "16ff436780f4051690e6ae63631b1a818af2c34ee78b19b9ac662bc3689e716b",
+   "scales_root": "b9a34bfff600a8bd813145e99310c9bc0c753ec218cd0605335b74cbea0e17ce"
+  },
+  {
+   "layer": 32,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L032_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L032_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e7b690da48a13cf3ed8eb2988dea7cf87aea662f916fc3f011ca37915c9fe43a",
+   "scales_root": "f4285888030660f57f0bb96b39c8782ee571f39e2fdddcb9ad04d28d7b8dfb17"
+  },
+  {
+   "layer": 32,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L032_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L032_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "aa04f05723e39f6ba250f16c1b2145e5b80b3123109afc4624ec06b09906a8dd",
+   "scales_root": "b49b5266c10e0ddcca9f921717559b632317139cd1edeb27d8072fc80c31406f"
+  },
+  {
+   "layer": 33,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L033_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L033_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8fce5292a6b8295951b3e50c61dc2794b6d0152b46cc656d5188e1feb07b4a53",
+   "scales_root": "1957e8f2ccd3f42a0f1d2c1f5013695931903939b809a174d47a105a5e9f7f04"
+  },
+  {
+   "layer": 33,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L033_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L033_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "25778d90a4bf1ef351965d77ad00eb67efe98915f8b5f28ab5b651d3decf86c5",
+   "scales_root": "40b114596b8b33ec19b9806a0b7642c833bf21420a65ce9ce1335a21365a1e6f"
+  },
+  {
+   "layer": 33,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L033_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L033_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "5ddd822656052d0a5d859c72ae3d8708c1cad65100ec01f11254210f08de4893",
+   "scales_root": "da21bdeeec2ed34dbeb56cc28f6bb5443b184247beece087b3e524df0d47e648"
+  },
+  {
+   "layer": 34,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L034_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L034_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2bbdadc260c4b392a9d38309f540a2f8382ddd1496348a00b07ef254058ccb7e",
+   "scales_root": "7b0e71ddd82c46aaf091dbdecf93ebba9120ff5518f7c785dac785a2fa7c753e"
+  },
+  {
+   "layer": 34,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L034_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L034_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b8a676151dd9ff95102af7b212c458f689ae64639757e34ed7e9f8759d88d5de",
+   "scales_root": "dacdbc02abb18e85656d47dc68873171e1511f5de954f65ae0f2b58585fa7c30"
+  },
+  {
+   "layer": 34,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L034_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L034_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "649b0592e6ce11b61a2563d855e2d9f27f982be1045c96454c63eaa7fa06aabb",
+   "scales_root": "546f1422077c9f9445418ce3675aa158ffe4adf701861f7c5c3a648a5e2ac1c6"
+  },
+  {
+   "layer": 35,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L035_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L035_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6d59c79d2c8e024787b34b6d85dc81e30286a9b8bc53ca7d6c2a7c45ebef40ef",
+   "scales_root": "000591751903d2b94593487253c0942f5f3866bcd71a5eb970c60a1d7418ce18"
+  },
+  {
+   "layer": 35,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L035_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L035_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d7885f97f138402ba9fd82f8bcbac90c318a15eb3597dcc183bde25423388a0d",
+   "scales_root": "f0827c37f55d0fe0f47a5840bfa6d00a7e0ffe62bedbb7b9e2aaf791557e976b"
+  },
+  {
+   "layer": 35,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L035_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L035_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "df242f9486471074ca61b66ca7bdcf6db86ca4bc12ef2b6e209e6387a940d50f",
+   "scales_root": "9186a8473c2f1a2687bb93ea0ae48073c01566154e93c83c11bf5123aa9abf3a"
+  },
+  {
+   "layer": 36,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L036_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L036_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2972e9d7b8a1c3f8a2b418a70d6203631f175fd6eaeabb297090f099efb6a276",
+   "scales_root": "d7fac13028442048fc27a33147745118e225598b9ade8a2f279cee9dd3ff00da"
+  },
+  {
+   "layer": 36,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L036_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L036_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "fae2d57ba74f731ab3bc0536cc5f63df7b9932fb1b464aa865804faccb30e1d1",
+   "scales_root": "e7a0963d92f4f27cd34250cbf210296ce888c328741b93027bb5077c8b6bc0c1"
+  },
+  {
+   "layer": 36,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L036_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L036_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "e4d0765f8617abc2dcaef3819bb1c9279f30b4a5ae45a71fc78c30fbdc7d903e",
+   "scales_root": "a2d38632f6f56653a2e526cc149acf87392174935b5dfe8a72398d1d1476be75"
+  },
+  {
+   "layer": 37,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L037_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L037_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "21cc28c5d804d1ef6f0fd69954245e7499c44293b866381a86dfadc610637054",
+   "scales_root": "7d791e0aca0cd991e5edb879a2741599d5615b06a67050a3d4925d9bb8f6ff12"
+  },
+  {
+   "layer": 37,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L037_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L037_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "292006e76637a653ecbc75e41dfbc02a361499201280fabb0cbe3847a1251f29",
+   "scales_root": "bd3feb1b3973e594fec238ad8164189ab56d2a82130a1ae580d5fad50500defa"
+  },
+  {
+   "layer": 37,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L037_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L037_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "557950491806172079cc76ec8ad6a3253549799512254e7e2618479c2560b3be",
+   "scales_root": "84a6618a17b9975893e4318ff6174905a64e9c689f8170ca531fa2b2b154ac21"
+  },
+  {
+   "layer": 38,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L038_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L038_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ab49405df1980dc5996a3a6069e0efcfe0450640dca7e22271c4a0d426bf117a",
+   "scales_root": "197bd23687c816a51508d8fdd3669c0c5773b731418cd20ea91538019c133a6b"
+  },
+  {
+   "layer": 38,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L038_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L038_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0eefbf069249ce93c0489d542bddd5f8dcd818628ccc184d1d117105b97c15c7",
+   "scales_root": "6ef8e612e72f0fa4dd6476fd5dd0d984cd87c398de76c9d4cfdbae68ca614793"
+  },
+  {
+   "layer": 38,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L038_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L038_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "835e93acc32f8e953ab2028f626449f794156c70c89f8833b58a55fe5fe76b5b",
+   "scales_root": "3a62a5fac289e2346ce3616f073dd3fea775a801b478cc9821ba1d3f5cf93d1a"
+  },
+  {
+   "layer": 39,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L039_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L039_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1b62c3ff71968ebe27199d667b8ccb06561c05b07cc160753d5a83a389d748d0",
+   "scales_root": "effc7a088c51fb0ea62d07bed8be7b595e76209009e2ef38ea147ba881346594"
+  },
+  {
+   "layer": 39,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L039_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L039_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "becc3ad14b398ccecbd99477e8f0f032ef8c6fd5222d96dee8ea018f4f2dac4d",
+   "scales_root": "da1b1c5f4e41b111a195db27f543ce70a3b96f22cf9b50424f648a7312f900a7"
+  },
+  {
+   "layer": 39,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L039_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L039_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "3febc24b8cbd007ee32f1d339c060983751af3d4c1b004c681cfd58b10930345",
+   "scales_root": "2c5f68fe7aa96ec2eb363822b580110a5d67de9245ff2780b57726cb75b7ca83"
+  },
+  {
+   "layer": 40,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L040_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L040_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "cd6e44f32128d5e924bd385e14836c12e33cd599dbe19f33c33d840207bc6dc2",
+   "scales_root": "1f895a57f5fdbf703bb3d19bb2fe3c34029266f00a2222c1ed198a14ced02cdb"
+  },
+  {
+   "layer": 40,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L040_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L040_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a8fddf0d3f28f4864827839049ac5c795d8ad29feb48a8c49fa1d83cd301b55a",
+   "scales_root": "436a13cb841dbaf8544711c49ec1ce80f539a5ccd4dc2483489c9f88a635b5d7"
+  },
+  {
+   "layer": 40,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L040_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L040_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "556bffc53690504b36d945aa47f445ae874b33dfa428d032f34b692f4234bb42",
+   "scales_root": "4a9649f9c4b20ca76b0deae455cbbd4ed3c0385cb4e7e60010dd4d49a3c9e8cd"
+  },
+  {
+   "layer": 41,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L041_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L041_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "83353b8e7d95873f72dc0a2f5e434749402f9ffdc33b1727191f011f0c100642",
+   "scales_root": "e55980de459832d29ec5bd364caf68559517558533897e7f7b522d916b3e464b"
+  },
+  {
+   "layer": 41,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L041_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L041_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1ad7568be6037a2f288a344264a801e30a613f0c2bc943ea9a2d4dea09c8583a",
+   "scales_root": "1a9aad809ac4255cfb4872f40bb6d635c3ed57a156f88299d15236a595127227"
+  },
+  {
+   "layer": 41,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L041_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L041_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "c18ea195bcd8a62bea84a4cf8d3f30f8d15bef760c89bff65573255b2b00ee5a",
+   "scales_root": "ce4f64c69deea86e824b70cfdcb715661b892b443350529fa98c237bcd2e8cb9"
+  },
+  {
+   "layer": 42,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L042_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L042_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "582d7c8997bfa3f1478df0f16e81ef3939f43a4e3e9ee52f1eefae4c4b558813",
+   "scales_root": "79f9dc28196cc950dda8abd0288966ec71ce7112e613988222f032e33afde0d2"
+  },
+  {
+   "layer": 42,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L042_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L042_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "95db064ed4f0850d11b6a22b414791d65d0ed82486d3cc5996eacb0110717fc5",
+   "scales_root": "860872034c47f3ca71433e686735b77f444d28041247542953160f177d8ade15"
+  },
+  {
+   "layer": 42,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L042_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L042_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "61b1814fe2384528ad539218ee92c7a36ecad18b07af43fd70d6b67c61697278",
+   "scales_root": "7458952d1a79016723a77121d91d510f4e5ab08eb1081d84723ae20647c6d2f3"
+  },
+  {
+   "layer": 43,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L043_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L043_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f5155dafd66d7ab0705534ea9ef04f7d1843a97478255f6f6b534753090fb470",
+   "scales_root": "d0699c1e8bb47d9cffa13c8fbf34beebd048aa53e769c848e2c8f380c443e198"
+  },
+  {
+   "layer": 43,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L043_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L043_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "bb306df216af2c7b17d1aac5b8c7cbbd3fb49a1be89a05d16b1349fa0bb465db",
+   "scales_root": "4f506fee7ae25f64e172e409c330ab21b0b0384b17a40debc27c805ff0b19460"
+  },
+  {
+   "layer": 43,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L043_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L043_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "e3ecf48217834828e3d78667e9ac2e270efd518ac979888c68e582042bccddef",
+   "scales_root": "f56354834e4cd84bba94f5aa4c0fbd835875882215ab7840a0f2b355bd1ac4ef"
+  },
+  {
+   "layer": 44,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L044_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L044_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "da40c67c1b355dc05e9226fa1ece3197d190f27b7769e5889e6e60e669450209",
+   "scales_root": "15058aa0fe1770e82c28e323c0ee8b2e6f91fd2bae58d9162aadf2a98cd27e19"
+  },
+  {
+   "layer": 44,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L044_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L044_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "23a3cdb71b873b6dce2de1a7f2b3906e4e33784928a5e5f3d6fa4e01855211a1",
+   "scales_root": "91d8dc283c9a24fdc0a847e473cba2d13ece4be960890d458d06085ad8f04a8f"
+  },
+  {
+   "layer": 44,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L044_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L044_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "f1a9f75d4ff6d0b942fb5417352315271aa7c3de5d704ad912d0062aca1590ef",
+   "scales_root": "f6fcf19f81f5490f0732d1a3c0165a1ca8c78dfdbe376085514ee6ea7533018a"
+  },
+  {
+   "layer": 45,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L045_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L045_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2bbba0ed61d2b3b8af28eb4fe5dc31774377a2f351f6bb28ac0e6c55bb0cf090",
+   "scales_root": "84f1c92d6aa940c1a35683b3b287db1ba509be901c363659a706c513b135a523"
+  },
+  {
+   "layer": 45,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L045_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L045_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6f58fa80d90f4c8d0fa26ee138531550aee60d72f7c19302b2679f4b3eacc753",
+   "scales_root": "5e73a0a7518bb53b4882d564696420c37a3d8a2c8a4c235816efbe5f6d8d9a3b"
+  },
+  {
+   "layer": 45,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L045_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L045_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "06f3bf4e4f383c06064575f309d91059a9024f4a373f0f776cc3876bbf67a58b",
+   "scales_root": "1798ceb4eeee52e7e7f64f8841ca41f69b95870935730405a8db41e7832602ce"
+  },
+  {
+   "layer": 46,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L046_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L046_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0576cef2c7fda0ca824453ef8575e1eade1dd5d50e1eeed46f949b213ace8d5c",
+   "scales_root": "1e2db485bbc3d92fd7a0dfc0f6c8019d73843d5a10ec4945a1d9f816ea8053fe"
+  },
+  {
+   "layer": 46,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L046_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L046_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c71f00b3a7423452965602d5bf3ac7545737ebfd8287d458139c9f5a908f1425",
+   "scales_root": "d1fc1e2e7122addbc282aebcc0a81476d6b441fdd9ba84bc5e2150212f569bb5"
+  },
+  {
+   "layer": 46,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L046_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L046_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "306ebf9c109df7c84303a26fd51326414fb458e58f1f6fec61643d62c65ec4cb",
+   "scales_root": "9f07de07048d493bf8b7f9d3b3afa1c95015e149e6251a337c618cd32011ec0c"
+  },
+  {
+   "layer": 47,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L047_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L047_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0cb340f8b97191710a16d571bbf4f7293af90b4e8d5991220989d1b71929d744",
+   "scales_root": "4e18598c6e947682a7e4b2bedbdf5adbe6533a69d53a200104e01b83ced8bc49"
+  },
+  {
+   "layer": 47,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L047_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L047_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f44023a08a8de5b4ffb2ddc13a3c0c3d168f4ffcc0617e7201fb6198190e8b4f",
+   "scales_root": "a434b39beb0842802ebb154b1881d4d2122e225034164645909b6f84a733c62e"
+  },
+  {
+   "layer": 47,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L047_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L047_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "18b74b82f2e0c2455ea4d14defa0161c7c12d5dbe8efe420f88bd299a4f666bd",
+   "scales_root": "58343a1564ea5bc3587668d817dba780d9320c2f5a069f6af5a1cd94f12c26d1"
+  },
+  {
+   "layer": 48,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L048_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L048_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "de5bc08955209df77ab32264c903a936b3e94ec65ff6c9a946f4c95071a0570b",
+   "scales_root": "088071b0bd5aba129e2dd23492565a42ee30a2db75b15ee8828e4dd2918978c9"
+  },
+  {
+   "layer": 48,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L048_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L048_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f469d9202d834e9648980ca8835373f5bb0df9c5c2a6eb6bc30512881bb1e721",
+   "scales_root": "ad4632cce05f5dd02cafe2d1f9e726b5fa75f55a190259f186599c306bee5d5f"
+  },
+  {
+   "layer": 48,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L048_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L048_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "3076d1890e94523ac7922fc7ef8b9e42886e44b673fcc532762d855e9c931d30",
+   "scales_root": "c64f23b2d73f3ac8bc3c6a5ebb74ffb8e15f234c6c69dde7c618c3ef1294e995"
+  },
+  {
+   "layer": 49,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L049_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L049_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "9de9e6bd4273a58116c6d75f145b34436eb0339bbb449fbbc2c2d0a73458db75",
+   "scales_root": "f524a8ed2dde6496f5930d9270e568a3d483e95d168af59e8dbacdd5ed0451a4"
+  },
+  {
+   "layer": 49,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L049_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L049_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1ea1324fe42c8a060a13a086fc991f53866cc0cff50b7e383a8466f82cb468b1",
+   "scales_root": "f051b983abb98186640dcbcd9bd185848dc9500954118b7b54fcf139c81da219"
+  },
+  {
+   "layer": 49,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L049_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L049_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "91c2f74abb81b65a8014dcae3e6cb2ddb10e159243b8837e551e644f8b77a8ef",
+   "scales_root": "878068c2ca58ec4739fc56ce323507e0477fcf944f454c0e34c3d9fa5beadf33"
+  },
+  {
+   "layer": 50,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L050_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L050_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "313c24093109329995f46a60635854627eac8723abcf66336a369f251129c4ac",
+   "scales_root": "edd17859247add285e5eb0bc2433c65b49385e06d30156dbb28f9ccff92ffd7b"
+  },
+  {
+   "layer": 50,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L050_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L050_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a34ad6bf30558222c46e72ea0e2a67a9b43dfe6428743c88466f45bfbc6474c0",
+   "scales_root": "6e146458d5f9c38473336910e37d27de666b7035b1403b353588ec26599ab5f8"
+  },
+  {
+   "layer": 50,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L050_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L050_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "82de9c38a91e68fbfbb788112c2f99f58f0c282c3a6b8a8adacf3cbbb9db36e3",
+   "scales_root": "690dac85204feb9f21e7a40096f402e24f96c668abe4ba257cbabc74188ba87f"
+  },
+  {
+   "layer": 51,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L051_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L051_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b79ca145f8da32a6d17cdc4ebb3f9d5a485c79dacef4f35957d03a02dc13fe7b",
+   "scales_root": "b6ec31ba18c49957fd58eb0622ce75a46dc68d7c05f2bc7a8ba1246775728947"
+  },
+  {
+   "layer": 51,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L051_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L051_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "3e01f216dca682a40f3bd62945cec4d03d988ff6ee214edb13477a93c0fbcb48",
+   "scales_root": "2d78f4a2a09c0fd10cfc73cc1c3ac3cae6002ff12441565effb0e08dba9ed635"
+  },
+  {
+   "layer": 51,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L051_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L051_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "b272b040fce29c5f2fa678ea3596507e4aed7487c802139974012c541fcafda0",
+   "scales_root": "6e5321a77c0a96eaee9f314cc63d110a30f09888b56cd35451cdbe129b6750ad"
+  },
+  {
+   "layer": 52,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L052_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L052_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6873243675f637550b9668ec2c1e00c71fcf10c6824fb7507788224be3a16d50",
+   "scales_root": "c47a980351554847656a1bbc6c40969994c59eb4511936abedb2b58c411784f2"
+  },
+  {
+   "layer": 52,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L052_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L052_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4303d32880545e377e2c897ff89a77567cdc64dea37e6fd9f9e0d24070ed51b3",
+   "scales_root": "4d5c1e88316435963fedaf0f0ee970728b739f687c761067f6ac784c85c71b9a"
+  },
+  {
+   "layer": 52,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L052_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L052_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "dd2bfcd9db9e5c41f251130a614ea339dfdca1745f80ffd8dff802f8e8130fcc",
+   "scales_root": "f582c91d791e9e2ec33d89753cb404fe0b10bed16f6a434950473e7483a00f77"
+  },
+  {
+   "layer": 53,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L053_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L053_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "eb3b001439bc96bee1d4e4f0f7cf004868dea88470232005c2cea0c1c88bb5e7",
+   "scales_root": "30e449226dd0b04fa4a4d9392848c0dcef4d4a9b8adb867d9cc5520efa57e0ce"
+  },
+  {
+   "layer": 53,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L053_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L053_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "27da0f6bc80001b338c0699c7e65867a8fc850d5361ffa8a1eee3b62cc519e08",
+   "scales_root": "64b201aaf983c0fdba9e11931879193d84c237da8af50fd6b5263fdb623b4e63"
+  },
+  {
+   "layer": 53,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L053_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L053_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "a74ddb621ef919ffeb5b20bdb8d37febf438d7153a35879a1052eb3400fe4d04",
+   "scales_root": "f3f2d6705ee51f470906f5046d9584acf659e579f395a44b18d4494805b146e3"
+  },
+  {
+   "layer": 54,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L054_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L054_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "75680dbd922d8dcf83784785c1ebd75ee674e8f47f398fe80260103136840cc8",
+   "scales_root": "ff55da7c8261b9b7b5843dab8795903a6d36d5f287dde36a03bef5946bf3b268"
+  },
+  {
+   "layer": 54,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L054_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L054_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d27d25109ccc57b05b05e0dc444576bde83ffee0b871b834e083d32862c515f2",
+   "scales_root": "a51e5ce24735ed5ef190079a644aa07fdcc6b8fc0193c800e18f3824d7f226ee"
+  },
+  {
+   "layer": 54,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L054_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L054_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "f045413a300ba58c9df3d18502e1c3d0843e5a37751c272b6ad6865f2837ddde",
+   "scales_root": "f6cd91769386548219659943f5959f230c09f95b9f337cf141ca42e0ccea03f1"
+  },
+  {
+   "layer": 55,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L055_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L055_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "cd1fccbf946fcc2bbf713078c0820b67e609ac7d7c3931ef7b21023bf478c247",
+   "scales_root": "c61e414512ee3748b6a0476f4e05221bf174608ad663372a58fdd99ef4f75da3"
+  },
+  {
+   "layer": 55,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L055_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L055_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2eecc7f0bc6abc1d372d3a332033ca86eab5fadfcc522b00c3f1503fe710b723",
+   "scales_root": "bdb1dc81a0e4410f622bb8f7c980d3e6a86a02cad3cd459732193e8cf4608b69"
+  },
+  {
+   "layer": 55,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L055_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L055_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "4ef1d43eafc79b832da0461633362fcd1a3fe128311b4dcc51366888f2f9c259",
+   "scales_root": "183ce176ffcccc35814392c4f24dadc0cb0eae87e0b85a9cbfc0681b83dcbc28"
+  },
+  {
+   "layer": 56,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L056_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L056_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a5d1ce4509666000b16c8ed542853f9c13a0ccbaa6cd6c528745478c63827e34",
+   "scales_root": "065533ff1a5836047fbca22c6f9bb3a079875126b350adf912db7fcc59ac53e2"
+  },
+  {
+   "layer": 56,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L056_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L056_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4bf3f90c09e42a11aedbf447e63920eb488baf2ca617c4baa625c1dad90fd985",
+   "scales_root": "d9a2e93a3ebe6bb0f2a44d2f07679f7d0aa61e305194b8a1a2eaef9d68af598b"
+  },
+  {
+   "layer": 56,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L056_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L056_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "08bbd9587cf059c506bd9bf29330026a062326763ae75f883f8e62788cfc73fa",
+   "scales_root": "0467316b36d5c812fbc8c38aa1d6d8be4274fc3f205f96446dc362b1558f9ecf"
+  },
+  {
+   "layer": 57,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L057_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L057_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c52e147a5342d50252a95f4624318a9170c00f2834d9d6a49525993271cc8b36",
+   "scales_root": "7a52a01dbedfbceb0e4de13b5880e5994d7c5bad027d235b1b7f010089df7177"
+  },
+  {
+   "layer": 57,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L057_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L057_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "7b5884ccc253ba1e2291d37de51145ff6e862dbcf60c8c0d37a971e849d2db5a",
+   "scales_root": "0d32e68fb15de1b29bac3784d1e97d6e6d3aff9d2a5483c7f6dc145b3e572c70"
+  },
+  {
+   "layer": 57,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L057_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L057_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "0da1ddd30c3db7b722237fc2d071a4440298b97091680edc554eebb18c461dac",
+   "scales_root": "3ebef59a613b44a8854d32f09fea588d6a5d05356f671f124247e3a53877749a"
+  },
+  {
+   "layer": 58,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L058_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L058_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f5742d05b54f4b3d3a279e927b864a1f41a4225824ff1ee1116548a5f4a1a7eb",
+   "scales_root": "4f79adbdc02d675831cfd14e37f425677c84c77416bed1e817237cd9e7f2f1f6"
+  },
+  {
+   "layer": 58,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L058_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L058_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "26f541e05b992ee032194fbe82b5792d2c28d6b01584a465f0762874f79aa143",
+   "scales_root": "dd686fc987c38d12edbd37aabe8e646ad8be1d7c7e3ee66e3cfad7c1db26caab"
+  },
+  {
+   "layer": 58,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L058_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L058_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "cb4212a0f021723f11024373a7d436da44a9d3518a172917062cef2b4fb5e5f7",
+   "scales_root": "27404b307acb9a7f90bdcfb63dbc24c2f4ac093b4fc1f06a4dd71780581fe43c"
+  },
+  {
+   "layer": 59,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L059_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L059_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8c97aef27cf7d42b9bb936eda624f42708d38e7437de9f6425d8610f0f446a54",
+   "scales_root": "991aa88ee28c2251f980f64450a68fc42d99bed2f44186bbe489d86a0ad789fb"
+  },
+  {
+   "layer": 59,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L059_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L059_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8b2c0484b8aa8f91b71cea580aea4197eee5bbcd0f34c8ed298671aa9468ce9f",
+   "scales_root": "1b40d323070108e475988872b11004352a9fee5a8026f181166242ae2fa3f8b8"
+  },
+  {
+   "layer": 59,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L059_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L059_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "a06dd5dbf4b4e124114c80e000c75d4ea29fec2dee15cd28a13d15c548a28b91",
+   "scales_root": "e914d52722fa3bf098a17af7ea92962c0601e40abebedf1bed7be25f07b20ff8"
+  },
+  {
+   "layer": 60,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L060_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L060_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8f3cd145d900a0cb13fe82570e12a012ce831ab569058f1e718836b1c096dc9b",
+   "scales_root": "bdd2ecf02ee6c1a067c99642e7b083e4fea0e5c2ab2eb01445cba1f5fa19665a"
+  },
+  {
+   "layer": 60,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L060_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L060_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b12db744148e77e333c0ec2c2fb88cc83a713aac36251b90017f5f6f5d8ea1f2",
+   "scales_root": "8a3938230201709b4a8c9bafd53484e4f81bf02ba1fa11995cf6a77c7f843f50"
+  },
+  {
+   "layer": 60,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L060_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L060_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "7a6c7b324283d472d470724035d5598c13fd2d52a9a4d7ef7886acb6c7832123",
+   "scales_root": "1a855293baba992f41d8f66cadabf4bc07a4cc407f477c25fa4f709919090109"
+  },
+  {
+   "layer": 61,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L061_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L061_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "bbe038d31a941496500377c2a068127e8795a9e7c42c24f185e506735f8c6ca9",
+   "scales_root": "44dc390ec158819efbb94bc67b7e73e16d084d5c32234cb231dff6b50563d5bd"
+  },
+  {
+   "layer": 61,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L061_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L061_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b1a375171b511e8a0592137137c5540304f59baec886e73c398a1b1d57588643",
+   "scales_root": "ab0a02df91a65f1f1639796c137dacbecd830d4580daa4195c5a2f822d6765ea"
+  },
+  {
+   "layer": 61,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L061_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L061_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "0ba46f4eee3f0aac3871846112f52f06d763d41a94209d4064abcde3dadebcbd",
+   "scales_root": "89021c228154721f52fc56ddc04df6ca5a37d722687ad83197522aa4a8bddfd7"
+  },
+  {
+   "layer": 62,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L062_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L062_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5dd010764c0616fb37298eec4fcfba9edb6a8bcd9e4b3c2b36ff58ae604a9f7f",
+   "scales_root": "551d9e0075e9a96e2936450b1abbfa230ea23201904b3163189f99496ece6e2c"
+  },
+  {
+   "layer": 62,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L062_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L062_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6d28ffe758c32b55eb2334d49f247c291e931cbc4e5fcfc17476d6f47c8f880d",
+   "scales_root": "1303506f69802c367518041bcc33a72774e14008cfca6153bf94cdc1eda108fc"
+  },
+  {
+   "layer": 62,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L062_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L062_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "7162e44a31a816c3bbec946b2cf3f18069d85c56a539b819292cdaf1f44e2f09",
+   "scales_root": "16bc0683fbba6b88e7f3954be65b82c9f457ebd92db9a04ad9799f159c5d84e6"
+  },
+  {
+   "layer": 63,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L063_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L063_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "fac11db9da8aedd3e9019a841b66bc42152b8fe8465680087a386ddb0f8ddf4e",
+   "scales_root": "25554b775776971e14cfdc2be06661bf578aecffbafe35051b8ab10a624f431c"
+  },
+  {
+   "layer": 63,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L063_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L063_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "70efcf92cc1f84994b248d4f07606525208e984a2fbace8bff64f47ddf6cdcd1",
+   "scales_root": "7be98c911ef971bb0e6f9f52d9334c78a458359ed9fc0cbb332f249c686419ef"
+  },
+  {
+   "layer": 63,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L063_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L063_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "9999206b43a01cbf8c4f4a3f0d57701e2b1b6e6df077cecd8138015b7cab5279",
+   "scales_root": "e578d40003f4af911980e5a4c88c222c717a7fdf86937957759fcc17caf51781"
+  },
+  {
+   "layer": 64,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L064_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L064_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "25d93706a098db95c052e9042e532ec5dd428436db345f5a9d4812e7cb70f021",
+   "scales_root": "1b680b70c690d00124a72ed61ccc818eb09378876510d4339621f3519b523de2"
+  },
+  {
+   "layer": 64,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L064_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L064_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c20a3b2e1b9a48b72d660d3625fd46004abbd54a31029e4edd12399ea49ac762",
+   "scales_root": "c6e2d9fd9669a0946fa77604e32d34cd2fb5f40e32bc535f9b2ef30c5c99197e"
+  },
+  {
+   "layer": 64,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L064_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L064_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "d89099e35ddfe57854e5ed9c1fb0edfbb08c4248d14414b716a1bc7130b91be8",
+   "scales_root": "550f461d0593c9d83de35bd6adf0c472514f551953935303d71ed550c42d7eae"
+  },
+  {
+   "layer": 65,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L065_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L065_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "86c56626e739a7e07572da8fda7cce1a17e221bb40d963e06777d468123b7555",
+   "scales_root": "28c7b473d54219bdde33ab68e73216f4abff15e5e8ebe1fb3529f301efbc5389"
+  },
+  {
+   "layer": 65,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L065_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L065_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1b0a58c33ad5d9a9928be3d8a6a973319f3497aad5f783068d12aa9c9bd15330",
+   "scales_root": "74cf2aa5ea86b44c449789b58cbe6d0cf3bfd3bed34902c2487ccc9f28eb919e"
+  },
+  {
+   "layer": 65,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L065_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L065_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "f82f0aa20e7a42cb4121129ef31125837418b2c282a292bacdd4d20395f3498f",
+   "scales_root": "29004f46b20c6eb285b52d6a826059747b71d6dd0a37f196a59402300458f450"
+  },
+  {
+   "layer": 66,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L066_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L066_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8e731481f031d2b06e4ad31a0f379fe54114fbc73e0f9939b4fbd9b768ca25ce",
+   "scales_root": "f993e1578459aa62524eef9bb1cbc3bffe4ef3c84ab5a93f62dfd5b2f1663d20"
+  },
+  {
+   "layer": 66,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L066_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L066_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d5d86560f8fa9c13096fc2b558c780d714f391da176475fab9654b746160222b",
+   "scales_root": "d308e0f397ff144c9de33998a03810a8988ed42c0431b7ef4947c0d38dab9b5b"
+  },
+  {
+   "layer": 66,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L066_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L066_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "05140e91546172d32dca4d331cfe31921796cf77555af484707a21f652db88e1",
+   "scales_root": "12dbad82928ada6a3f28f5a1e7502b37df70d1c56099442a9150f3ae1730179c"
+  },
+  {
+   "layer": 67,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L067_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L067_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "273f48c9eecb69171a6ce069f4c77eb54a7e3ac3b3af93ac188d457f61f05710",
+   "scales_root": "0dc307bcdf6c0c955c0b901b068922edfc7832b68063cf4c6bd282946d555898"
+  },
+  {
+   "layer": 67,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L067_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L067_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8887b3d8c9f928fba02733ac07eae8927af481fe8a6e6def34c0ff7c7be6ab61",
+   "scales_root": "ff26ae1d6f344409e3fb583ba5edef3f680b126f522b7f0c85e6ecebcff838ee"
+  },
+  {
+   "layer": 67,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L067_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L067_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "c997d8711cd14156f4ae2c0b22a08234b759ea277f5a6dea01acafbfac22ea72",
+   "scales_root": "1e44ca3368528fe2d943daa91fee60336b52a31c2655fe9893280498f52eb3dd"
+  },
+  {
+   "layer": 68,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L068_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L068_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ed29557a07f4c29eb67177ca57a12403b4e99b1deffd93b7c90a328cc659bb8b",
+   "scales_root": "c1cebde0b395a3ffd104db2bfb6c46923ce5f541d5f4203d19c9fd570e69eba9"
+  },
+  {
+   "layer": 68,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L068_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L068_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ad0beac3a6057bb6ed54734b886d85413fc040c1b7915fdd82d82269bcf6f7a9",
+   "scales_root": "d6b1ef594eb97fbb6c84a17efff076f644fd6be44c189ea87869ff1246bc79e3"
+  },
+  {
+   "layer": 68,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L068_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L068_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "27cf73bc4857f3f94368af76baa83df1a681eda04dc560709accbc3e2db7f040",
+   "scales_root": "b476cd8a2df28a2a4115ac4cd5920c63781871dc63e84f8fe017f801bde1acbf"
+  },
+  {
+   "layer": 69,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L069_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L069_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "500cf0eee2deec00298af44279d5dd4b8e583b33f198124817bce295d3eb296b",
+   "scales_root": "00c2a62401494851269a2189d061edabf64b78c6392d359ba4894718969845e7"
+  },
+  {
+   "layer": 69,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L069_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L069_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a4b9b7f0c53704441bbc31ee8745a23d94491b529dd0680f42cca00c11349cb9",
+   "scales_root": "64707e7b7ce1701b621f3f0316aaaa96d3865e7149ee1c82635985c155e37a77"
+  },
+  {
+   "layer": 69,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L069_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L069_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "afc34e5b832f2566088607fc9340ba6cdc99da9e0f22e5d900d30496c88f7564",
+   "scales_root": "9f129c8b2d1e507d95a2f45b640dd36cdcd74b40b6c9a7a5561635593dc6d0bb"
+  },
+  {
+   "layer": 70,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L070_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L070_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0aee0151179e56094f4b4416bdcafbf50a04a28e45fab8eba9801095c3e4bc2b",
+   "scales_root": "25793f7e01fb434ea0fbf16429a9b617f4e68c964f35844835ca0fe91c8d3be5"
+  },
+  {
+   "layer": 70,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L070_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L070_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0262bcfd71181cf6c8719ae83efa672b104bd92d4af091290beb41c2c26a88b2",
+   "scales_root": "ff749fbc1fb4670545cff5f141348d7de040d6a77341ca74740819bcef8c59c4"
+  },
+  {
+   "layer": 70,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L070_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L070_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "43aed53e1ca5bbb89cba90c0f45c9381bd6783cc340b031845c52d4544779433",
+   "scales_root": "576836fa45b7d674a962d07cfe5af862ec27b3c30dacf7d67cd492843d7ee238"
+  },
+  {
+   "layer": 71,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L071_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L071_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "26e9b7a4f64eb97ec7090f02e21e1c9136fb05477f3c6000d0626f8e1938c6de",
+   "scales_root": "a0ebf465a8e13080972b45c1445a000ad990dbb7726da569bfa0b8b3af742fef"
+  },
+  {
+   "layer": 71,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L071_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L071_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "127e25ff4a331d2807a4b9d25a6df0e3620788fce9b5be14843922915620512f",
+   "scales_root": "79121b9b8cdfcf12ef4075c531e0e843ff3661140ad7a619b9e0bed97d49ebc9"
+  },
+  {
+   "layer": 71,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L071_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L071_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "19e8916e60ae577176662b1e2bd0d6d6188c655528a4ef3833c8822814da5926",
+   "scales_root": "039171e930e3ae0beb6a064b65ae0ce05f5b6d2e6500e35b4c25b5bfc55596bb"
+  },
+  {
+   "layer": 72,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L072_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L072_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "358f59f84e3c57e6362b6b8a153509ed297a8c6f5a5d70001ca04b0adb2c6ea8",
+   "scales_root": "49588ef594db888a0d01a48f91af37d69cee734a25a528b76d65f1394528b10d"
+  },
+  {
+   "layer": 72,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L072_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L072_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "03dd3c059808ddc279704f5fe71c5b7a1b950f06510888112deb34285fab4698",
+   "scales_root": "6f598e05d8f28b253a05e22cf55f9074767c5a30507f683eb639eb8678329332"
+  },
+  {
+   "layer": 72,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L072_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L072_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "5319abd2be189245e09ec8fb447cdd2703ef7652246dc64faa7c990a04ebb673",
+   "scales_root": "0b6334af2233bf482b4bcfe2b36dbb235dbd413a883a0d5bc6baf19772a11952"
+  },
+  {
+   "layer": 73,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L073_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L073_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b360f17ddc79a3f0b2fac42c9c4bdc6d8f09d7e1b73c6a5374a51ade15597ca9",
+   "scales_root": "5e876e6d6386c48f678d66e3680551e8c5a3b9bf1ea87823c44e4333878e9432"
+  },
+  {
+   "layer": 73,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L073_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L073_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e6a8d7c96b6ce352e5f499f9164cb409540228ce18ac9cf7c07a584bf7b089ae",
+   "scales_root": "b7c58b8727f1d59cc918376b5f42cd09b7f97a9bdc42fde3e61fb4326b1ed875"
+  },
+  {
+   "layer": 73,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L073_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L073_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "46902a48e286909e482e92a0a9915b6c079980ca4c3d979f13913dd04dcec582",
+   "scales_root": "b7dab066ad2d87d7fe90848ab46bfe66c00940331f6e697219be08b6fab229a9"
+  },
+  {
+   "layer": 74,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L074_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L074_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f1134b70a2cec06a1b95c7772fc479fc9c3b2c2c08743d8223ee157ac724407f",
+   "scales_root": "396f23fe45e1c683ad09ad0d4c74efe032fc19b152f7186a425c8c256a79a7f4"
+  },
+  {
+   "layer": 74,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L074_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L074_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4712b2b699538c9cadfc5ebd0d5f1d4d559c78243cde920182426a68925d50cf",
+   "scales_root": "1d34268bfcde857cf5887f8d6dcb7e86aa40a5b4e13e17e78b8ed587334c9ffd"
+  },
+  {
+   "layer": 74,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L074_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L074_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "0f37218af9f22f5327a31c1ab46456d8282717603cd434b0f60b0303aec9786d",
+   "scales_root": "ae87bb873218a555c719a49b17e921eb1870f128b7337cbe7da47fd02850f716"
+  },
+  {
+   "layer": 75,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L075_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L075_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e8b1b3aa82b0579454a51ad01f1c7eed11fdb49482c81488fb6f16f7c413ea1e",
+   "scales_root": "7a6b57b3490329ea0d78f32ef136eb6d5bba3ea895539ec1fd346361adbfe51b"
+  },
+  {
+   "layer": 75,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L075_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L075_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d6ab2cbeabfdb9a497fa2229dc10c5275aa0e3f34534d8b800949799a970b616",
+   "scales_root": "bc6ea3ecb58577988f223428043a95786c9bf890aa89028055c86b5400f7a484"
+  },
+  {
+   "layer": 75,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L075_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L075_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "24fca3b3d42ab8a0636bbc31259181d9a02dfc2b693d390a3e6999dc16f4d9e0",
+   "scales_root": "bf7cca80bd811d74801aa95270f18740b78ecf75a099a58e24bd257aca94a9ef"
+  },
+  {
+   "layer": 76,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L076_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L076_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "9eed452bdfd4341224728bdffb07d231362915b507ca8a35139c27bc8b16a450",
+   "scales_root": "397d1b0843b830c33ed38075ea65b031c8200575a15ee0f006a54978d6bca6dd"
+  },
+  {
+   "layer": 76,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L076_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L076_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5ab5b362fe2893e0384bce2cd18ccff0d5c0965df54e8f52dded00f65c202d46",
+   "scales_root": "c4fa661c8449854eb670cd7eff7bd111eab0435b4b8985bf035068f62c15298e"
+  },
+  {
+   "layer": 76,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L076_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L076_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "acdb142dd1e21e7fe21cde577addf1de3981630397aaa04434d7b10b82473246",
+   "scales_root": "072c9b1a308155a813aadac90a85f4894b59204fdebf8dee2bd05f082db318c9"
+  },
+  {
+   "layer": 77,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L077_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L077_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ab85187ce9758696841066ea1bb6c02f74c581522ad24998dc64f2c2534ac7ab",
+   "scales_root": "aed44cbc5aa8588d394787908c935a646feb623726a917192a5e35e279ad69c4"
+  },
+  {
+   "layer": 77,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L077_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L077_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "138176fc25b5963fdeba736244c2a8441385547ba00fc0bbc42609e4eaf74d8c",
+   "scales_root": "ac665ee22131a02719eea7e2bc02840a22332408fd3ed76ae1596724245b1cfa"
+  },
+  {
+   "layer": 77,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L077_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L077_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "4d0a9f9e70c843fa32a6125c20b29e3d200df935d933d10dac7456cdeca761f1",
+   "scales_root": "22bb9b623b4bb1b20b524ea87f6bae1723f617fa54717a0f0ed7247c810cb837"
+  },
+  {
+   "layer": 78,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L078_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L078_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "99c9d4844299b08cea7abc67c5ed69ddd95b3b61f8d98a65078c406c195cffa9",
+   "scales_root": "ff956fb0df8eda1fe3ad82b789309f27baf7a9c212927109488200ae985c5cab"
+  },
+  {
+   "layer": 78,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L078_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L078_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "dc0732e4a72a3d09c0185945a0195b4dbe04a4623e22ae05472af931d4af8930",
+   "scales_root": "fc5d9d5c5c41306f065866bf8333dc8383fd4e886776fba70224124bc7830632"
+  },
+  {
+   "layer": 78,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L078_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L078_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "e76077428274d8c0c2f3dfae38847da8535067c0be53cc9349abdebf142044f5",
+   "scales_root": "c70965428d1837962e44f136680a782761854f34bdb980f2e3246505891fb4d1"
+  },
+  {
+   "layer": 79,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L079_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L079_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c3c83f9c44736d21ca6dab872e0f5241b657054679e9c95d6f887a26fc52b53f",
+   "scales_root": "55d1d73b022e67b02037c08b370427bc72fe9cb3e334ffc38eaa569f8a243058"
+  },
+  {
+   "layer": 79,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L079_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L079_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2fcf37ba774b1bf6f7a0af302b663222aee47d65f758101bc32758cc3644a794",
+   "scales_root": "32d2a88aa42207b8b2efb6eca6a9fae75332a3bb09b9394b6684b10aec3f5b83"
+  },
+  {
+   "layer": 79,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L079_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L079_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "4ff7e345f0cf5ef49378c613cf8138136713ba5bf49f01eaf80849bfeeb9a99a",
+   "scales_root": "cb74f3862277c8dbabbf5cfa4d63dc4dcb2e8a038f957d676dfefc91d7f60ced"
+  },
+  {
+   "layer": 80,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L080_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L080_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c13aa71dc58dadcc6b797972d820fd107d408675d770131bf3d30ad2fd582b2b",
+   "scales_root": "23b3dc86cf6b5cc315866885bf31f743d81c3e1216a3f20ef35d2d69a7b27308"
+  },
+  {
+   "layer": 80,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L080_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L080_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d6de63ba849d1be399b85fb732516626a4c64a9617749774cc619f1cef2e5892",
+   "scales_root": "e149cdbb57fcb25a58b8d6407537e605548c4bcb247b29f1f1e12cb767f18063"
+  },
+  {
+   "layer": 80,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L080_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L080_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "a4c261b4778f5575cbb0aac8e130bd54d9e74a364983678ddfccd41d7cf15970",
+   "scales_root": "de67e8b2fa84fe0285a442fb93fe3c5708d9f3841d843fdd6301b3f71b965fe6"
+  },
+  {
+   "layer": 81,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L081_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L081_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "907fede93f259cd1031b310d5eaa4893d4bb55f85cde9afeb78d45ccd2a19b6e",
+   "scales_root": "31ef9fdee215a60fddaf7d7fc70dfd49694c989331786ba0c910450a4df171eb"
+  },
+  {
+   "layer": 81,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L081_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L081_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e17f925167e21a530b034941c29a326d15a332e8e74659de525b1c85ff91df4e",
+   "scales_root": "e922526b5023ab51ef530a44ba9f5dea8a277ce614a5a245634a1dd483d4afa1"
+  },
+  {
+   "layer": 81,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L081_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L081_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "540b76c88ae63b7ab7132d0be4cefe4d409babd51e1c7f08514880d034c7bcbc",
+   "scales_root": "39e19112c93bb6b082c6c3aee5af0f73bd615dfea28b048b3079feeee2cbb2f1"
+  },
+  {
+   "layer": 82,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L082_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L082_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "aecd782771c2f6a59c929e95d444ab9a7a6c74d3784465ccbc9f2f8b7fe819fc",
+   "scales_root": "bdf97010c9287c92d94840d7f95d409e3d44d3a3a793c1f41312fa01423cf738"
+  },
+  {
+   "layer": 82,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L082_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L082_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f07f1c18c540de828ec80e40bacf5dd25708a93316baf8717455a097bed750f4",
+   "scales_root": "a9ad4e113bff5c95bd54b3ba6e61ebbb3f4189629b7511f94d53b88477661dba"
+  },
+  {
+   "layer": 82,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L082_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L082_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "628b77016e5efa830b58de6b6dd46f8857db0891fac75e5494fde935c62a6d92",
+   "scales_root": "338488b4fc10385f26b0b402af4306e20a0b6009f51cfd093c605f336a5f4063"
+  },
+  {
+   "layer": 83,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L083_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L083_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8b681b34af2b60f2539b55ad7f2ff90ec576437c5b56ef1434b27fbb1cc25b06",
+   "scales_root": "09ecc24b9f331c718f41eac102e43f943cb2c3a4f500fa335b1d973e336073fc"
+  },
+  {
+   "layer": 83,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L083_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L083_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2cea7eb7ac484da3dce424d9d650309ed9be33927234c0aa6312484862d42fb5",
+   "scales_root": "37efc0b94c74c1954108a16f9b4412b677f90a4fda03b79173bee33ed483999b"
+  },
+  {
+   "layer": 83,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L083_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L083_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "fd7024fbf6ac2aa2c16517fb7b6d25f0215b1543a5c56ea96f8bbb5ae3538593",
+   "scales_root": "ade20ca2a1f4837061d36362e7adbb03b0bd006a9ce4b651d40eddd2f32ee44c"
+  },
+  {
+   "layer": 84,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L084_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L084_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d5de8fc0289490665929e26fbedb483e195618fa87c232f58f3112dbc2e3a8ae",
+   "scales_root": "23b8766fd47f39763c503ca4172f390cdf54919f113b087830f0e6ba7692ec0d"
+  },
+  {
+   "layer": 84,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L084_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L084_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "9115c55be31d7cdcf5613ed5a5909d3fbe321ba4b07e04ac50cb869704fe7735",
+   "scales_root": "a4f1ef5ddd83782c86bfee449f49108c4aeaa82bc93dd18d88d6e13047ea56ac"
+  },
+  {
+   "layer": 84,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L084_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L084_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "0204884a606b68a4cbc3efd3499ed4a2d19b7a49521ccd057f79896629353a8f",
+   "scales_root": "100d59a4a82213950e75bfa0073adaa698f8a1ecf77d1ad9b51df1062688b2db"
+  },
+  {
+   "layer": 85,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L085_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L085_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5815217f37c0d39656c92b66c27fdb36b4ff6f0b570b90833aa6a6e894fb1463",
+   "scales_root": "aa135bcd2b561b42d9fcfbce8948a225651931756af6be9eddfa23060baf18d1"
+  },
+  {
+   "layer": 85,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L085_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L085_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "871e837715906ed28421be9ad04a187c7c242900cf7c5224b274bf652431a100",
+   "scales_root": "3ec9b97682415d3c067551e4f23908f8c8e9c3c8e683178e6799e527955a25d4"
+  },
+  {
+   "layer": 85,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L085_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L085_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "1600a8f95dc1e3d20764561ed94bcddbd241cc45f1d5e524b6b90032d6f94cb2",
+   "scales_root": "2a4156f3bec3268fa14415ed928238c55702efbbab2ea91832a84b21da823bf3"
+  },
+  {
+   "layer": 86,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L086_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L086_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a9759952adb4b183da877605d876470d48765237a10b00c45c78405a8c93509f",
+   "scales_root": "24911bff0dc3ad78ee5a6e9d3e4b5297bdec1371922b3c5f2b90cf5a06234a27"
+  },
+  {
+   "layer": 86,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L086_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L086_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "62a57da43ba50379c9a7b4aa600bcb166b15838d9973617c11beff83aed84595",
+   "scales_root": "6018e1a610902e4d20119e8f7fdba7b5fb2b2bfdb9854be25b61c872c0d3aec0"
+  },
+  {
+   "layer": 86,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L086_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L086_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "ff2d395a4f35be0bd3f3440babd83c2f44d70d5166019a661710ecce2b4d69db",
+   "scales_root": "c6adff533edfa65f2220314447fb89e876756918e53f14d510f6eea9c9a73394"
+  },
+  {
+   "layer": 87,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L087_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L087_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0ce52390424edb96442c17102ddf2c843b41c51e89c166dcef910fa445e885a2",
+   "scales_root": "3ff19f76ca7e160e1fc558db7992f5e9d8163e0d62db4f36fac861eab07bcd38"
+  },
+  {
+   "layer": 87,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L087_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L087_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5622c7948abd156cfcd3f820c952400e8a2444c0a4811a7cee0e8c9f9a07f3b6",
+   "scales_root": "2394f026bde2efe0729cf7d35d269a0c5761211d640afd89030489b0e1c0373d"
+  },
+  {
+   "layer": 87,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L087_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L087_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "60c99ffe3bec303b9225178c18ff885329e5dfa5374b850b06000b476f30971c",
+   "scales_root": "32cac51c636db26b3807947748bfff99653f554863afdb4ac81fd762ddf8c393"
+  },
+  {
+   "layer": 88,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L088_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L088_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "42ff17e647ff28827dc559fa4d6eb0f8b1a9bbda3934149ab6dc2940cd674d67",
+   "scales_root": "8608ba1f36de4703e078984dd2c2ff9069dd799ce42c95bb73ad107f31e78f82"
+  },
+  {
+   "layer": 88,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L088_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L088_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f74183059e48bb75c1966b25250c9307d433dc5ebb1c2827d207f123ca8f456f",
+   "scales_root": "308335f591d34ca45fac5d915c1af9a1c96391b1b38f9ba4a9b20c2e1bc927ad"
+  },
+  {
+   "layer": 88,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L088_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L088_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "3650893f9d2d3d99058e023c7a9e3f8b2b311e476fa6c9ec6125c6329971ce42",
+   "scales_root": "d94405e85b47fcfd116759fbe9856f4a48ed351f096ea49de96967da5db1bc87"
+  },
+  {
+   "layer": 89,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L089_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L089_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "51248104288d56997a79b762b306d26b7c8c3a88d766e8020a7301e225fe1f28",
+   "scales_root": "2c9645d81f539675ca38d218f76bf4624584cd621c2c544080586dc00e6992ac"
+  },
+  {
+   "layer": 89,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L089_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L089_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ea53ddbb66cb43890163ffea229ab6c23b057a3b8037e0f9899491862431a980",
+   "scales_root": "eb53fa16431e2963de5434c97322ee58d96c408bd2e198faff5bb5b24c5302aa"
+  },
+  {
+   "layer": 89,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L089_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L089_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "f830d18e1b258ee71cb08833d079c82bdbb878343a238aa77998f4fab0934738",
+   "scales_root": "cd3a8c7f173076b1274452ef5b6c2dab82a73b77f1f8ee1ed5ccfa59a471f175"
+  },
+  {
+   "layer": 90,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L090_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L090_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1a066e9609f9671ea4eb270db9802c980c16152ae95c1912658d2641809afc1f",
+   "scales_root": "26cb3beaf54d582e6d838a4fc97ac0e52fe09e6da87f1480d0462e0cc64e35d9"
+  },
+  {
+   "layer": 90,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L090_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L090_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5e67bee618c2959e237f17d63c58c9c264dd7a4fba3a87d074e42d21b7955c53",
+   "scales_root": "5241d59d599b179ac3c8ff73371b423d2f2e6ab7620d57f937ec45f9adce0673"
+  },
+  {
+   "layer": 90,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L090_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L090_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "8137b8637d6515a4a1892f79a416cd9f34d8e168cf9a9b1230f6ed94d554d35e",
+   "scales_root": "4734e57e2f772535f7ad7fd675fa24a7302054c15aa3eaa84dfa21996517b6fc"
+  },
+  {
+   "layer": 91,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L091_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L091_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "bab35a3e5c22186fe087f481503f4dc49c239ab71f9d07bcaa5583ed74c55f62",
+   "scales_root": "bfba474cbfe5ac2f338ba371478b085d435b557ddd4e9d53929f138d2ef25b86"
+  },
+  {
+   "layer": 91,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L091_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L091_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6f432088c24c262fbd2fd2c8aead43cf3d8088c333790b8b2397b11c3b9db2af",
+   "scales_root": "e0b211295b530c84f1122ff840b56fd1aed2b0a28ce20fee151ecd2e2ba945eb"
+  },
+  {
+   "layer": 91,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L091_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L091_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "d3ca7fd24d12ee11916280bcafe5dd2380c208e8ca9225af9b0f8599e833d64e",
+   "scales_root": "5138e356a1bbd4441bb4e549f2c35854d69f65fb527ca56bdac9b1e0dbe58a27"
+  },
+  {
+   "layer": 92,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L092_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L092_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "7aa7cedea08396dd90de0a34755decd4dde942582ee042f3d4d1e6414b9d4908",
+   "scales_root": "3bd9906e04ec233e1664d9fb9b1ce0e99998db0f56bb430af52a4d939d94bc99"
+  },
+  {
+   "layer": 92,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L092_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L092_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "8cdd657a72a93aec77bbe359cacde87a568593447d2d24687ce684a0e905d875",
+   "scales_root": "76e66c9efb0f463632d9a674099c56faa9ee9b8be7ba02b6c99766c2540c53e8"
+  },
+  {
+   "layer": 92,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L092_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L092_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "c55465557fc2c65a30089dd9206c7284fb9254b8f2710e6e39735ba044043b6c",
+   "scales_root": "74fa7f40951314cb0fa1ddcd99b99604d249cb3194762fce3d59c3b9a8e586e8"
+  },
+  {
+   "layer": 93,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L093_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L093_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "09c254e34fc2a061a04f9823e2ee3b269f4730cae25c7153d5aafbc8cdb97705",
+   "scales_root": "d2a0223cb23c73817eaf88ed2aa8748e7c7fb0c2a07aaced940b2183fd9a1aa9"
+  },
+  {
+   "layer": 93,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L093_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L093_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0b803a476a10b9586a7613617b6804b529409ccf0e4c1989a0d27f2354d91081",
+   "scales_root": "5d4fed757347d45f23dfb0e4cabc0cad56125d81233f9d6d62e62bb5f935712a"
+  },
+  {
+   "layer": 93,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L093_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L093_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "ff5015d351a20072e6a126a8879fd34b70249f0beaaf41172920a6a74da6cc38",
+   "scales_root": "c735a731e1d2c73857e2a227b3bd2b15c76fdab343092172d373927859bd6d45"
+  },
+  {
+   "layer": 94,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L094_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L094_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "067b53c3dd4277ae7fdc17c99236210a1d4d306aa6774ee881fb61d62485eb59",
+   "scales_root": "97bffe321e68fac87cffc9f9b7f6e529ec2345c994d25e9e34851efe73dfc2c3"
+  },
+  {
+   "layer": 94,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L094_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L094_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "3a0a37197d21beb2603da725d1d81f754300078601284ce06f3b30754bb42540",
+   "scales_root": "91993986f1115c9dfeb4f6dbcdd3e98c0f425063232ec5c8058ddf8f569b21d1"
+  },
+  {
+   "layer": 94,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L094_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L094_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "099f42a6c9366513994a9974979620166751eb1c8c398a8753073c266c234628",
+   "scales_root": "37c3a2c80197a919a9446383b5fa577132accaa67c5f9d2a9d56fd78fc7d9d47"
+  },
+  {
+   "layer": 95,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L095_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L095_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4e951911ef45e166d478fdc89a0b51d648f43dd3563e272a5f00e3f2a0b82484",
+   "scales_root": "64d7f829029c6ba5608fa63deefd9776ee3a483bd497f009ff518bb921627a98"
+  },
+  {
+   "layer": 95,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L095_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L095_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "aff1093f4bdbc89efb4190fd56bb12eb62cbb39df154899d4782eb3484d2e13c",
+   "scales_root": "0e14a3f833bff7ab4291fe8e866ea5770f8f7b7efb250d1ebe0a55b0a7d42cfc"
+  },
+  {
+   "layer": 95,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L095_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L095_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "3aaaab56f11ca6b0896f70e6e50b89780941838e857685e6581838dce5cce7aa",
+   "scales_root": "62849bde865501704ecd32ab212475d693b8e2e9787162d1b7adfed86f157229"
+  },
+  {
+   "layer": 96,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L096_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L096_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ffdb6d16165536b1651403ce9ad115f100bd3c7e12f068f12bb49d101e509029",
+   "scales_root": "cd6cf8c91af9cd8682ca1f285dc92fafea2f2caa2528a51e6636a7b9ebae4b2a"
+  },
+  {
+   "layer": 96,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L096_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L096_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b6aedde9a364fc1de1ddcda1b5106b8ae2b04338239b942afd6d4d445f1ec046",
+   "scales_root": "4d0195d12ffeab106f91734877666e0ef24feb45d67fa7f267e0b493468ebba5"
+  },
+  {
+   "layer": 96,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L096_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L096_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "554760730230ead57ad6621210654bb6492ed3886afb529b390526e760bfbee6",
+   "scales_root": "68f9c0f9ffbf9d502195e82584fa8995ee7722137270306903914663e08e4f36"
+  },
+  {
+   "layer": 97,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L097_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L097_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b62836ed59307549e2cd7b1f54268e8da38af13faaec183def4e19167dcb3c7f",
+   "scales_root": "84226bcb1a781127dc42cb73fe6bc4c4f9fa79896c5348febf9489f9e6d1beab"
+  },
+  {
+   "layer": 97,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L097_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L097_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "cee672620201357aff8788e9de236d7c36ff52fea7ecaf99af0062dbcd2d51a3",
+   "scales_root": "fdfe16ff34dfde29ea7c4253467768ad7e808c0931f3d8913bc2963c6c13e599"
+  },
+  {
+   "layer": 97,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L097_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L097_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "a6fa820910ffa9249ac88e0e4c7c2686e026c68654fb774222b10bff12a0fd36",
+   "scales_root": "0cb3f43e824aa5937bb0d7fbcbe01cd548fb92280397c152a82c5adfbc521697"
+  },
+  {
+   "layer": 98,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L098_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L098_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1261cf3c338fba4ec7b8ba23323eb191751b980628201ced4cc8d13d3fbbcd76",
+   "scales_root": "ed685a5a02ac7f5769410562a8154d8f6dc85c15b63a9687f223eacfb7293bc0"
+  },
+  {
+   "layer": 98,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L098_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L098_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2a46faa40ae0b1bc8bad8c1211a9760a0b096f67adf963429648d944f5314dc5",
+   "scales_root": "0d8a1fad0385deeab33a6db5ce5438a9a6357af818ba5c97db4e5d25e9897755"
+  },
+  {
+   "layer": 98,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L098_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L098_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "28b37a7e6309e9b23b77dfd65c9da3f200a7e41a51319ae867d711bd5c33a37e",
+   "scales_root": "d3d1cb2940d405ba9caf9fc1c0b950d863abbe94bf5b18669b0a6695cabcc611"
+  },
+  {
+   "layer": 99,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L099_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L099_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "99b88086df743eb064ffd32a67822c5d8149edf4dc6e283c55e3867a5751ebce",
+   "scales_root": "8d17d578b1e96791eb50c8a3161f13b1a8dacc196f9ffb7566a5b1984030ac66"
+  },
+  {
+   "layer": 99,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L099_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L099_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "d4e38ae9a250043819b92958ade2e68269f46fd9727f50af267ef2105cf0a64d",
+   "scales_root": "d9216ab765e6ea1a4a436e4113ab252e866d334ea5b03c9600266dd5198287a8"
+  },
+  {
+   "layer": 99,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L099_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L099_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2ffe848b89c714cb5fc1895870917fda6abb23ca0a95ff08eafb15243fa0a103",
+   "scales_root": "01601b133eba9a7b08ee8d96f207a4f8a30ace026eb58993f2fb20e321576ceb"
+  },
+  {
+   "layer": 100,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L100_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L100_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "3a3614a701aa6949ae2dd2066d16e307beb7ff54e7230a2bb5b5cdb8f6cacd50",
+   "scales_root": "41b8c4ba90b3d07ee5e0a5dded5f78a3819e253716536a9149dfc3efbe97a918"
+  },
+  {
+   "layer": 100,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L100_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L100_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2e945a1a38c81fbf91b8bafe92a8431c717f472b132ec94beef58d556f11468c",
+   "scales_root": "f0368f8080bc162e4593f32e79c47da5d38b24cca7aa434b5734abff1e2bfdd5"
+  },
+  {
+   "layer": 100,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L100_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L100_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "55bc91e12d7eec6e7bb11528befcaba7c1c64fcef73da47d7f503c42e9ae7ad0",
+   "scales_root": "abfe249da9cf79aa2222b46281f44cb3ea72c00b89818e56e49b33fba1a93de5"
+  },
+  {
+   "layer": 101,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L101_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L101_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "65ffe7c6dba888b16aae6e52252b9d51cf5478dbbd39453869f0c76358bc06a9",
+   "scales_root": "3856563b97707d513396996a87a437c8cce55ba7e3c5cd191f2ff49249142fca"
+  },
+  {
+   "layer": 101,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L101_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L101_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "309d24eb1e5722abefe7b641dee36c3dd4558a04f42aa11e2f14ee9d12dd8d3f",
+   "scales_root": "94aac7f4da5054b8ffc726e59b1c931a21e60cbe24b28d2eee6bbc79338a1bc6"
+  },
+  {
+   "layer": 101,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L101_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L101_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "cdce574fa365f9f0ae6632a2e4ceffc509f47a2b815d7ae22c5965c90539aaf8",
+   "scales_root": "f4525d141a0046cc0183fbc8b0ca6de7d8dc3d464a11407213e948eaf19fda14"
+  },
+  {
+   "layer": 102,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L102_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L102_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e9ea169f42656eff0391f8b290ad69d0079e268f0130f3babd5b4d12484cceef",
+   "scales_root": "1111eb1499136e74825a5c9f4bd5f9a14a8f59d6009a955fb5aa04a995217f50"
+  },
+  {
+   "layer": 102,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L102_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L102_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "882231c6e957139f77ee4de1448bf6e744fd267a080e7495760d0139338ab157",
+   "scales_root": "74411bbec66e69c33f9348fda0ae4634b1febc82f0e5cac94c30eace9c638cc9"
+  },
+  {
+   "layer": 102,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L102_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L102_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "88556a0ca270f775c60260c91ebd605356512a2008897ca16a65941419da7919",
+   "scales_root": "be0c690e8aa0af55d3505b11fe24bea53e90e509373d2f24a1f9a35823d48b52"
+  },
+  {
+   "layer": 103,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L103_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L103_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6bbff52f589604370f7a4ee5bcc329590ba75a08f12c60d96cfc456d0181ed29",
+   "scales_root": "1a43573bca33a6bf1d8b591f388819f3246483d36694e735d17cd59c1d781748"
+  },
+  {
+   "layer": 103,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L103_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L103_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "75096e51800fda93d0973b216b3bdeea8b7565236a24230541d69711f5ebf3ca",
+   "scales_root": "1972b90b2cc514620312d5c9807e4ac585edb49b4c0d48d5902d32da5b45efc4"
+  },
+  {
+   "layer": 103,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L103_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L103_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "0f3d61df3e739cf126e1e23fa7a18b38f4e71e1e9ecd3a11783fa56af0509a58",
+   "scales_root": "3f950fb734584a8beb8b6a454d37c98bfa042fbc3f468d113d5f2960c63342fd"
+  },
+  {
+   "layer": 104,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L104_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L104_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4d75406ffdf8409512494bdfb42560c88040aba2b34de21c4bbed04b811830c6",
+   "scales_root": "d762abeede20612d5155db85cf86f5b319c5997911839373c07437acf0a90956"
+  },
+  {
+   "layer": 104,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L104_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L104_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "43dcbd5ca556e2eec2b24b812b420457e7048b984b8cc7c42ec0faf158e131c4",
+   "scales_root": "c50548bce3dfcd4dcdc8059e967976f417be885b7cb0eb29e40ff61749e53358"
+  },
+  {
+   "layer": 104,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L104_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L104_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "ee53ccf0fad229f4d115eac115faff8f18e1556fcfc02c834bd57be6133aa587",
+   "scales_root": "acacce0515908bf481621e0a76ea1339c2746fd65a2d68025312c12ee2f0bf91"
+  },
+  {
+   "layer": 105,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L105_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L105_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "be4036589debd5be1b1ce9b528635ce23f220e902598b68b111e6432f0280a0b",
+   "scales_root": "fbf880cec1b35a16135b45d13def18333457baeaa43c8f92e050103eecc3229d"
+  },
+  {
+   "layer": 105,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L105_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L105_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "9db773636ea67f5f61e5beace05cdced776a047d97ead7ff92633384a6165394",
+   "scales_root": "0a72ee4d89fb509d0827d4267cdbddd5de4905ba85e1c507034e70cfa4d882ba"
+  },
+  {
+   "layer": 105,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L105_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L105_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "5d239c5a42c2be209c5eeec7d54625171fc49655a6ea0e972a1499d3015da5d6",
+   "scales_root": "fb89ce8bef2de12930e7f5d16edf4ca47b3e7340c45912b686a6b4c9e58a7d9b"
+  },
+  {
+   "layer": 106,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L106_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L106_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6dcee0ef0ac15b4afedc353b1b0d587a6b465fa37b9be0b6f01873a79bef565d",
+   "scales_root": "bd220bdedc99a773259f8189c9d7e00a99473d0c11f06d56f02c1fe56c13e9ee"
+  },
+  {
+   "layer": 106,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L106_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L106_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1df5a5526963cbe7df66774f7d775c7330bae0d422509c432ad75bea3ffd482e",
+   "scales_root": "84ed1c16dbcde0880c28136b24aaac131d39e76fbc790c485601a6b657d47270"
+  },
+  {
+   "layer": 106,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L106_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L106_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "4483425f00e94276fa8e0c5a15a13d72e766df95c34d5836a4d62c2d8da6c182",
+   "scales_root": "10a300c4b075071de813403b2743821d3c839cadbaa4003569bca11bf40dae3d"
+  },
+  {
+   "layer": 107,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L107_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L107_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "3bbdc9e761624f468016bd508a0b8e0c67e7cac6da9f5d60517a8ff8ce4b8a37",
+   "scales_root": "b24458651ed875aa6f4851fb9115be2ecfbb00d393a30e49f674dd7b80072038"
+  },
+  {
+   "layer": 107,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L107_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L107_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0ba40838e13b987fcd653e758b4ecbfe3c865a00244db2ab717f782ce633ab72",
+   "scales_root": "a5c417a1c1fb34787d3cec96f4d2882a48cf6e25a24b6c01c6e25a0778010dec"
+  },
+  {
+   "layer": 107,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L107_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L107_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2efbdada7c731c9eb6f823f6b6cd8354aef6ecb3b6965f2ab1e8c829734c6c1b",
+   "scales_root": "a9ec388467c1a8190839db620784df54ec6c440da6e1ba0a48b602dee029dad6"
+  },
+  {
+   "layer": 108,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L108_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L108_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2e77c0e68947c754d435771e5ed198696d71834efcd13d7759987b7b6acc2c31",
+   "scales_root": "409e3613677f1b238a7ec06be99d8cbb66994762244f92d3316f20dc55a4b517"
+  },
+  {
+   "layer": 108,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L108_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L108_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a0d0fb317a3b8d505507908b3d6083a06581e325cb8115114739fbba80deb521",
+   "scales_root": "1def0d13ff79f5c0778e962f7f73bfd3db5f867fb89d615195e95383f862e09c"
+  },
+  {
+   "layer": 108,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L108_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L108_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "9eb677e721b7372238bb890764fc57aa95efad87a587eff7399a6a3f0072eea1",
+   "scales_root": "22df112f07230e81183e397e39dc421a6930904ccf8fa45c72d6690252c1d3e5"
+  },
+  {
+   "layer": 109,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L109_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L109_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "99fd140f1626c3898744c976a7109a484c2cb8889df69ac6f296d5dc95813ce1",
+   "scales_root": "4da5573b5d56c83bcf35a5868aa7b0b13900ba748d9d378cce441c1f83a5d4f5"
+  },
+  {
+   "layer": 109,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L109_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L109_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "438ce3a90d39c471328a8f491a786db9e1aeba0559a376cbf201a20135a8f32a",
+   "scales_root": "e6f685134acdf405122f1a8a3154b801e844346aced382f0074a2a6bde4cc84b"
+  },
+  {
+   "layer": 109,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L109_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L109_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "08bb022c72d091e5b94154c9f4ade91776fcb603149a3c2e7b65563c43d6502f",
+   "scales_root": "c594d3c5cfd5176ec96dc4e26b024839176bb6a26ec738d2d350f5c1a82a5011"
+  },
+  {
+   "layer": 110,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L110_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L110_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "4e8579673b86ebb22cb1a4f536c13fbd75a204ee8217636e8bab541487c1aad7",
+   "scales_root": "c5d0a40785029258b020553f521c2fbc8e7b47c396fffe0cf5d8fea4098d7ec3"
+  },
+  {
+   "layer": 110,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L110_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L110_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "603d7e85737877fde660e734eabb2492c1f5abd326e113462c8051f689564217",
+   "scales_root": "f5c417c925af60bfcb71b5840567f70772825f517f0e5bbac5308ff22db27be3"
+  },
+  {
+   "layer": 110,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L110_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L110_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "a97b4200d3277d07105357ebf5dce02de2f4236b499d7dde40d62f99d713b61e",
+   "scales_root": "7ff06e073e7ad366da5c304608ccf3f39fc18ed3401acf654f88b8d159f088e1"
+  },
+  {
+   "layer": 111,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L111_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L111_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "967da74d82ed811da17f883ddbe9d6e4ae443cb60e47291da8c2adc61bdf34bc",
+   "scales_root": "507965647a3735fb077082732d7a2de8b70b6ae6d723b8c740eb2bc0f11a7970"
+  },
+  {
+   "layer": 111,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L111_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L111_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "0e09e408220abd1f804dde032726c1e9ae93352dd9229f5054deaca2ea80e976",
+   "scales_root": "8ebf8e8d1dbadb068c13b7a3eef18373262eb4dc394403324ed25f7458245114"
+  },
+  {
+   "layer": 111,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L111_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L111_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "9f4f6cf6c5b3241fe289369d4e4c9e98853e8b76da0143e522c4ca8d7f6afbcf",
+   "scales_root": "88aebfb059906b25415d15b1530222c667016dfd84136f818f0885e638bffc5b"
+  },
+  {
+   "layer": 112,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L112_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L112_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "460ee86d7003a2738ea081e1476800483d89b6bb22f4e6baf357a5c372a883d7",
+   "scales_root": "5ed6e802e335344fd958ab79d83b1c82c65a0bc2c46a247ff40ab34dd7f759b3"
+  },
+  {
+   "layer": 112,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L112_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L112_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1a92e858111f0604dced3cd1068dcf212f3c06a56d82563695dc2b308f165e54",
+   "scales_root": "f24f0b261ed9659d7e5769f77cd79b376305fc42ffd7c3c7acb3344a5d64e5bd"
+  },
+  {
+   "layer": 112,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L112_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L112_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "39b4ec3c6e87bedfcf94e10673a65b6ed5ef263d73dde0d15cf6f12f8556d5f6",
+   "scales_root": "e5956404a7bba0fc5841ec9e4763d522550d615bf1b84ac95283f6a620a008f9"
+  },
+  {
+   "layer": 113,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L113_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L113_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "3c058b439ea5f5c0cd6171d23746a19056ea42b4184abc8a5dd45f75c739081a",
+   "scales_root": "d4efdb64336a88f0dae06e9fba78dda0fe1cbaf8b985e395465d2b3cf89ea0bd"
+  },
+  {
+   "layer": 113,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L113_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L113_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "5e8904de9e01aae83acd409dde7a463e1c1d68a3937ca669e9fde178b4fcca86",
+   "scales_root": "c0d9d631008fc99b1e1500e1ab24b6c910fd829195dee99cfbde21007192488e"
+  },
+  {
+   "layer": 113,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L113_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L113_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "8779206bd1264a442e88f952e72a8c01325e3b1139f03da09246148f78417ea8",
+   "scales_root": "fc357faedad318e49027db1d5ec14a8025352f1597e1c7ec0ed3cc5f8716ac55"
+  },
+  {
+   "layer": 114,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L114_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L114_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "365e72bcd60a738c659c593755ae5f49064e4ea582c8394304d850b8aebee8f0",
+   "scales_root": "b740b8089045e634d33ba1b6b099d7c7bfb781fde75a0d73f9f321faf722524c"
+  },
+  {
+   "layer": 114,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L114_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L114_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "7e2206b328912f8d22062f01693dbfc09fc51cb41c0a3597e93eb3822c122c94",
+   "scales_root": "b0f27cd6605a33842962b6933c610752d19d045c53f97c1a83e9abaf7b4aa12d"
+  },
+  {
+   "layer": 114,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L114_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L114_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "4af8798dbb1422e059a08146d7eb0dacee48afb2575bb13999d056317e333311",
+   "scales_root": "a547f80fb89ae772660ef7abea8fe89c40dbf285b67f05bcb01d16fc25f54d6f"
+  },
+  {
+   "layer": 115,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L115_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L115_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "98d08cd85e573e94118505c531ac9a4e03ad7ddff7eafac5d5248ea3bb8197a9",
+   "scales_root": "048d18902770402aadb716ed62ce8b17457b8f5145f27c65c30a6f1d274fd846"
+  },
+  {
+   "layer": 115,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L115_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L115_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "2c45bab8824e6d8499ae54ba83d66e02c7c2b03c307af813fabd320541f62541",
+   "scales_root": "a1f7c77dc5575557de7cbb5c0c2a304f9d9daad2487f8eac2b4e1c4401636639"
+  },
+  {
+   "layer": 115,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L115_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L115_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2ab761218fc26a9275d2d8c301813f4b0eb91fbd68c666c52c030cab996f7ee8",
+   "scales_root": "7f5711627558aa0d6ed566506599ac9b75ad88efe40a3c20f301cc020b27c352"
+  },
+  {
+   "layer": 116,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L116_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L116_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "9569566ef57689524b176aad29e0731b8b86f76d4c6eef563cfcf11b9fe6135b",
+   "scales_root": "7bf41e153ca1c63cb510e65b726ac02159bc49b629f5573484e9ba0664a5cf23"
+  },
+  {
+   "layer": 116,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L116_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L116_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "9529eb92694507c3617129ca54eedcf4affc51fc033d2f0b3df6222b1f1abffe",
+   "scales_root": "56af083fb631e7779cba6efb7c972b6a192df82d54c8fbf64ab09d222ad28a27"
+  },
+  {
+   "layer": 116,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L116_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L116_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "aec8fcb887ac7b52fee7b183540ee7596588a4d5bb4ab8fb28b5decb2f8812ba",
+   "scales_root": "5ead5a96a463766b9f7fac57f19cc916939a8a366b3f3c6dba114f9906b83072"
+  },
+  {
+   "layer": 117,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L117_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L117_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "e9af105f5362f926e967984afd5663b1139855ff9ef2acd0b0a098620b020b45",
+   "scales_root": "9168265e5b21711a467cae7ff1f81227503929f4ba0aae34301aeaaa8fb5a213"
+  },
+  {
+   "layer": 117,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L117_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L117_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c96d45792474d26d80bf2bc6ea988363373c7a41dd73874957e6011ee60799d6",
+   "scales_root": "b645766467b6594386e5183f78747cd6ab7961559edf1baca761163dfcb73b94"
+  },
+  {
+   "layer": 117,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L117_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L117_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "2af5114944c4f14319c2503edb61377457faecd0aa3735cded138c4042833538",
+   "scales_root": "b45d5fb40f8d3ad81c172e7ee049e36413c0cd9e42bb20a2425d69a2d2d2bcb6"
+  },
+  {
+   "layer": 118,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L118_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L118_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a6b3ccefeb73200798110c076ae8f94514156eedfe9191a632f48fab9297d2ca",
+   "scales_root": "da023a99ad91d13bc2a9dfe24dcf2a691723976bdb29f256cb0ab5f9ba788bf1"
+  },
+  {
+   "layer": 118,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L118_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L118_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a7bda36345f8cae8f5582e5dec9d728ce24d08c23d7d7a75d2af5e1e26df0cee",
+   "scales_root": "b849a73111d00334bd015b4841c43cc6049ce7ab83922cf5311d459ec8afb7e4"
+  },
+  {
+   "layer": 118,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L118_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L118_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "8951665d0c627baee1a9f46923a090be9ebfb7d03ca0f1f446c6ff1f28bbc4ec",
+   "scales_root": "db93e70fc01dbfed33146753293469e0a9ae7f41e14280a0564a751fb973f610"
+  },
+  {
+   "layer": 119,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L119_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L119_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "14e9015c43f91af607b6e37e39ff6a174f11e7521a4e8086d9e0ac0f0ef439cd",
+   "scales_root": "b614148f6367a42d5d7eb6dcaaa06c3b3d92391c38ff879ebfe99fbece02b7a4"
+  },
+  {
+   "layer": 119,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L119_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L119_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ddc7ab157cd70d52fec935065fd41c082a3891091c3839645a1984298b736f91",
+   "scales_root": "088b13ffc9b94d30c214b9851a515182f391636485482fcab76eee64bc95a131"
+  },
+  {
+   "layer": 119,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L119_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L119_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "c7bf21f00c4420edf9de640b4904521d05495d8580bd6dda418eb793eb94ac21",
+   "scales_root": "718ac780c8616ebb92d1883ba2f70aea4df5c1b2b0773d6b3fd4641d6aa37cc4"
+  },
+  {
+   "layer": 120,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L120_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L120_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "1e4025e18bdd7feb1146cb0f57df887281a0cfe22b2c9ce4f1c2c8bec263e217",
+   "scales_root": "f93fc41940584e96e93a137694af583e0f0f545087c3abc8b3b12cfe2b63ae4f"
+  },
+  {
+   "layer": 120,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L120_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L120_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "b9945f632af6b91f1d00dae858367e57b9ed4c25e8ef5ccde5c55d8aad60c8ee",
+   "scales_root": "afd68a700e8104d727ebcea70d3165f4f1bc29b567c69c59fa5f599aa8bc36eb"
+  },
+  {
+   "layer": 120,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L120_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L120_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "9abb9e0222c24f2925d7cc7f92052785f6a3f797c830043888922c3ffebed338",
+   "scales_root": "9e579b0b8b3c788ef0fcc3eb9b329bf3814a8783d1c63e4f4433bc7361d4f0ee"
+  },
+  {
+   "layer": 121,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L121_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L121_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ad1f4f1fa4c423e2caa21169a55356099fcee32e8adfe924963857c66d53871b",
+   "scales_root": "104938cd30991f3b388b964dbbd4bd974c77624d000583f3e01ee9a2eeaccbce"
+  },
+  {
+   "layer": 121,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L121_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L121_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "6e576599e9a09c397df8f9444a0743bcc0027c65539224badb945f244d34ebde",
+   "scales_root": "0198fc0bbffd90c7e0c1d035a2ca53a7b7766b0e0edd4018c1b980d4f2ce9e28"
+  },
+  {
+   "layer": 121,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L121_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L121_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "c5e35c64c95aab5d74ed20b56dfd758545e7f3a349bd0dc51d2c756991a3edd1",
+   "scales_root": "6351244a129011c0f1031e408235a8eb90699a70c5dbdd15c1fa53e80adc0592"
+  },
+  {
+   "layer": 122,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L122_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L122_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "758683f7945f1cbbfd91a8f71d023b3e8f5b467037c37bb7b1dd5a8c654f1c60",
+   "scales_root": "1154c4850ca2eb9f56125d8e8f7650ae64bc7dbd22896e994349664cef03d163"
+  },
+  {
+   "layer": 122,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L122_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L122_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "898d23e017b949957bd2cee3273b14466ac0632eb0941634ead9d4853bdc8cf8",
+   "scales_root": "6a6df331ad636be4ee4bbb0534b41241a3004db04cde9e82e30fa4e1993c7cb8"
+  },
+  {
+   "layer": 122,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L122_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L122_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "52226a8604e22f43b662ce8edb8f8704ded45843c6e5322c41ffbb2f721f11e9",
+   "scales_root": "b7602b306844eb22465fffac5ce6c80c9b42b94e054017005ddb46456c134c54"
+  },
+  {
+   "layer": 123,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L123_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L123_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "c2e86d70beda677d8365e6c61de34a223db08e1a4fe34d9b833d6c8bb8c29b77",
+   "scales_root": "4fed0e8b8c0891e562309764f4dc70c5507254b425f92e5c1c9bb083165085c6"
+  },
+  {
+   "layer": 123,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L123_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L123_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "50228d1931d7fb8b2ee70cae4c858976ac30b1cb2cf6cd1116b600ad1d4adb5f",
+   "scales_root": "2a108911d966073581189c018b88ab3d34cf4d211b7f0c79e8b4eef6130b9a6e"
+  },
+  {
+   "layer": 123,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L123_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L123_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "5d50e2ce82f9582ae7e8047d66dd0cd8f07eea962de9c8e918d4ccf9a40fcd9e",
+   "scales_root": "8fd2672648fa2c070eb51642cc7e9c2308a3a798007eb4ddae5097fa1d33c7a0"
+  },
+  {
+   "layer": 124,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L124_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L124_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "a704f31e16c877d49a5a3f5433347001a06a70318c09058ef77edb9b2da931c3",
+   "scales_root": "330618cacf47bc2bf74c19c6539c6e5cdee7ac9ceb6f8a2d6d1aa9df09f51a9f"
+  },
+  {
+   "layer": 124,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L124_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L124_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "cd77a8dc5aa75ef13154fe4cbe32cf373e6106ba44222e97a2e88ec2d12f1047",
+   "scales_root": "e835a4e10a836e3ea43b07f93c7fe65274214804630c8391f3ff464fd726a376"
+  },
+  {
+   "layer": 124,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L124_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L124_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "d0b2a37ef922903be2507a5b326827aaa646f4ebd6140fdacfd72d6570a829a6",
+   "scales_root": "f85bfed30c3a3a77dd9120f3f87b6dfd9f97ce35dc77151cae041bac102e241b"
+  },
+  {
+   "layer": 125,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L125_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L125_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "3e949e96e99b1b8f5b1d55c0c1acf6b70571ada126658bd7d87a599e6fcb5dae",
+   "scales_root": "9f3bcc27078dcbb43991753b843d6289a638d153a486fe288a30cbaf712837e2"
+  },
+  {
+   "layer": 125,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L125_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L125_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "f1ef59de7b329db748885ce90aa1ad0371f456a338f30c9bc58fe6af7a361afe",
+   "scales_root": "4c5230f821a4bf0dd5482af4d240bbcc6e84c38cc34223efc6200758f799c037"
+  },
+  {
+   "layer": 125,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L125_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L125_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "595fc643b94cf7c0b91727234b3c7735b300b431bbf70fe2f365788865ce6709",
+   "scales_root": "e138194fa8551a43accb41e2bbd734d3a8352806d56702e5ea26989d8ae9a44a"
+  },
+  {
+   "layer": 126,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L126_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L126_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "cc63671145f25efb1faf24c4afa90ae358c77d16ecde523e43db5699329cd599",
+   "scales_root": "951462ae454bfc1aa20ab1e21e581980ba567c92e035d11f3580c0d780803782"
+  },
+  {
+   "layer": 126,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L126_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L126_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "bcd9c5a3f18c3a4fbf12caefae3764f37c7f8e3bde16a1120c17fda8c8e761e5",
+   "scales_root": "ac945528617333cbc90080293d47459b1d6198b9f0d467722c36604d47a131c2"
+  },
+  {
+   "layer": 126,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L126_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L126_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "585c5c4d830dbf64f649e5a5a55c7cfbd1a357e029f19c0f27982671909ea597",
+   "scales_root": "13b448e4087e7ff2d476a2b9a1bc95a9acf0cefee9b7e350cb5fa93c04ea34f7"
+  },
+  {
+   "layer": 127,
+   "name": "gate",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L127_gate_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L127_gate_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "ca35711be8d71fcbdf3b97a520d61226c4cb9e5a737c11d99dd2be8886a7b79d",
+   "scales_root": "3b73e9a7f035b1490394c82f1d8ff582300b2adfe997099307a8f70e827fb9cf"
+  },
+  {
+   "layer": 127,
+   "name": "up",
+   "shape": [
+    25600,
+    5120
+   ],
+   "codes": "L127_up_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L127_up_scales.f32",
+   "scales_shape": [
+    200,
+    40
+   ],
+   "codes_root": "89aa899b59a68e7a750b95d3c4c72f655556632704ed44266dc07d65adf488fd",
+   "scales_root": "323ab7751ad895d08394a1c2b44df3c26cb2f7e5db6affa53b3ade055e334b6f"
+  },
+  {
+   "layer": 127,
+   "name": "down",
+   "shape": [
+    5120,
+    25600
+   ],
+   "codes": "L127_down_codes.u8",
+   "codes_bytes": 131072000,
+   "scales": "L127_down_scales.f32",
+   "scales_shape": [
+    40,
+    200
+   ],
+   "codes_root": "a6c979c1a847a458a8981564219890c7df6f92ed916a4fc81c2fdd43fe1f2324",
+   "scales_root": "0bbed817400bea95b3873a9debd0c7ae53a32cd51a72222154890f95d21c19a6"
+  }
+ ],
+ "merkle": "BLAKE2s-256 (hashlib.blake2s, digest 32, no key or salt); leaves: 128-byte units of the row-major bytes, person 'RTleaf'; nodes: left || right, person 'RTnode'; an odd last node is carried up; per tensor one root for the codes and one for the scales (their float32 bytes, zero-padded to a multiple of 128 bytes, none at the full shapes); declared top: the same tree over [codes root, scales root] per tensor in table order, nodes with person 'RTtop' (originals top: over the per-tensor roots); redteam/merkle.py",
+ "checks": {
+  "layer0_function": {
+   "passed": true,
+   "max_err": 8.38254415450428e-15,
+   "neg_control_out_err": 1.4078898970395513
+  },
+  "codes_roots_reread": 384
+ },
+ "note": "same synthetic originals, transform seed, quantiser and mask stream as block256_v1; no seed is stored here"
+}

@@ -1,0 +1,14 @@
+{
+ "pid": 250386,
+ "start_req_ns": 1796564936047302661,
+ "started_ns": 1796564936083260844,
+ "step_start": 36553,
+ "stop_req_ns": 1796564956080487595,
+ "stopped_ns": 1796564961793694439,
+ "exported_ns": 1796564966689496221,
+ "step_stop": 37198,
+ "path": "<original tree>/challenge_reads/results/cr_serve/9648_serve/trace_250386.json",
+ "stop_ms": 5713.206844,
+ "export_s": 4.895801782,
+ "bytes": 918030997
+}

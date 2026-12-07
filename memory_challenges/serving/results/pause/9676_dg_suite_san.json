@@ -1,0 +1,7164 @@
+{
+ "job": "9676",
+ "cmd": "dg",
+ "sanitizer": true,
+ "module_hash": "d5cbd5caec69e22c83d7b339a9d4243d68b50eea9d390d2cccce7b0a861a09ef",
+ "overlay": "bb58f0dc991b",
+ "instances": [
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    32,
+    80,
+    128,
+    128,
+    128,
+    32,
+    15,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM32 BN80 st15 mc1",
+   "M_range": [
+    32,
+    32
+   ],
+   "n_M": 1,
+   "tests": [
+    {
+     "M": 32,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 222656,
+     "block": 256,
+     "tiles": 128,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       976.602
+      ],
+      "main_us": [
+       36796.416
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1005.193,
+       44.648
+      ],
+      "main_us": [
+       36575.616,
+       32156.416
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    64,
+    80,
+    128,
+    128,
+    128,
+    32,
+    11,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM64 BN80 st11 mc1",
+   "M_range": [
+    33,
+    64
+   ],
+   "n_M": 32,
+   "tests": [
+    {
+     "M": 33,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 216384,
+     "block": 256,
+     "tiles": 128,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1048.004
+      ],
+      "main_us": [
+       46995.168
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1035.771,
+       42.971
+      ],
+      "main_us": [
+       46561.888,
+       45308.672
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    128,
+    80,
+    128,
+    128,
+    128,
+    32,
+    7,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM128 BN80 st7 mc1",
+   "M_range": [
+    65,
+    128
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 65,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 211008,
+     "block": 384,
+     "tiles": 128,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1175.954
+      ],
+      "main_us": [
+       43727.872
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1160.618,
+       53.943
+      ],
+      "main_us": [
+       44094.144,
+       48348.128
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    64,
+    128,
+    128,
+    128,
+    128,
+    128,
+    8,
+    128,
+    128,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM64 BN128 st8 mc2",
+   "M_range": [
+    129,
+    192
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 129,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 215456,
+     "block": 256,
+     "tiles": 240,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       987.412
+      ],
+      "main_us": [
+       40268.896
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       979.886,
+       47.0
+      ],
+      "main_us": [
+       39946.56,
+       39168.992
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    128,
+    160,
+    128,
+    128,
+    128,
+    64,
+    5,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM128 BN160 st5 mc1",
+   "M_range": [
+    193,
+    256
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 193,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 228416,
+     "block": 384,
+     "tiles": 128,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1191.636
+      ],
+      "main_us": [
+       44715.776
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1169.334,
+       42.274
+      ],
+      "main_us": [
+       44704.864,
+       42820.224
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    5,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM128 BN128 st5 mc2A",
+   "M_range": [
+    257,
+    384
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 257,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 199584,
+     "block": 384,
+     "tiles": 240,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1124.65
+      ],
+      "main_us": [
+       38458.976
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1131.5,
+       53.194
+      ],
+      "main_us": [
+       38552.8,
+       41937.568
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    128,
+    160,
+    128,
+    128,
+    128,
+    64,
+    5,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM128 BN160 st5 mc2",
+   "M_range": [
+    385,
+    1280
+   ],
+   "n_M": 256,
+   "tests": [
+    {
+     "M": 385,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 228416,
+     "block": 384,
+     "tiles": 256,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1121.17
+      ],
+      "main_us": [
+       43964.0
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1113.237,
+       43.795
+      ],
+      "main_us": [
+       44093.504,
+       44115.648
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    256,
+    128,
+    128,
+    128,
+    128,
+    128,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM256 BN128 st3 mc2A",
+   "M_range": [
+    513,
+    8192
+   ],
+   "n_M": 6400,
+   "tests": [
+    {
+     "M": 513,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 216480,
+     "block": 384,
+     "tiles": 240,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1066.808
+      ],
+      "main_us": [
+       55851.328
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1361.439,
+       54.118
+      ],
+      "main_us": [
+       55744.896,
+       57802.368
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    128,
+    192,
+    128,
+    128,
+    128,
+    128,
+    4,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM128 BN192 st4 mc2",
+   "M_range": [
+    769,
+    3712
+   ],
+   "n_M": 640,
+   "tests": [
+    {
+     "M": 769,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 215616,
+     "block": 384,
+     "tiles": 378,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 240,
+     "local_bytes_unpatched": 248,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       474.175
+      ],
+      "main_us": [
+       33051.904
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       638.109,
+       46.902
+      ],
+      "main_us": [
+       33446.24,
+       37485.728
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "qkv",
+   "N": 10240,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    10240,
+    5120,
+    1,
+    256,
+    112,
+    128,
+    128,
+    128,
+    32,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "qkv BM256 BN112 st3 mc2A",
+   "M_range": [
+    897,
+    2560
+   ],
+   "n_M": 512,
+   "tests": [
+    {
+     "M": 897,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 202304,
+     "block": 384,
+     "tiles": 368,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       687.888
+      ],
+      "main_us": [
+       49270.432
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1549.195,
+       45.522
+      ],
+      "main_us": [
+       49859.936,
+       50330.624
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    32,
+    48,
+    128,
+    128,
+    128,
+    32,
+    16,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM32 BN48 st16 mc1",
+   "M_range": [
+    32,
+    32
+   ],
+   "n_M": 1,
+   "tests": [
+    {
+     "M": 32,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 169728,
+     "block": 256,
+     "tiles": 107,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       880.57
+      ],
+      "main_us": [
+       23012.928
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       877.734,
+       46.702
+      ],
+      "main_us": [
+       22112.512,
+       20243.456
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    64,
+    48,
+    128,
+    128,
+    128,
+    32,
+    15,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM64 BN48 st15 mc1",
+   "M_range": [
+    33,
+    64
+   ],
+   "n_M": 32,
+   "tests": [
+    {
+     "M": 33,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 225792,
+     "block": 256,
+     "tiles": 107,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1573.19
+      ],
+      "main_us": [
+       33746.08
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1599.665,
+       44.901
+      ],
+      "main_us": [
+       34816.32,
+       35179.776
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    64,
+    80,
+    128,
+    128,
+    128,
+    32,
+    11,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM64 BN80 st11 mc1",
+   "M_range": [
+    65,
+    128
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 65,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 216576,
+     "block": 256,
+     "tiles": 128,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1600.834
+      ],
+      "main_us": [
+       24123.008
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1552.061,
+       45.002
+      ],
+      "main_us": [
+       24369.632,
+       19915.104
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    64,
+    128,
+    128,
+    128,
+    128,
+    128,
+    8,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM64 BN128 st8 mc1",
+   "M_range": [
+    129,
+    192
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 129,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 215552,
+     "block": 256,
+     "tiles": 120,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1611.84
+      ],
+      "main_us": [
+       61110.784
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1604.577,
+       44.553
+      ],
+      "main_us": [
+       60958.784,
+       59393.824
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    128,
+    80,
+    128,
+    128,
+    128,
+    32,
+    7,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM128 BN80 st7 mc1",
+   "M_range": [
+    193,
+    256
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 193,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 211200,
+     "block": 384,
+     "tiles": 128,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1852.142
+      ],
+      "main_us": [
+       46987.456
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1872.324,
+       44.674
+      ],
+      "main_us": [
+       47165.056,
+       53854.656
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    64,
+    112,
+    128,
+    128,
+    128,
+    32,
+    9,
+    128,
+    128,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM64 BN112 st9 mc2",
+   "M_range": [
+    257,
+    320
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 257,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 220160,
+     "block": 256,
+     "tiles": 230,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1615.372
+      ],
+      "main_us": [
+       56848.704
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1614.272,
+       55.846
+      ],
+      "main_us": [
+       56835.872,
+       54491.232
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    5,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM128 BN128 st5 mc1",
+   "M_range": [
+    321,
+    384
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 321,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 199680,
+     "block": 384,
+     "tiles": 120,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1762.9
+      ],
+      "main_us": [
+       30918.912
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1795.367,
+       44.086
+      ],
+      "main_us": [
+       29740.32,
+       27279.328
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    128,
+    160,
+    128,
+    128,
+    128,
+    64,
+    5,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM128 BN160 st5 mc1",
+   "M_range": [
+    385,
+    512
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 385,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 228608,
+     "block": 384,
+     "tiles": 128,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1875.476
+      ],
+      "main_us": [
+       46156.224
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1854.194,
+       43.997
+      ],
+      "main_us": [
+       46177.088,
+       43123.456
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    128,
+    112,
+    128,
+    128,
+    128,
+    32,
+    6,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "o BM128 BN112 st6 mc2A",
+   "M_range": [
+    513,
+    640
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 513,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 216832,
+     "block": 384,
+     "tiles": 230,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1781.469
+      ],
+      "main_us": [
+       29353.728
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1853.185,
+       47.717
+      ],
+      "main_us": [
+       29013.12,
+       29570.496
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    256,
+    128,
+    128,
+    128,
+    128,
+    128,
+    3,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM256 BN128 st3 mc1",
+   "M_range": [
+    641,
+    768
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 641,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 216576,
+     "block": 384,
+     "tiles": 120,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       2256.195
+      ],
+      "main_us": [
+       42564.608
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       2179.755,
+       53.36
+      ],
+      "main_us": [
+       42974.304,
+       49405.568
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    128,
+    144,
+    128,
+    128,
+    128,
+    32,
+    5,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM128 BN144 st5 mc2",
+   "M_range": [
+    769,
+    896
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 769,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 214272,
+     "block": 384,
+     "tiles": 252,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1853.318
+      ],
+      "main_us": [
+       26136.096
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1859.719,
+       55.779
+      ],
+      "main_us": [
+       26317.984,
+       23523.68
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    128,
+    160,
+    128,
+    128,
+    128,
+    64,
+    5,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM128 BN160 st5 mc2",
+   "M_range": [
+    897,
+    2560
+   ],
+   "n_M": 256,
+   "tests": [
+    {
+     "M": 897,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 228608,
+     "block": 384,
+     "tiles": 256,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1718.317
+      ],
+      "main_us": [
+       39383.84
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       64
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1784.506,
+       46.539
+      ],
+      "main_us": [
+       39354.528,
+       38578.112
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    128,
+    192,
+    128,
+    128,
+    128,
+    128,
+    4,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "o BM128 BN192 st4 mc2",
+   "M_range": [
+    1025,
+    4992
+   ],
+   "n_M": 768,
+   "tests": [
+    {
+     "M": 1025,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 215808,
+     "block": 384,
+     "tiles": 243,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 232,
+     "local_bytes_unpatched": 224,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1877.085
+      ],
+      "main_us": [
+       29165.088
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1925.759,
+       46.251
+      ],
+      "main_us": [
+       30328.32,
+       28160.544
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    256,
+    112,
+    128,
+    128,
+    128,
+    32,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "o BM256 BN112 st3 mc2A",
+   "M_range": [
+    1153,
+    5120
+   ],
+   "n_M": 1280,
+   "tests": [
+    {
+     "M": 1153,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 202496,
+     "block": 384,
+     "tiles": 230,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1708.097
+      ],
+      "main_us": [
+       51394.496
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       2208.346,
+       55.817
+      ],
+      "main_us": [
+       52504.032,
+       50007.552
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "o",
+   "N": 5120,
+   "K": 8192,
+   "args": [
+    "K",
+    0,
+    5120,
+    8192,
+    1,
+    256,
+    128,
+    128,
+    128,
+    128,
+    128,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "o BM256 BN128 st3 mc2A",
+   "M_range": [
+    1281,
+    8192
+   ],
+   "n_M": 4992,
+   "tests": [
+    {
+     "M": 1281,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 216576,
+     "block": 384,
+     "tiles": 240,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1552.5
+      ],
+      "main_us": [
+       52862.272
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       2126.426,
+       46.345
+      ],
+      "main_us": [
+       52467.136,
+       51416.544
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "gate_up",
+   "N": 51200,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    51200,
+    5120,
+    1,
+    32,
+    144,
+    128,
+    128,
+    128,
+    32,
+    9,
+    128,
+    128,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "gate_up BM32 BN144 st9 mc2",
+   "M_range": [
+    32,
+    32
+   ],
+   "n_M": 1,
+   "tests": [
+    {
+     "M": 32,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 213696,
+     "block": 256,
+     "tiles": 356,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1078.919
+      ],
+      "main_us": [
+       36715.328
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1066.71,
+       43.585
+      ],
+      "main_us": [
+       37900.512,
+       39781.12
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "gate_up",
+   "N": 51200,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    51200,
+    5120,
+    1,
+    64,
+    144,
+    128,
+    128,
+    128,
+    32,
+    7,
+    128,
+    128,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "gate_up BM64 BN144 st7 mc2",
+   "M_range": [
+    33,
+    64
+   ],
+   "n_M": 32,
+   "tests": [
+    {
+     "M": 33,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 207168,
+     "block": 256,
+     "tiles": 356,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1027.708
+      ],
+      "main_us": [
+       50087.296
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1020.588,
+       50.549
+      ],
+      "main_us": [
+       50026.88,
+       50744.928
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "gate_up",
+   "N": 51200,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    51200,
+    5120,
+    1,
+    128,
+    144,
+    128,
+    128,
+    128,
+    32,
+    5,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "gate_up BM128 BN144 st5 mc2",
+   "M_range": [
+    65,
+    128
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 65,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 214080,
+     "block": 384,
+     "tiles": 356,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1173.126
+      ],
+      "main_us": [
+       39109.888
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1175.967,
+       43.169
+      ],
+      "main_us": [
+       38812.544,
+       38173.312
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "gate_up",
+   "N": 51200,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    51200,
+    5120,
+    1,
+    128,
+    160,
+    128,
+    128,
+    128,
+    64,
+    5,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "gate_up BM128 BN160 st5 mc2",
+   "M_range": [
+    129,
+    256
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 129,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 228416,
+     "block": 384,
+     "tiles": 640,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       889.011
+      ],
+      "main_us": [
+       37355.136
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1177.195,
+       42.507
+      ],
+      "main_us": [
+       36834.56,
+       39906.208
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "gate_up",
+   "N": 51200,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    51200,
+    5120,
+    1,
+    128,
+    192,
+    128,
+    128,
+    128,
+    128,
+    4,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "gate_up BM128 BN192 st4 mc2",
+   "M_range": [
+    257,
+    1152
+   ],
+   "n_M": 512,
+   "tests": [
+    {
+     "M": 257,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 215616,
+     "block": 384,
+     "tiles": 801,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 232,
+     "local_bytes_unpatched": 224,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1033.284
+      ],
+      "main_us": [
+       34243.232
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1439.862,
+       44.356
+      ],
+      "main_us": [
+       34761.952,
+       37733.664
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "gate_up",
+   "N": 51200,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    51200,
+    5120,
+    1,
+    256,
+    112,
+    128,
+    128,
+    128,
+    32,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "gate_up BM256 BN112 st3 mc2A",
+   "M_range": [
+    385,
+    512
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 385,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 202304,
+     "block": 384,
+     "tiles": 916,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       633.1
+      ],
+      "main_us": [
+       37020.544
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1023.886,
+       44.592
+      ],
+      "main_us": [
+       37537.824,
+       33503.936
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "gate_up",
+   "N": 51200,
+   "K": 5120,
+   "args": [
+    "K",
+    0,
+    51200,
+    5120,
+    1,
+    256,
+    128,
+    128,
+    128,
+    128,
+    128,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "gate_up BM256 BN128 st3 mc2A",
+   "M_range": [
+    641,
+    8192
+   ],
+   "n_M": 7296,
+   "tests": [
+    {
+     "M": 641,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 216480,
+     "block": 384,
+     "tiles": 1200,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1384.961
+      ],
+      "main_us": [
+       45966.976
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1195.827,
+       51.396
+      ],
+      "main_us": [
+       45854.592,
+       41536.8
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    32,
+    48,
+    128,
+    128,
+    128,
+    32,
+    16,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM32 BN48 st16 mc1",
+   "M_range": [
+    32,
+    32
+   ],
+   "n_M": 1,
+   "tests": [
+    {
+     "M": 32,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 170816,
+     "block": 256,
+     "tiles": 107,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       2690.504
+      ],
+      "main_us": [
+       44850.272
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       2666.537,
+       50.259
+      ],
+      "main_us": [
+       45112.992,
+       53509.568
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    64,
+    48,
+    128,
+    128,
+    128,
+    32,
+    15,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM64 BN48 st15 mc1",
+   "M_range": [
+    33,
+    64
+   ],
+   "n_M": 32,
+   "tests": [
+    {
+     "M": 33,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 226880,
+     "block": 256,
+     "tiles": 107,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4562.835
+      ],
+      "main_us": [
+       53485.664
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       138.62,
+       45.363
+      ],
+      "main_us": [
+       50203.296,
+       51892.224
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    64,
+    80,
+    128,
+    128,
+    128,
+    32,
+    11,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM64 BN80 st11 mc1",
+   "M_range": [
+    65,
+    128
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 65,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 217664,
+     "block": 256,
+     "tiles": 128,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4475.242
+      ],
+      "main_us": [
+       47060.416
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       306.75,
+       46.103
+      ],
+      "main_us": [
+       43144.16,
+       47740.224
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    64,
+    128,
+    128,
+    128,
+    128,
+    128,
+    8,
+    128,
+    128,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM64 BN128 st8 mc1",
+   "M_range": [
+    129,
+    192
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 129,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 216096,
+     "block": 256,
+     "tiles": 120,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       3945.636
+      ],
+      "main_us": [
+       45671.968
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4738.079,
+       50.176
+      ],
+      "main_us": [
+       46576.8,
+       40950.432
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    128,
+    80,
+    128,
+    128,
+    128,
+    32,
+    7,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM128 BN80 st7 mc1",
+   "M_range": [
+    193,
+    256
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 193,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 212288,
+     "block": 384,
+     "tiles": 128,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4976.364
+      ],
+      "main_us": [
+       60287.488
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       623.842,
+       43.075
+      ],
+      "main_us": [
+       57145.344,
+       58005.984
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    64,
+    112,
+    128,
+    128,
+    128,
+    32,
+    9,
+    128,
+    128,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM64 BN112 st9 mc2",
+   "M_range": [
+    257,
+    320
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 257,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 221248,
+     "block": 256,
+     "tiles": 230,
+     "regs_patched": 248,
+     "regs_unpatched": 248,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       3555.04
+      ],
+      "main_us": [
+       51909.184
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       5421.662,
+       43.954
+      ],
+      "main_us": [
+       52949.344,
+       51426.336
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    5,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM128 BN128 st5 mc1",
+   "M_range": [
+    321,
+    384
+   ],
+   "n_M": 64,
+   "tests": [
+    {
+     "M": 321,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 200224,
+     "block": 384,
+     "tiles": 120,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4983.642
+      ],
+      "main_us": [
+       48224.576
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       627.161,
+       44.024
+      ],
+      "main_us": [
+       45033.632,
+       43483.136
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    128,
+    160,
+    128,
+    128,
+    128,
+    64,
+    5,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM128 BN160 st5 mc1",
+   "M_range": [
+    385,
+    512
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 385,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 229696,
+     "block": 384,
+     "tiles": 128,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       5179.194
+      ],
+      "main_us": [
+       31286.592
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       759.774,
+       42.704
+      ],
+      "main_us": [
+       27437.664,
+       28502.272
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    128,
+    112,
+    128,
+    128,
+    128,
+    32,
+    6,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "down BM128 BN112 st6 mc2A",
+   "M_range": [
+    513,
+    640
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 513,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 217920,
+     "block": 384,
+     "tiles": 230,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4379.261
+      ],
+      "main_us": [
+       44388.608
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       549.008,
+       44.222
+      ],
+      "main_us": [
+       44253.376,
+       41350.464
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    256,
+    128,
+    128,
+    128,
+    128,
+    128,
+    3,
+    128,
+    256,
+    1,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM256 BN128 st3 mc1",
+   "M_range": [
+    641,
+    768
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 641,
+     "grid": 132,
+     "cluster": 1,
+     "smem": 217120,
+     "block": 384,
+     "tiles": 120,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       5890.942
+      ],
+      "main_us": [
+       31730.336
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1714.069,
+       44.074
+      ],
+      "main_us": [
+       28251.296,
+       27323.264
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       131
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    128,
+    144,
+    128,
+    128,
+    128,
+    32,
+    5,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM128 BN144 st5 mc2",
+   "M_range": [
+    769,
+    896
+   ],
+   "n_M": 128,
+   "tests": [
+    {
+     "M": 769,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 215360,
+     "block": 384,
+     "tiles": 252,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4346.128
+      ],
+      "main_us": [
+       42764.032
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       877.908,
+       46.456
+      ],
+      "main_us": [
+       42826.112,
+       44690.24
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    128,
+    160,
+    128,
+    128,
+    128,
+    64,
+    5,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM128 BN160 st5 mc2",
+   "M_range": [
+    897,
+    2560
+   ],
+   "n_M": 256,
+   "tests": [
+    {
+     "M": 897,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 229696,
+     "block": 384,
+     "tiles": 256,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4436.822
+      ],
+      "main_us": [
+       26598.56
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       664.872,
+       46.233
+      ],
+      "main_us": [
+       27007.232,
+       26739.072
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    128,
+    192,
+    128,
+    128,
+    128,
+    128,
+    4,
+    128,
+    256,
+    2,
+    false,
+    132,
+    "Normal"
+   ],
+   "label": "down BM128 BN192 st4 mc2",
+   "M_range": [
+    1025,
+    4992
+   ],
+   "n_M": 768,
+   "tests": [
+    {
+     "M": 1025,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 216896,
+     "block": 384,
+     "tiles": 243,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 232,
+     "local_bytes_unpatched": 224,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       4734.974
+      ],
+      "main_us": [
+       39442.688
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       954.382,
+       45.611
+      ],
+      "main_us": [
+       39334.848,
+       39397.376
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    256,
+    112,
+    128,
+    128,
+    128,
+    32,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "down BM256 BN112 st3 mc2A",
+   "M_range": [
+    1153,
+    5120
+   ],
+   "n_M": 1280,
+   "tests": [
+    {
+     "M": 1153,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 203584,
+     "block": 384,
+     "tiles": 230,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       5263.18
+      ],
+      "main_us": [
+       26297.856
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1846.835,
+       48.026
+      ],
+      "main_us": [
+       25431.52,
+       29674.368
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  },
+  {
+   "shape": "down",
+   "N": 5120,
+   "K": 25600,
+   "args": [
+    "K",
+    0,
+    5120,
+    25600,
+    1,
+    256,
+    128,
+    128,
+    128,
+    128,
+    128,
+    3,
+    128,
+    256,
+    2,
+    true,
+    132,
+    "Normal"
+   ],
+   "label": "down BM256 BN128 st3 mc2A",
+   "M_range": [
+    1281,
+    8192
+   ],
+   "n_M": 4992,
+   "tests": [
+    {
+     "M": 1281,
+     "grid": 132,
+     "cluster": 2,
+     "smem": 217120,
+     "block": 384,
+     "tiles": 240,
+     "regs_patched": 168,
+     "regs_unpatched": 168,
+     "static_smem_patched": 1024,
+     "static_smem_unpatched": 0,
+     "local_bytes_patched": 0,
+     "local_bytes_unpatched": 0,
+     "nopause_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "pause_mid": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       5618.552
+      ],
+      "main_us": [
+       43067.68
+      ],
+      "wait_ok": true
+     },
+     "pause_repeated": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       132,
+       0
+      ],
+      "waits": [
+       65,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0,
+      "last_sm_us": [
+       1723.5,
+       54.592
+      ],
+      "main_us": [
+       42903.424,
+       38276.288
+      ],
+      "wait_ok": true
+     },
+     "pdl_chain": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       132
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_0": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       0
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "graph_replay_1": {
+      "identical": true,
+      "tiles_once": true,
+      "exits": [
+       0,
+       0
+      ],
+      "waits": [
+       0,
+       65
+      ],
+      "wait_timeouts": 0,
+      "mailbox_timeouts": 0
+     },
+     "retarget_blob_diff_bytes": 0,
+     "retarget_identical": true,
+     "responses": 5,
+     "responses_bad": 0,
+     "fails": []
+    }
+   ]
+  }
+ ],
+ "fails": [],
+ "pin": {
+  "dir": "<original tree>/challenge_reads/build/cr_pause/dg/jobs/9676_413479",
+  "overlay": "<original tree>/challenge_reads/build/cr_pause/dg/jobs/9676_413479/overlay",
+  "cubins": "<original tree>/challenge_reads/build/cr_pause/dg/jobs/9676_413479/cubins",
+  "overlay_hash": "bb58f0dc991b",
+  "module_hash": "d5cbd5caec69e22c83d7b339a9d4243d68b50eea9d390d2cccce7b0a861a09ef",
+  "compiled": 51,
+  "compile_s": 30.0
+ },
+ "pin_failed": []
+}

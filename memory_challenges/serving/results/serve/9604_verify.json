@@ -1,0 +1,63 @@
+{
+ "job": "9604",
+ "gpu": {
+  "torch_name": "NVIDIA H100 80GB HBM3",
+  "sms": 132,
+  "uuid": "1e01ce17-cb36-727c-aa41-de5f146e9a22",
+  "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:D1:00.0, GPU-02, 81559 MiB, 4 MiB, 0 %, 69.76 W, 700.00 W, 345 MHz, 580.173.02",
+  "cuda_visible": "0"
+ },
+ "toolchain": {
+  "torch": "2.14.0+cu130",
+  "torch_cuda": "13.0",
+  "nvcc": "Build cuda_13.5.r13.5/compiler.39125733_0",
+  "vllm": "0.34.0",
+  "python": "3.12.3",
+  "cuda_home": "<original tree>/challenge_reads/build/cr_serve/cuda_home"
+ },
+ "module_hash": "5dffb7074675bef86d2690ba83e4dd6ebf7ec7b6051ebceef3076318f716069b",
+ "runs": [
+  {
+   "run": "9563_serve",
+   "prover_gpu": {
+    "torch_name": "NVIDIA H100 80GB HBM3",
+    "sms": 132,
+    "uuid": "50b1db84-500f-6403-1d61-6ebfc4d68a2a",
+    "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:C3:00.0, GPU-05, 81559 MiB, 50757 MiB, 0 %, 129.29 W, 700.00 W, 1980 MHz, 580.173.02",
+    "cuda_visible": "0"
+   },
+   "challenges": 4000,
+   "differ": 0,
+   "differ_lids": [],
+   "records_compared": 1000,
+   "records_differ": 0,
+   "region_identical": true,
+   "host_replays": [
+    {
+     "lid": 3,
+     "B": 16,
+     "problems": [],
+     "fp_err": 3.185282927890276e-07,
+     "lanes_replayed": 12,
+     "addresses_checked": 115200
+    },
+    {
+     "lid": 1335,
+     "B": 8,
+     "problems": [],
+     "fp_err": 2.832602993861416e-07,
+     "lanes_replayed": 12,
+     "addresses_checked": 57600
+    },
+    {
+     "lid": 2667,
+     "B": 16,
+     "problems": [],
+     "fp_err": 3.3742432463888755e-07,
+     "lanes_replayed": 12,
+     "addresses_checked": 115200
+    }
+   ]
+  }
+ ]
+}

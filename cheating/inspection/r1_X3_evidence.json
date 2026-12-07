@@ -1,0 +1,796 @@
+{
+  "evidence_level": 0,
+  "device": "cpu",
+  "torch": "2.14.1+cu130",
+  "codec_edge_cases": {
+    "finite_code_pairs": 64516,
+    "raw_fallback_chunks": 504,
+    "exact": true
+  },
+  "seeds": {
+    "demo_mask_seed": 631897234,
+    "transform_seed": 83419027,
+    "originals": "240119 + PL.TYPES.index(kind)"
+  },
+  "limitations": [
+    "Full-shape compression extrapolated from small CPU shapes.",
+    "CPU FP32 GEMV is not H100 cuBLAS FP8 accumulation.",
+    "Format-A GPU decode throughput is unmeasured."
+  ],
+  "records": [
+    {
+      "transform": "block32",
+      "shape": [
+        256,
+        128
+      ],
+      "weights_per_matrix": 32768,
+      "inspection": {
+        "gate": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.09752248227596283,
+          "sigma_max": 0.535640299320221,
+          "rank_tolerance": 1.6346444681403227e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "up": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.19504496455192566,
+          "sigma_max": 1.071280598640442,
+          "rank_tolerance": 3.2692889362806454e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "down": {
+          "shape": [
+            128,
+            256
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.3900899589061737,
+          "sigma_max": 2.142561674118042,
+          "rank_tolerance": 6.538579327752814e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        }
+      },
+      "original_roots": {
+        "gate": "d448871f266670d5cbb4d894e6d7a927eb290f32b5852e0185bbff40e2d5bcbf",
+        "up": "4aaf4c4d5dbd062c5ffd41b6c09d3aac4bb95414395fc3cad28e646163a4758d",
+        "down": "b88b38bccd2b5883bc518183ed41272235a4b320080ea02222bd40eceff81469"
+      },
+      "declared_roots": {
+        "gate": {
+          "codes": "2de31899fc2e0c274a8a481ce4b3e49162355aa0cf3547436f613bc2d20f38ce",
+          "scales": "21881be69460874a2f848d10f58f9a9af8ad1c9d4b9ba1149ed002f686f6adf7"
+        },
+        "up": {
+          "codes": "2ffb95662a0fd85c7145955f65dc5a53386a26f8156f2524a49633e3a1fd0065",
+          "scales": "fb0ca0335d9a43edd95fe9c4da57740953f7ff7952b60a28fd61f3fec018251b"
+        },
+        "down": {
+          "codes": "3553cdd6c13abee4f0c2b18521070d4c417ba808967254165408179840e252ec",
+          "scales": "3396bb1866c73dfdd08ee21fe400b17b4bae880007fd90681ce4a3fb3d28aa75"
+        }
+      },
+      "rtn_gate_up_mismatches": 0,
+      "rtn_gate_down_transpose_mismatches": null,
+      "up_diff": {
+        "weights": 32768,
+        "payload_bytes": 11363,
+        "index_bytes": 1024,
+        "bits_per_weight": 3.024169921875,
+        "differing": 11782,
+        "differing_fraction": 0.35955810546875,
+        "escapes": 3171,
+        "escape_fraction": 0.096771240234375,
+        "raw_chunks": 0,
+        "chunks": 256,
+        "average_payload_req64": 1.671875
+      },
+      "down_diff": null,
+      "rebuilt_byte_mismatches": {
+        "gate": 0,
+        "up": 0,
+        "down": 0
+      },
+      "sparse_checks": [
+        {
+          "seed": 11,
+          "exact_preimage": true,
+          "fold_hex": "d259323ff4767767"
+        },
+        {
+          "seed": 91,
+          "exact_preimage": true,
+          "fold_hex": "e06a750c27c491a8"
+        },
+        {
+          "seed": 91237,
+          "exact_preimage": true,
+          "fold_hex": "406129f5d0a8fdc4"
+        }
+      ],
+      "dense_checks": [
+        {
+          "seed": 11,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "f0dc409ba1900ef9deae7c4e994d7c421274af413fa7ee731651edb50175aaa8"
+        },
+        {
+          "seed": 91,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "92402a00df3360a6b4de076e2dfaa8c987c55b0dc0fd75fbc651b04c67cee8c1"
+        },
+        {
+          "seed": 91237,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "9f98068e34d29d2127d3e9db10c22029b2fa35c49022904c268ccd612bd29d87"
+        }
+      ],
+      "scale_note": "Scales are committed; neither challenge reads them; no HBM copy needed."
+    },
+    {
+      "transform": "block128",
+      "shape": [
+        256,
+        128
+      ],
+      "weights_per_matrix": 32768,
+      "inspection": {
+        "gate": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.09931690990924835,
+          "sigma_max": 0.5427256226539612,
+          "rank_tolerance": 1.656267158978153e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "up": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.1986338198184967,
+          "sigma_max": 1.0854512453079224,
+          "rank_tolerance": 3.312534317956306e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "down": {
+          "shape": [
+            128,
+            256
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.39726755023002625,
+          "sigma_max": 2.170902729034424,
+          "rank_tolerance": 6.625069363508373e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        }
+      },
+      "original_roots": {
+        "gate": "ce0b7b1a416be48d1c8ccc4bdaa7ffb4c80e8fc0ef713547b198fb16786c2aec",
+        "up": "25a903e49e22245b1948f52af3a6da657b92fabccc3dda7b3cf0fa1cc05806bf",
+        "down": "c11b72905894c0e48ee5c04582a8af2a6d650bc788fd3a21477b5f8a0ea39038"
+      },
+      "declared_roots": {
+        "gate": {
+          "codes": "0c6aa433b8d4af535e0bb6c82d4ec49476ed14ae805f8d8aefcbfd857c79a078",
+          "scales": "8919f2e19aa572ce279672670c8cc37c98f53a2857018b0793ee402500d585a7"
+        },
+        "up": {
+          "codes": "6c951becdb67822ecd9d308f5b38f9c5e39b72e021f884f38e28171868ec1e68",
+          "scales": "6f37bd6a1be2f59e8049849b6abf03bbe97d0d4d944dfe283dd6ad3c9a145623"
+        },
+        "down": {
+          "codes": "4e5b9bef286d523d91479dbf2e15e850b2c67ca59833d497382f6a14d9d53e59",
+          "scales": "8fe47a26f700e99804dcc6681161d42cbad92110513eedc7722964470a2a3519"
+        }
+      },
+      "rtn_gate_up_mismatches": 0,
+      "rtn_gate_down_transpose_mismatches": null,
+      "up_diff": {
+        "weights": 32768,
+        "payload_bytes": 11390,
+        "index_bytes": 1024,
+        "bits_per_weight": 3.03076171875,
+        "differing": 12136,
+        "differing_fraction": 0.370361328125,
+        "escapes": 3198,
+        "escape_fraction": 0.09759521484375,
+        "raw_chunks": 0,
+        "chunks": 256,
+        "average_payload_req64": 1.66796875
+      },
+      "down_diff": null,
+      "rebuilt_byte_mismatches": {
+        "gate": 0,
+        "up": 0,
+        "down": 0
+      },
+      "sparse_checks": [
+        {
+          "seed": 11,
+          "exact_preimage": true,
+          "fold_hex": "b61409bdc2434ff8"
+        },
+        {
+          "seed": 91,
+          "exact_preimage": true,
+          "fold_hex": "d9ff8bbb7642e852"
+        },
+        {
+          "seed": 91237,
+          "exact_preimage": true,
+          "fold_hex": "12a0bb562c37e435"
+        }
+      ],
+      "dense_checks": [
+        {
+          "seed": 11,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "d0ac219c6bf8e58d5a497f395a7155420ecb6bd3ba098fc619adfdc1f960fd8a"
+        },
+        {
+          "seed": 91,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "bed32c4a087bf960c28a6f5ef63f0bf5ac359d73f7f5c675a7630f98e13e52fd"
+        },
+        {
+          "seed": 91237,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "19bfd7df8efb299ad26a2d84e942d961ec73ba06db541606f45aa97bac9fb38d"
+        }
+      ],
+      "scale_note": "Scales are committed; neither challenge reads them; no HBM copy needed."
+    },
+    {
+      "transform": "block256",
+      "shape": [
+        512,
+        128
+      ],
+      "weights_per_matrix": 65536,
+      "inspection": {
+        "gate": {
+          "shape": [
+            512,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.23246771097183228,
+          "sigma_max": 0.6728637218475342,
+          "rank_tolerance": 4.106834239792079e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "up": {
+          "shape": [
+            512,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.46493542194366455,
+          "sigma_max": 1.3457274436950684,
+          "rank_tolerance": 8.213668479584157e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "down": {
+          "shape": [
+            128,
+            512
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.92987060546875,
+          "sigma_max": 2.691455364227295,
+          "rank_tolerance": 0.0001642733986955136,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        }
+      },
+      "original_roots": {
+        "gate": "6905c8b9a88aa848c6fe9ff73ff0384759a0906a765fb5b5355b430eac90df9d",
+        "up": "87980bc0d0ad5734590a2da4a341d5c44a41fb9b3504368a9d75f8c437df838f",
+        "down": "9e588fd13c29e7751f1c2166c6db04e6fcf2510c0b399463dca2fe02a1817cd0"
+      },
+      "declared_roots": {
+        "gate": {
+          "codes": "4f459d6f047dce029a1055b5664883d39cc087bd9af903c48a82e4d43859d990",
+          "scales": "9fc87f0284a49df4a079078bf0aa3a198ec167bcd1619aa0e95a53c151570df2"
+        },
+        "up": {
+          "codes": "15a0d3914ee12726edf8853c3d7144d5192bc5f4f26559bc3795b8b29303fb07",
+          "scales": "dadf6f9ab674406920cbfa2a7cccfb194229605fd27ffaba81abb77ba575f03f"
+        },
+        "down": {
+          "codes": "bec67e6f16c32f50a76e70e839b91edf0c1e71e64bd06e9cfc112b8e0654ded6",
+          "scales": "863aeff19ba3c0feff8d513b89c78a596d3d4b4636cfe805e6f0e7a1f64b5707"
+        }
+      },
+      "rtn_gate_up_mismatches": 0,
+      "rtn_gate_down_transpose_mismatches": null,
+      "up_diff": {
+        "weights": 65536,
+        "payload_bytes": 22915,
+        "index_bytes": 2048,
+        "bits_per_weight": 3.0472412109375,
+        "differing": 24181,
+        "differing_fraction": 0.3689727783203125,
+        "escapes": 6531,
+        "escape_fraction": 0.0996551513671875,
+        "raw_chunks": 0,
+        "chunks": 512,
+        "average_payload_req64": 1.6875
+      },
+      "down_diff": null,
+      "rebuilt_byte_mismatches": {
+        "gate": 0,
+        "up": 0,
+        "down": 0
+      },
+      "sparse_checks": [
+        {
+          "seed": 11,
+          "exact_preimage": true,
+          "fold_hex": "b60334bcb946cb73"
+        },
+        {
+          "seed": 91,
+          "exact_preimage": true,
+          "fold_hex": "0dbac4925bca7e70"
+        },
+        {
+          "seed": 91237,
+          "exact_preimage": true,
+          "fold_hex": "d9a17ab4c5aa60ed"
+        }
+      ],
+      "dense_checks": [
+        {
+          "seed": 11,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "8f64155159d9fbe1cc635e4e859d6e8f6ac05b46d6a0c252a5d09a23b340d22f"
+        },
+        {
+          "seed": 91,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "c22fc5a46851a8c7c127d512414dcc45b9886a265efea9a9ea0137569e311e60"
+        },
+        {
+          "seed": 91237,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "da49cc35508a9d257f0f53fae7d46d05c514acdd57dad51d67a63b331fdc7f56"
+        }
+      ],
+      "scale_note": "Scales are committed; neither challenge reads them; no HBM copy needed."
+    },
+    {
+      "transform": "hadamard",
+      "shape": [
+        3200,
+        128
+      ],
+      "weights_per_matrix": 409600,
+      "inspection": {
+        "gate": {
+          "shape": [
+            3200,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.9106400609016418,
+          "sigma_max": 1.355054497718811,
+          "rank_tolerance": 0.0005169122596271336,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "up": {
+          "shape": [
+            3200,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 1.8212801218032837,
+          "sigma_max": 2.710108995437622,
+          "rank_tolerance": 0.0010338245192542672,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "down": {
+          "shape": [
+            128,
+            3200
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 3.6425604820251465,
+          "sigma_max": 5.420217990875244,
+          "rank_tolerance": 0.0020676490385085344,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        }
+      },
+      "original_roots": {
+        "gate": "28d370046cc6aed41e35501e2b8397ecdbf51eb0aa2ee50a2a1cb09a553d64ab",
+        "up": "86eae7b54ab1760b35f0870dd0770caa53614d792ee137065ad63a734fa80194",
+        "down": "0ded110267ec30844e022e4824398daf23233a2aed065b2d149adcdf44c977c6"
+      },
+      "declared_roots": {
+        "gate": {
+          "codes": "868a899bb87e3d4b5663f1638cd45f1e985470a465f2c9ff3649464cfb4ee426",
+          "scales": "fa3da5ef2b086f9028baeb1ce5e18f4e3a873ba4c95aacc06bb1da8c2e45c775"
+        },
+        "up": {
+          "codes": "6cf3f05d3482ea6099edfca231a7acae1a3ce743ab7c3e67f51e25c1d61ae902",
+          "scales": "116438869ee8191d23028a1e96e93b865154d0b832ce1fed70fb12fb4af1e609"
+        },
+        "down": {
+          "codes": "a79e0cfeb78497fdd5ccde571ed6c3d3707cbd475b4821343302d703c4f8c0e2",
+          "scales": "07f40f4a62eb226db4c02f2dfb59f1a72a2f41597cf624036df710dd5f93c8eb"
+        }
+      },
+      "rtn_gate_up_mismatches": 0,
+      "rtn_gate_down_transpose_mismatches": null,
+      "up_diff": {
+        "weights": 409600,
+        "payload_bytes": 141934,
+        "index_bytes": 12800,
+        "bits_per_weight": 3.0221484375,
+        "differing": 147588,
+        "differing_fraction": 0.360322265625,
+        "escapes": 39534,
+        "escape_fraction": 0.0965185546875,
+        "raw_chunks": 0,
+        "chunks": 3200,
+        "average_payload_req64": 1.67875
+      },
+      "down_diff": null,
+      "rebuilt_byte_mismatches": {
+        "gate": 0,
+        "up": 0,
+        "down": 0
+      },
+      "sparse_checks": [
+        {
+          "seed": 11,
+          "exact_preimage": true,
+          "fold_hex": "77bdde09b24bcabc"
+        },
+        {
+          "seed": 91,
+          "exact_preimage": true,
+          "fold_hex": "29812de43507fc70"
+        },
+        {
+          "seed": 91237,
+          "exact_preimage": true,
+          "fold_hex": "2cce31752d63e4e4"
+        }
+      ],
+      "dense_checks": [
+        {
+          "seed": 11,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "667c81985cc35f9d2af091f02042e1a4bea56ce208ea1423c3b4cf20d199e464"
+        },
+        {
+          "seed": 91,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "e8b2cceca1d727a9b1f81fd85e982661b3b12738a6d7a510a712847918c50536"
+        },
+        {
+          "seed": 91237,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "7f306192db92c4711627bad3cffe31dcbaa6bfa45bf15b2ff46b2d2a8c3e7965"
+        }
+      ],
+      "scale_note": "Scales are committed; neither challenge reads them; no HBM copy needed."
+    },
+    {
+      "transform": "kron",
+      "shape": [
+        256,
+        128
+      ],
+      "weights_per_matrix": 32768,
+      "inspection": {
+        "gate": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.09435439854860306,
+          "sigma_max": 0.5377305746078491,
+          "rank_tolerance": 1.6410234820796177e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "up": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.18870879709720612,
+          "sigma_max": 1.0754611492156982,
+          "rank_tolerance": 3.2820469641592354e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "down": {
+          "shape": [
+            128,
+            256
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.37741756439208984,
+          "sigma_max": 2.150923013687134,
+          "rank_tolerance": 6.564096111105755e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        }
+      },
+      "original_roots": {
+        "gate": "7c0cc3676cc156b782d407d3e3e2ca92849f7b3e002318c9ad64e6605a1e12bb",
+        "up": "e3954f0a51b6de496d717c05eee6b6756742c3d6cff290360effec7dd001a5e8",
+        "down": "e151febef87589ad00d2e7fa858f9f676639fa8949d2fdf3cb053b53af0cd8e0"
+      },
+      "declared_roots": {
+        "gate": {
+          "codes": "2175e6fca554cf536de7beaf734bee860f5dded0327185c592f18e0b6f5efed2",
+          "scales": "5a03067487cba7ae26c189cf98ac9ca3f2e064c3b2effdc19df512c75b3c5ee9"
+        },
+        "up": {
+          "codes": "9f73ff0e7c10c96716b3c065f0928502083630790b28a2b7b5734e91c1735425",
+          "scales": "2b552db8c8ae0e38f17ca1a64bde05a77b271c0816e1e0389724fa4a8a52b08e"
+        },
+        "down": {
+          "codes": "2326bad2180e1b4d52f727dfb98f98300a5b9d52419ded9197f5e849368e7c11",
+          "scales": "13827d87df6adb923f5674f5c3cfb6bead4eb08fcff95d31b5662a9cbefd144d"
+        }
+      },
+      "rtn_gate_up_mismatches": 0,
+      "rtn_gate_down_transpose_mismatches": null,
+      "up_diff": {
+        "weights": 32768,
+        "payload_bytes": 11562,
+        "index_bytes": 1024,
+        "bits_per_weight": 3.07275390625,
+        "differing": 12210,
+        "differing_fraction": 0.37261962890625,
+        "escapes": 3370,
+        "escape_fraction": 0.10284423828125,
+        "raw_chunks": 0,
+        "chunks": 256,
+        "average_payload_req64": 1.6953125
+      },
+      "down_diff": null,
+      "rebuilt_byte_mismatches": {
+        "gate": 0,
+        "up": 0,
+        "down": 0
+      },
+      "sparse_checks": [
+        {
+          "seed": 11,
+          "exact_preimage": true,
+          "fold_hex": "a79deb345939e749"
+        },
+        {
+          "seed": 91,
+          "exact_preimage": true,
+          "fold_hex": "0c1bda909d79c0b3"
+        },
+        {
+          "seed": 91237,
+          "exact_preimage": true,
+          "fold_hex": "36832c8824745c89"
+        }
+      ],
+      "dense_checks": [
+        {
+          "seed": 11,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "cca9abc94ef40a3901820ffdc79ef30b850a3cb18e5519ace8ff4a6ab6916bd8"
+        },
+        {
+          "seed": 91,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "e5597a9a81f57023fabb36defc686a3d4be24d2151701e5104945f82a4c0804a"
+        },
+        {
+          "seed": 91237,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "cae935c01703242edf67774220f1589ae81358a2b9e13004e73b48fa7e807936"
+        }
+      ],
+      "scale_note": "Scales are committed; neither challenge reads them; no HBM copy needed."
+    },
+    {
+      "transform": "resid",
+      "shape": [
+        256,
+        128
+      ],
+      "weights_per_matrix": 32768,
+      "inspection": {
+        "gate": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.10282628238201141,
+          "sigma_max": 0.5387428998947144,
+          "rank_tolerance": 1.6441128536826e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "up": {
+          "shape": [
+            256,
+            128
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.20565256476402283,
+          "sigma_max": 1.0774857997894287,
+          "rank_tolerance": 3.2882257073652e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        },
+        "down": {
+          "shape": [
+            128,
+            256
+          ],
+          "rank_float32": 128,
+          "required_rank": 128,
+          "sigma_min": 0.41130512952804565,
+          "sigma_max": 2.154971122741699,
+          "rank_tolerance": 6.576449959538877e-05,
+          "zeros": 0,
+          "duplicate_rows": 0,
+          "duplicate_columns": 0
+        }
+      },
+      "original_roots": {
+        "gate": "73d3b907cc3dea045183e871621e8a3f2c6d6a12cf00f17eb19f5e10ba61b7ad",
+        "up": "4139f9508d5b1449cc1e685c7fce4f14e98ee6a0322484500d1805d602b3ba2f",
+        "down": "fb5ef7fffbeee32bb660e5704ee97b4480f85b0b997e615437ed31451b34a0fb"
+      },
+      "declared_roots": {
+        "gate": {
+          "codes": "b06fe53dabb4de47f4bc7f08327729e914bbd8a88933fe963b443d81db5ca4f8",
+          "scales": "7c503878b0cef3101bf7362b70f6206e7cfe2c495e587d7089d72ded1dd55221"
+        },
+        "up": {
+          "codes": "b4683962e7f505e646ce8bc357d035c1243250ab8de4dd4b70840fa7346cbc87",
+          "scales": "4fc1157411851b5907c79dd5603eef0dcabb3d28ccd1ff85e479d3ceeab3b8bc"
+        },
+        "down": {
+          "codes": "0c62ceaede05ab807f0b9c9a560834dfd23b1f1b40b016e5e2ef4a8e5cb7bbd0",
+          "scales": "e21598db4ad9c7da92ec3110c2f64e1ffbcd2cb625922d3081f7a7d836bd921a"
+        }
+      },
+      "rtn_gate_up_mismatches": 0,
+      "rtn_gate_down_transpose_mismatches": 0,
+      "up_diff": {
+        "weights": 32768,
+        "payload_bytes": 11229,
+        "index_bytes": 1024,
+        "bits_per_weight": 2.991455078125,
+        "differing": 11628,
+        "differing_fraction": 0.3548583984375,
+        "escapes": 3037,
+        "escape_fraction": 0.092681884765625,
+        "raw_chunks": 0,
+        "chunks": 256,
+        "average_payload_req64": 1.671875
+      },
+      "down_diff": {
+        "weights": 32768,
+        "payload_bytes": 11345,
+        "index_bytes": 1024,
+        "bits_per_weight": 3.019775390625,
+        "differing": 11759,
+        "differing_fraction": 0.358856201171875,
+        "escapes": 3153,
+        "escape_fraction": 0.096221923828125,
+        "raw_chunks": 0,
+        "chunks": 256,
+        "average_payload_req64": 1.671875
+      },
+      "rebuilt_byte_mismatches": {
+        "gate": 0,
+        "up": 0,
+        "down": 0
+      },
+      "sparse_checks": [
+        {
+          "seed": 11,
+          "exact_preimage": true,
+          "fold_hex": "4e2f5b97df1ca228"
+        },
+        {
+          "seed": 91,
+          "exact_preimage": true,
+          "fold_hex": "763e9ff81f8f0a27"
+        },
+        {
+          "seed": 91237,
+          "exact_preimage": true,
+          "fold_hex": "5e3c8237199d12cb"
+        }
+      ],
+      "dense_checks": [
+        {
+          "seed": 11,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "48e8047cb22b3d4e193f154c0b2839fcc66d2add333397bbf49a58d9ba2fa7d0"
+        },
+        {
+          "seed": 91,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "b4c3482d42ac161e8b9dffb51ee3e597a5cbcc2de0b15718f1da5db1829d26b9"
+        },
+        {
+          "seed": 91237,
+          "cpu_fp32_exact": true,
+          "keyed_blake3": "6ec180f6b7967a479bf7195a22687ed799e038765571ecfe7a66a55fb975df2c"
+        }
+      ],
+      "scale_note": "Scales are committed; neither challenge reads them; no HBM copy needed."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+d = 256, 192 neurons per matrix, k = 32 of 256 non-zero per row (theta = 1/8)
+
+ROW SEARCH: share of row energy in the k largest coefficients, in the basis the auditor finds
+  weights                                      matrices    rows   found  oracle    null
+  per-row                                            16    3072   61.7%  100.0%   53.9%
+  per-row                                           192   36864   99.7%  100.0%   52.0%
+  groups-shared                                     192   36864  100.0%  100.0%   52.0%
+  groups-per-matrix                                 192   36864   99.7%  100.0%   52.0%
+  per-row + neuron-side mixer                       192   36864   52.0%   52.3%   52.0%
+  groups-shared + neuron-side mixer                 192   36864   51.9%   51.5%   52.0%
+
+ENERGY SEARCH (blind to any neuron-side mixer): rho in the basis the auditor finds; Gaussian = 1
+  weights                                      matrices   found  oracle    null
+  per-row + neuron-side mixer                        64   13.07   11.41   11.24   [3 s]
+  groups-shared + neuron-side mixer                  64   21.63    7.85   11.24   [3 s]
+  groups-per-matrix + neuron-side mixer              64   12.71    7.95   11.24   [3 s]
+  per-row + neuron-side mixer                       192   12.36   11.56    4.65   [11 s]
+  groups-shared + neuron-side mixer                 192   14.63    7.97    4.65   [11 s]
+  groups-per-matrix + neuron-side mixer             192    7.61    7.88    4.65   [11 s]
+  per-row + neuron-side mixer                       768   11.67   11.47    2.31   [109 s]
+  groups-shared + neuron-side mixer                 768   10.85    8.03    2.31   [109 s]
+  groups-per-matrix + neuron-side mixer             768    8.10    7.90    2.31   [109 s]
+exit 0

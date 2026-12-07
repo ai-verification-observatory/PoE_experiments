@@ -1,0 +1,12 @@
+{
+ "name": "v1_sparse",
+ "unit_bytes": 128,
+ "rows_challenged": 9830400,
+ "honest_work": {
+  "req128": 9830400,
+  "hash_compressions": 163
+ },
+ "notes": "blue v1 primary (blue/v1_challenge.md): one aligned 128 B unit in every 5120-byte segment of every row (gate/up rows 1 segment, down rows 5), 9,830,400 units = 1.258 GB, every byte challenged with probability 1/40. NH fold with per-challenge position keys (640-entry table from keyed BLAKE3) plus per-segment offsets; 16 group sums (8 layers each, 128 bytes) hashed with keyed BLAKE3. No honest_measured_s: not measured. Model time 469.7 us = 9,830,400 units at the measured 21.41 G rows/s (rt_honest.py, jobs 4661/4673) + 10.6 us launch; derived, assumes the 5120-byte stride costs what the measured mixed stride costs and that the reducer change keeps NH free (core_ro_notes: NH 1.011x read-only at U=128). 162 compressions = 160 key-table + 2 response.",
+ "honest_derived_s": 0.0004802,
+ "referee": "2026-11-12 00:15 CET: hash_compressions 163 (160 table + 1 k0 + 2 response, RESULTS_v1_challenge.md); honest_derived_s = 480.2 us (upper end of RESULTS_v1_challenge.md's 477.1-480.2 us). Not measured."
+}

@@ -1,0 +1,8 @@
+# 2026-11-14T13:08:04Z commit c4960f6cad47aadc41cbac5bbbaacd1d38f84b5d script codebook8/clip_diag.py sha256 9fc153b0b441ed592584a763e3b26500333fed4644812d85318ef7b6632e2324, quality.py sha256 a194a93e285210af90e068fb894e9899f2607874f3c72f8fff8df758b659ecfd, host sxm-node, CPU
+declared codebook (resid): outer levels -3.077 / 3.077
+layer 21 self_attn.q_proj: rel MSE 1.46e-02; 0.0080 of the weights lie beyond the outermost level and carry 99% of the squared error; kurtosis 5.5; row-segment RMS max/median in a tile 2.8 (median over tiles)
+layer 21 self_attn.k_proj: rel MSE 2.50e-03; 0.0057 of the weights lie beyond the outermost level and carry 90% of the squared error; kurtosis 3.7; row-segment RMS max/median in a tile 1.8 (median over tiles)
+layer 10 self_attn.v_proj: rel MSE 5.35e-04; 0.0022 of the weights lie beyond the outermost level and carry 61% of the squared error; kurtosis 3.0; row-segment RMS max/median in a tile 1.2 (median over tiles)
+layer 2 mlp.up_proj: rel MSE 8.44e-02; 0.0172 of the weights lie beyond the outermost level and carry 100% of the squared error; kurtosis 19.3; row-segment RMS max/median in a tile 12.4 (median over tiles)
+layer 2 mlp.gate_proj: rel MSE 4.98e-02; 0.0122 of the weights lie beyond the outermost level and carry 99% of the squared error; kurtosis 11.9; row-segment RMS max/median in a tile 6.1 (median over tiles)
+layer 20 mlp.gate_proj: rel MSE 1.26e-03; 0.0035 of the weights lie beyond the outermost level and carry 82% of the squared error; kurtosis 3.3; row-segment RMS max/median in a tile 1.6 (median over tiles)

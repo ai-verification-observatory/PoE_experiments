@@ -1,0 +1,16 @@
+{"part": "lossless", "layer": 0, "name": "gate", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:18:07Z"}
+{"part": "lossless", "layer": 0, "name": "up", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:18:21Z"}
+{"part": "lossless", "layer": 0, "name": "down", "N": 5120, "K": 25600, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:18:36Z"}
+{"part": "lossless", "layer": 0, "name": "gu", "N": 51200, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:19:08Z"}
+{"part": "lossless", "layer": 127, "name": "gate", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:19:22Z"}
+{"part": "lossless", "layer": 127, "name": "up", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:19:36Z"}
+{"part": "lossless", "layer": 127, "name": "down", "N": 5120, "K": 25600, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:19:51Z"}
+{"part": "lossless", "layer": 127, "name": "gu", "N": 51200, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l1", "job": "6369", "hash": "28ebef81f896", "time": "2026-11-14T14:20:22Z"}
+{"part": "lossless", "layer": 0, "name": "gate", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:33:42Z"}
+{"part": "lossless", "layer": 0, "name": "up", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:33:53Z"}
+{"part": "lossless", "layer": 0, "name": "down", "N": 5120, "K": 25600, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:34:05Z"}
+{"part": "lossless", "layer": 0, "name": "gu", "N": 51200, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:34:30Z"}
+{"part": "lossless", "layer": 127, "name": "gate", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:34:42Z"}
+{"part": "lossless", "layer": 127, "name": "up", "N": 25600, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:34:54Z"}
+{"part": "lossless", "layer": 127, "name": "down", "N": 5120, "K": 25600, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:35:05Z"}
+{"part": "lossless", "layer": 127, "name": "gu", "N": 51200, "K": 5120, "equal": true, "ndiff": 0, "grid": 924, "tag": "l3", "job": "6381", "hash": "0574b8d0fe5f", "time": "2026-11-14T14:35:31Z"}

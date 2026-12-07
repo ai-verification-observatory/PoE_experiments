@@ -1,0 +1,33 @@
+--- a/deep_gemm/scheduler/gemm.cuh
++++ b/deepgemm_interruptible_sched.cuh
+@@ -302,6 +302,19 @@
+         return true;
+     }
+ 
++    // interruptible patch (serving study, 2026-12-06): the Normal-GEMM body of get_next_block for a block index handed out by the
++    // cooperative scheduler (atomic cluster tickets) instead of `(++current_iter) * kNumSMs + blockIdx.x`; the same
++    // index -> (m, n) swizzle and multicast state as the static schedule, so every tile is computed identically.
++    CUTLASS_DEVICE void cp_set_block(const uint32_t& next_block_idx, uint32_t& m_block_idx, uint32_t& n_block_idx) {
++        DG_STATIC_ASSERT(kGemmType == GemmType::Normal and kSplitKFactor == 1, "interruptible patch: Normal GEMM only");
++        const uint32_t mn_block_idx = next_block_idx;
++        split_k_idx = 0;
++        is_peer_cta_alive = num_n_blocks % kNumMulticast == 0 or
++                            num_m_blocks % kNumMulticast == 0 or
++                            (mn_block_idx ^ 1) < num_mn_blocks;
++        get_swizzled_block_idx(mn_block_idx, m_block_idx, n_block_idx);
++    }
++
+     // For SM90 only
+     CUTLASS_DEVICE bool is_tma_multicast_valid(const uint32_t& m_block_idx) const {
+         if (num_blocks_in_group == 1)
+@@ -334,8 +347,8 @@
+         } else if constexpr (kGemmType == GemmType::MGroupedContiguousWithPsumLayout) {
+             return m_offset + m_block_idx * BLOCK_M < current_psum_m;
+         } else {
+-            // Unreachable 
+-            DG_TRAP_ONLY_DEVICE_ASSERT(false);
++            // Unreachable (interruptible patch: upstream trap removed; this copy is Normal GEMM only, see cp_set_block)
++            return false;
+         }
+     }
+ };

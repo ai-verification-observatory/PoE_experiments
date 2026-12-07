@@ -1,0 +1,17 @@
+== job 8964 on sxm-node, GPU 0, GPU-04, CUDA_VISIBLE_DEVICES=0
+== python challenge_reads/cr_volume.py check
+== HK_GPU_PCI 9d:00
+== HK_SANITIZE_BEGIN: pass 1 of 2, compute-sanitizer memcheck (slow; the ledger is not written in this pass)
+========= COMPUTE-SANITIZER
+19:34:52 BRINGUP cr_volume hash 8c3c1fd1fa81; core_ro sanitized pass: True
+19:34:52 table: 524288 rows of 512 B
+19:34:54 check: 150 responses equal to the reference, error flags 0; smoke launch 97.7 us
+   (sanitizer pass: clean so far; the ledger is written by the full-speed pass)
+========= ERROR SUMMARY: 0 errors
+== HK_SANITIZE_END rc=0 summaries=1 nonzero=0 xid_before=2 xid_after=2
+== HK_PLAIN_BEGIN: pass 2 of 2, full speed (records the bring-up ledger)
+19:34:56 BRINGUP cr_volume hash 8c3c1fd1fa81; core_ro sanitized pass: True
+19:34:56 table: 524288 rows of 512 B
+19:34:57 check: 150 responses equal to the reference, error flags 0; smoke launch 11.7 us
+   BRINGUP PASS recorded: cr_volume
+== gpu.sh: exit 0, log <original tree>/rotation/hidden_kernels/logs/crvol_check.20261204-193447-3133885.log

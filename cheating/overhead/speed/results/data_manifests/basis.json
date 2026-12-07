@@ -1,0 +1,15 @@
+{
+ "file": "basis_folded.f32",
+ "bytes": 67108864,
+ "sha256": "5b80856b01cd923a027177148c29b74684ff2ead56cd42cc16d5c13ec46d58d6",
+ "shape": [
+  4096,
+  4096
+ ],
+ "meaning": "Q^T Rb: folded basis, atoms are columns; shared by the sparse sets",
+ "seeds": {
+  "Q": 20261119,
+  "basis": 20262117
+ },
+ "job": "6874"
+}

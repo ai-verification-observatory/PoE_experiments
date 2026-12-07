@@ -1,0 +1,92 @@
+# 9111_step13: job 9111, source a774495aae5e, all verified True, error flags 0 True; GPU NVIDIA H100 80GB HBM3, 00000000:9D:00.0, 81559 MiB, 4 MiB, 0 %, 0 %, 72.34 W, 700.00 W, 870 MHz, 1980 MHz, 2619 MHz, 580.173.02; apps none; device {'l2CacheSize': 52428800, 'persistingL2CacheMaxSize': 32768000, 'accessPolicyMaxWindowSize': 134217728, 'sharedMemPerBlockOptin': 232448, 'sharedMemPerMultiprocessor': 233472, 'multiProcessorCount': 132, 'persistingL2CacheLimit_now': 9830400}
+# 9112_step2: job 9112, source a774495aae5e, all verified True, error flags 0 True; GPU NVIDIA H100 80GB HBM3, 00000000:C3:00.0, 81559 MiB, 4 MiB, 0 %, 0 %, 71.28 W, 700.00 W, 345 MHz, 1980 MHz, 2619 MHz, 580.173.02; apps none; device {'l2CacheSize': 52428800, 'persistingL2CacheMaxSize': 32768000, 'accessPolicyMaxWindowSize': 134217728, 'sharedMemPerBlockOptin': 232448, 'sharedMemPerMultiprocessor': 233472, 'multiProcessorCount': 132, 'persistingL2CacheLimit_now': 9830400}
+
+## Step 1, 1.3 GB (S = 150): baseline total 538.0 us (main 508.4, hash 30.0)
+  ctrl_geom     : 0.9946 x total (535.0 us); stamps entry->barrier median 6.72 us, max 7.30 us; regs 64 local 0
+  ctrl_load200  : 1.0289 x total (553.5 us); stamps entry->barrier median 17.12 us, max 17.86 us; regs 64 local 0
+  size  L  | dg x total (main)  | ac x total (main)  | stack dg/ac | load us (median/max, ac)
+   64K 1  | 0.9971 (0.9966) | 0.9946 (0.9940) | 24/8 | 9.18/9.79
+   64K 2  | 0.9880 (0.9873) | 0.9811 (0.9792) | 16/16 | 9.09/9.66
+   64K 4  | 0.9844 (0.9834) | 0.9961 (0.9953) | 16/16 | 9.18/9.76
+   64K 8  | 1.0440 (1.0469) | 1.0378 (1.0393) | 32/24 | 9.36/10.08
+  128K 1  | 1.0007 (1.0004) | 0.9993 (0.9990) | 24/8 | 12.80/13.50
+  128K 2  | 0.9948 (0.9939) | 0.9913 (0.9902) | 16/16 | 12.77/13.54
+  128K 4  | 0.9926 (0.9924) | 1.0015 (1.0010) | 16/16 | 12.83/13.70
+  128K 8  | 1.0531 (1.0556) | 1.0459 (1.0480) | 32/24 | 12.93/13.66
+  200K 1  | 1.1003 (1.1049) | 1.0616 (1.0639) | 24/8 | 17.12/17.79
+  200K 2  | 1.0739 (1.0772) | 1.0565 (1.0592) | 16/16 | 17.04/17.73
+  200K 4  | 1.0647 (1.0681) | 1.0713 (1.0741) | 16/16 | 17.06/17.73
+  200K 8  | 1.2269 (1.2390) | 1.1623 (1.1718) | 32/24 | 17.18/17.92
+
+## Step 3, 1.3 GB: baseline total 532.6 us; tau = 49.7 ps per 128-B block (baseline main / blocks)
+  L=1 dg: honest 200 KiB 1.1062 x total (560.1 us main)
+    HBM: f=0.05: 1.152x base, 1.042x honest, w=0.955; f=0.1: 1.191x base, 1.076x honest, w=0.886; f=0.25: 1.277x base, 1.154x honest, w=0.722; f=1.0: 1.659x base, 1.500x honest, w=0.585 | w (fit) = 0.597
+    L2 : f=0.05: 1.150x base, 1.039x honest, w=0.914; f=0.1: 1.182x base, 1.069x honest, w=0.801; f=0.25: 1.247x base, 1.127x honest, w=0.598; f=1.0: 1.242x base, 1.123x honest, w=0.142 | w (fit) = 0.177
+  L=1 ac: honest 200 KiB 1.0644 x total (537.9 us main)
+    HBM: f=0.05: 1.068x base, 1.003x honest, w=0.061; f=0.1: 1.091x base, 1.025x honest, w=0.274; f=0.25: 1.156x base, 1.086x honest, w=0.389; f=1.0: 1.606x base, 1.509x honest, w=0.574 | w (fit) = 0.559
+    L2 : f=0.05: 1.073x base, 1.009x honest, w=0.174; f=0.1: 1.078x base, 1.012x honest, w=0.139; f=0.25: 1.094x base, 1.028x honest, w=0.123; f=1.0: 1.146x base, 1.077x honest, w=0.085 | w (fit) = 0.088
+  L=4 dg: honest 200 KiB 1.0773 x total (544.0 us main)
+    HBM: f=0.05: 1.197x base, 1.111x honest, w=0.643; f=0.1: 1.294x base, 1.201x honest, w=0.574; f=0.25: 1.625x base, 1.508x honest, w=0.580; f=1.0: 3.608x base, 3.349x honest, w=0.669 | w (fit) = 0.663
+    L2 : f=0.05: 1.189x base, 1.104x honest, w=0.600; f=0.1: 1.240x base, 1.151x honest, w=0.432; f=0.25: 1.333x base, 1.238x honest, w=0.273; f=1.0: 1.621x base, 1.504x honest, w=0.144 | w (fit) = 0.155
+  L=4 ac: honest 200 KiB 1.0757 x total (543.6 us main)
+    HBM: f=0.05: 1.138x base, 1.058x honest, w=0.327; f=0.1: 1.237x base, 1.150x honest, w=0.428; f=0.25: 1.596x base, 1.484x honest, w=0.551; f=1.0: 3.595x base, 3.342x honest, w=0.667 | w (fit) = 0.657
+    L2 : f=0.05: 1.094x base, 1.017x honest, w=0.102; f=0.1: 1.102x base, 1.025x honest, w=0.073; f=0.25: 1.127x base, 1.048x honest, w=0.054; f=1.0: 1.449x base, 1.347x honest, w=0.099 | w (fit) = 0.096
+  noload f=1 L=4 HBM dg: 3.6320 x base, 3.3713 x honest (with full load: 3.3490)
+  noload f=1 L=4 HBM ac: 3.6244 x base, 3.3693 x honest (with full load: 3.3424)
+  noload f=1 L=4 L2 dg: 1.5872 x base, 1.4733 x honest (with full load: 1.5042)
+  noload f=1 L=4 L2 ac: 1.3473 x base, 1.2525 x honest (with full load: 1.3470)
+
+## Step 2, 1.3 GB: global table (x baseline total of its own group)
+    8.00 MiB dg: L=1 nopin 1.131; L=1 pin 1.156; L=2 nopin 1.122; L=2 pin 1.200; L=4 nopin 1.151; L=4 pin 1.257
+    8.00 MiB ac: L=1 nopin 1.093; L=1 pin 1.115; L=2 nopin 1.086; L=2 pin 1.129; L=4 nopin 1.111; L=4 pin 1.319
+   16.00 MiB dg: L=1 nopin 1.141; L=1 pin 1.159; L=2 nopin 1.141; L=2 pin 1.214; L=4 nopin 1.169; L=4 pin 1.289
+   16.00 MiB ac: L=1 nopin 1.105; L=1 pin 1.116; L=2 nopin 1.104; L=2 pin 1.130; L=4 nopin 1.158; L=4 pin 1.348
+   31.25 MiB dg: L=1 nopin 1.228; L=1 pin 1.179; L=2 nopin 1.595; L=2 pin 1.553; L=4 nopin 1.935; L=4 pin 1.850
+   31.25 MiB ac: L=1 nopin 1.178; L=1 pin 1.129; L=2 nopin 1.373; L=2 pin 1.320; L=4 nopin 2.060; L=4 pin 1.959
+   32.00 MiB dg: L=1 nopin 1.241; L=1 pin 1.193; L=2 nopin 1.618; L=2 pin 1.588; L=4 nopin 1.980; L=4 pin 1.884
+   32.00 MiB ac: L=1 nopin 1.183; L=1 pin 1.142; L=2 nopin 1.414; L=2 pin 1.359; L=4 nopin 2.098; L=4 pin 2.002
+
+## Step 1, 4 GiB (S = 496): baseline total 1645.9 us (main 1616.5, hash 29.3)
+  ctrl_geom     : 0.9690 x total (1594.9 us); stamps entry->barrier median 6.72 us, max 7.33 us; regs 64 local 0
+  ctrl_load200  : 1.0222 x total (1682.4 us); stamps entry->barrier median 17.12 us, max 17.70 us; regs 64 local 0
+  size  L  | dg x total (main)  | ac x total (main)  | stack dg/ac | load us (median/max, ac)
+   64K 1  | 1.0190 (1.0195) | 1.0183 (1.0188) | 24/8 | 9.12/9.73
+   64K 2  | 1.0100 (1.0103) | 1.0039 (1.0042) | 16/16 | 9.07/9.76
+   64K 4  | 1.0074 (1.0078) | 1.0200 (1.0205) | 16/16 | 9.15/9.79
+   64K 8  | 1.0748 (1.0763) | 1.0698 (1.0712) | 32/24 | 9.46/10.11
+  128K 1  | 1.0204 (1.0209) | 1.0199 (1.0204) | 24/8 | 12.80/13.54
+  128K 2  | 1.0117 (1.0121) | 1.0051 (1.0054) | 16/16 | 12.75/13.44
+  128K 4  | 1.0090 (1.0094) | 1.0230 (1.0236) | 16/16 | 12.85/13.57
+  128K 8  | 1.0775 (1.0790) | 1.0715 (1.0728) | 32/24 | 13.01/13.76
+  200K 1  | 1.0933 (1.0951) | 1.0503 (1.0513) | 24/8 | 17.12/17.76
+  200K 2  | 1.0589 (1.0602) | 1.0444 (1.0453) | 16/16 | 17.04/17.79
+  200K 4  | 1.0546 (1.0558) | 1.0604 (1.0617) | 16/16 | 17.12/17.79
+  200K 8  | 1.1987 (1.2024) | 1.1653 (1.1685) | 32/24 | 17.25/17.89
+
+## Step 3, 4 GiB: baseline total 1630.1 us; tau = 47.7 ps per 128-B block (baseline main / blocks)
+  L=1 dg: honest 200 KiB 1.1010 x total (1765.0 us main)
+    HBM: f=0.05: 1.155x base, 1.049x honest, w=1.110; f=0.1: 1.196x base, 1.087x honest, w=0.971; f=0.25: 1.285x base, 1.167x honest, w=0.749; f=1.0: 1.688x base, 1.534x honest, w=0.599 | w (fit) = 0.612
+    L2 : f=0.05: 1.144x base, 1.040x honest, w=0.884; f=0.1: 1.177x base, 1.069x honest, w=0.778; f=0.25: 1.239x base, 1.125x honest, w=0.561; f=1.0: 1.233x base, 1.120x honest, w=0.134 | w (fit) = 0.167
+  L=1 ac: honest 200 KiB 1.0580 x total (1694.8 us main)
+    HBM: f=0.05: 1.071x base, 1.012x honest, w=0.268; f=0.1: 1.090x base, 1.031x honest, w=0.328; f=0.25: 1.154x base, 1.091x honest, w=0.392; f=1.0: 1.638x base, 1.548x honest, w=0.591 | w (fit) = 0.576
+    L2 : f=0.05: 1.070x base, 1.011x honest, w=0.240; f=0.1: 1.079x base, 1.020x honest, w=0.217; f=0.25: 1.091x base, 1.031x honest, w=0.133; f=1.0: 1.138x base, 1.076x honest, w=0.082 | w (fit) = 0.086
+  L=4 dg: honest 200 KiB 1.0606 x total (1699.1 us main)
+    HBM: f=0.05: 1.201x base, 1.133x honest, w=0.718; f=0.1: 1.295x base, 1.221x honest, w=0.599; f=0.25: 1.654x base, 1.560x honest, w=0.605; f=1.0: 3.801x base, 3.584x honest, w=0.698 | w (fit) = 0.692
+    L2 : f=0.05: 1.184x base, 1.116x honest, w=0.625; f=0.1: 1.236x base, 1.166x honest, w=0.447; f=0.25: 1.354x base, 1.276x honest, w=0.299; f=1.0: 1.646x base, 1.552x honest, w=0.149 | w (fit) = 0.162
+  L=4 ac: honest 200 KiB 1.0658 x total (1707.6 us main)
+    HBM: f=0.05: 1.137x base, 1.066x honest, w=0.362; f=0.1: 1.242x base, 1.165x honest, w=0.449; f=0.25: 1.630x base, 1.530x honest, w=0.575; f=1.0: 3.790x base, 3.556x honest, w=0.694 | w (fit) = 0.684
+    L2 : f=0.05: 1.103x base, 1.035x honest, w=0.190; f=0.1: 1.112x base, 1.043x honest, w=0.117; f=0.25: 1.131x base, 1.061x honest, w=0.067; f=1.0: 1.462x base, 1.371x honest, w=0.101 | w (fit) = 0.099
+  noload f=1 L=4 HBM dg: 3.8163 x base, 3.5983 x honest (with full load: 3.5837)
+  noload f=1 L=4 HBM ac: 3.8064 x base, 3.5714 x honest (with full load: 3.5558)
+  noload f=1 L=4 L2 dg: 1.6554 x base, 1.5609 x honest (with full load: 1.5522)
+  noload f=1 L=4 L2 ac: 1.4305 x base, 1.3421 x honest (with full load: 1.3714)
+
+## Step 2, 4 GiB: global table (x baseline total of its own group)
+    8.00 MiB dg: L=1 nopin 1.148; L=1 pin 1.160; L=2 nopin 1.149; L=2 pin 1.226; L=4 nopin 1.176; L=4 pin 1.264
+    8.00 MiB ac: L=1 nopin 1.125; L=1 pin 1.123; L=2 nopin 1.116; L=2 pin 1.133; L=4 nopin 1.141; L=4 pin 1.346
+   16.00 MiB dg: L=1 nopin 1.161; L=1 pin 1.158; L=2 nopin 1.154; L=2 pin 1.263; L=4 nopin 1.182; L=4 pin 1.306
+   16.00 MiB ac: L=1 nopin 1.128; L=1 pin 1.123; L=2 nopin 1.123; L=2 pin 1.133; L=4 nopin 1.173; L=4 pin 1.386
+   31.25 MiB dg: L=1 nopin 1.241; L=1 pin 1.189; L=2 nopin 1.674; L=2 pin 1.634; L=4 nopin 2.020; L=4 pin 1.933
+   31.25 MiB ac: L=1 nopin 1.195; L=1 pin 1.146; L=2 nopin 1.455; L=2 pin 1.403; L=4 nopin 2.188; L=4 pin 2.064
+   32.00 MiB dg: L=1 nopin 1.253; L=1 pin 1.201; L=2 nopin 1.694; L=2 pin 1.662; L=4 nopin 2.075; L=4 pin 1.969
+   32.00 MiB ac: L=1 nopin 1.202; L=1 pin 1.158; L=2 nopin 1.485; L=2 pin 1.430; L=4 nopin 2.216; L=4 pin 2.107

@@ -1,0 +1,23 @@
+# The versions every result in this repository was measured with: Python 3.12, CUDA 13.0, one H100 SXM 80 GB.
+# torch from https://download.pytorch.org/whl/cu130. llm-compressor and compressed-tensors were installed with
+# --no-deps (see honest_cost/quality_residual_rotation/low_precision.ipynb, "Quantisation tools").
+torch==2.14.1
+triton==3.8.0               # ships with torch; Gluon kernels in honest_cost/transform_overhead
+transformers==5.20.2
+llmcompressor==0.14.0
+compressed-tensors==0.19.0
+accelerate==1.15.0
+datasets==5.1.0
+huggingface_hub==2.2.0
+safetensors==0.8.0
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.0.6
+matplotlib==3.11.2
+PyYAML==6.0.1               # master_rotation.declared_scheme reads RedHat's recipe.yaml
+nvidia-ml-py==13.615.71     # pynvml: power and clock telemetry
+ninja==1.13.2               # torch.utils.cpp_extension.load_inline builds the CUDA kernels
+lm-eval==0.4.13             # honest_cost/quality_neuron_side/neuron_bench.py: ARC, HellaSwag, MMLU
+jupyter                     # the analysis notebooks
+# optional: fast_hadamard_transform==1.1.0 (one variant of transform_overhead/hidden_speed.py)
+# system: nvcc (CUDA 13), CUTLASS 4.8.1 headers (CUTLASS_DIR), compute-sanitizer (optional bring-up), DCGM (optional)

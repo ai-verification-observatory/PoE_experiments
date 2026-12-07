@@ -1,0 +1,19 @@
+== 2026-11-14T16:17:15Z job 6389 on sxm-node, NVIDIA H100 80GB HBM3, GPU-03
+diag2 Qwen/Qwen3-0.6B hadamard rtn: {'commit': '69f487bc0cb88a9941b99c63dbd8d5f76d9966c6', 'script': 'rotation/codebook8/mixed.py', 'script_status': '?? rotation/codebook8/mixed.py', 'script_sha256': '70f16a3e26d845317fcbcdbceebcf2af3b815ba46dd41766869aff5901dfdec7', 'tradeoff_sha256': 'fc4759d63a5b3e7c02165f89883735aee38e9989928ae16e6a5aa394e3c2a046', 'quality_sha256': 'a194a93e285210af90e068fb894e9899f2607874f3c72f8fff8df758b659ecfd', 'job': '6389', 'gpu': 'NVIDIA H100 80GB HBM3 22afdccc-aafa-3402-5002-3636ec6a5f0e', 'host': 'sxm-node', 'torch': '2.14.1+cu130', 'transformers': '5.20.2'}
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at <HF_HOME>/datasets/Salesforce___wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Tue Oct 20 11:19:35 2026).
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+codebook mlp/tile/0.75: outer 3.3758; max |level - saved| 0.0 (Qwen3-0.6B__hadamard__mlp__tile__a0.7500.json)
+build: {"quant": "rtn", "e4m3_code_check_mismatches": 0, "codebook": {"file": "Qwen3-0.6B__hadamard__mlp__tile__a0.7500.json", "max_abs_diff_vs_saved": 0.0, "outer": [-3.3778438568115234, 3.375807285308838]}, "vs_tradeoff_rel_mse": {"A": {"row_job": "6355", "max_rel_diff": 0.0, "mlp_rel_mse": 0.0007023976626372892}, "B": null}}
+USDT:2026-11-14 16:17:30 1489120:1489120 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-14 16:17:30 1489120:1489120 SyncActivityProfilerHandler.cpp:46] profiler_stop
+single A twice: max |logit diff| 0.000e+00, KL 0.06808 vs 0.06808; attention kernels single: ['cudnn_generated_fort_native_sdpa_sm90_flash_fprop_wgmma_f16_knob_1_64x128x128_4x1x1_cga1x1x1_kernel0_0']
+USDT:2026-11-14 16:17:31 1489120:1489120 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-14 16:17:31 1489120:1489120 SyncActivityProfilerHandler.cpp:46] profiler_stop
+split AA vs single A: max |logit diff| 5.250e+00, KL 0.06655 vs 0.06808; attention kernels split: ['cudnn_generated_fort_native_sdpa_sm90_flash_fprop_wgmma_f16_knob_1_64x128x128_4x1x1_cga1x1x1_kernel0_0']
+after single B: split AA vs first split AA: max |logit diff| 0.000e+00, KL 0.06655 vs 0.06655; single A vs first single A: max |logit diff| 0.000e+00, KL 0.06808 vs 0.06808
+after other P: split AA vs first: max |logit diff| 0.000e+00, KL 0.06655 vs 0.06655; single A vs first: max |logit diff| 0.000e+00, KL 0.06808 vs 0.06808
+USDT:2026-11-14 16:17:33 1489120:1489120 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-14 16:17:33 1489120:1489120 SyncActivityProfilerHandler.cpp:46] profiler_stop
+with a pass-through wrapper: single A vs first: max |logit diff| 0.000e+00, KL 0.06808 vs 0.06808; split AA vs first: max |logit diff| 0.000e+00, KL 0.06655 vs 0.06655; kernels ['cudnn_generated_fort_native_sdpa_sm90_flash_fprop_wgmma_f16_knob_1_64x128x128_4x1x1_cga1x1x1_kernel0_0']
+== 2026-11-14T16:17:34Z done

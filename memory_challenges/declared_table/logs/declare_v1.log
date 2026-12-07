@@ -1,0 +1,11 @@
+== 2026-11-12T02:16:46Z job 4695 on sxm-node, NVIDIA H100 80GB HBM3, GPU-04
+layer 0 done, 2s
+layer 16 done, 12s
+layer 32 done, 22s
+layer 48 done, 31s
+layer 64 done, 41s
+layer 80 done, 50s
+layer 96 done, 60s
+layer 112 done, 69s
+done in 79s; checks {'gate0_equal': True, 'up0_differs': True, 'up_roots_reread': 128}
+== 2026-11-12T02:18:10Z done

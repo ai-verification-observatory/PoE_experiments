@@ -1,0 +1,17 @@
+== job 8963 on sxm-node, GPU 0, GPU-04, CUDA_VISIBLE_DEVICES=0
+== python challenge_reads/cr_volume.py check
+== HK_GPU_PCI 9d:00
+== HK_SANITIZE_BEGIN: pass 1 of 2, compute-sanitizer memcheck (slow; the ledger is not written in this pass)
+========= COMPUTE-SANITIZER
+19:32:36 BRINGUP cr_volume hash 8c3c1fd1fa81; core_ro sanitized pass: True
+19:32:36 table: 524288 rows of 512 B
+19:33:54 check: 150 responses equal to the reference, error flags 0; smoke launch 99.8 us
+   (sanitizer pass: clean so far; the ledger is written by the full-speed pass)
+========= ERROR SUMMARY: 0 errors
+== HK_SANITIZE_END rc=0 summaries=1 nonzero=0 xid_before=2 xid_after=2
+== HK_SANITIZE_FAILED: cr_volume's source changed after submission (8c3c1fd1fa81 -> e3b0c44298fc); pass 2 was NOT run.
+
+=== SANITIZER PASS FAILED: no full-speed run happened and nothing faulted. Read the sanitizer report above
+=== (Invalid __global__/__shared__ access: kernel, thread, block, address), fix the code, and bring it up again.
+== gpu.sh: exit 9, log <original tree>/rotation/hidden_kernels/logs/crvol_check.20261204-193230-3133160.log
+exit 9

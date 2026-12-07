@@ -1,0 +1,147 @@
+{
+ "job": "9562",
+ "mode": "idle",
+ "gpu": {
+  "torch_name": "NVIDIA H100 80GB HBM3",
+  "sms": 132,
+  "uuid": "4fbb9af4-e0b3-9d5e-54ed-f3b9944cc281",
+  "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:9D:00.0, GPU-04, 81559 MiB, 4 MiB, 0 %, 71.83 W, 700.00 W, 345 MHz, 580.173.02",
+  "cuda_visible": "0"
+ },
+ "toolchain": {
+  "torch": "2.14.0+cu130",
+  "torch_cuda": "13.0",
+  "nvcc": "Build cuda_13.5.r13.5/compiler.39125733_0",
+  "vllm": "0.34.0",
+  "python": "3.12.3",
+  "cuda_home": "<original tree>/challenge_reads/build/cr_serve/cuda_home"
+ },
+ "module_hash": "9ad549e40e32834ec157bae5dfb046a7d79934d6ef8fb2394cabed512fcf2965",
+ "source_tag": "cd1e5b3e6f",
+ "time_start": "2026-12-06 13:12:12",
+ "node_ip": "<node-ip>",
+ "region_bytes": 17179869184,
+ "region_sum": "0xc3f627e46de555a6",
+ "seed": 20261206,
+ "lanes": 4224,
+ "S": 600,
+ "graphs": {
+  "16": {
+   "regs": 62,
+   "local_bytes": 0,
+   "ctas_per_sm": 4,
+   "grid": 528
+  },
+  "8": {
+   "regs": 50,
+   "local_bytes": 0,
+   "ctas_per_sm": 4,
+   "grid": 528
+  },
+  "priority_greatest": -5,
+  "priority_least": 0
+ },
+ "port": 37125,
+ "pid": 167030,
+ "remote_agent": {
+  "host": "rtx-node",
+  "python": "3.12.3",
+  "time_ns": 1796559136144949898,
+  "clock_res_ns": 1.0
+ },
+ "phases": [
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 108.7595,
+   "rtt_p99_us": 182.40290999999996,
+   "rtt_kernel_median_us": 16.2985,
+   "host": "sxm-node",
+   "phase": 1,
+   "where": "loopback",
+   "t_start": 1796559136.1448343,
+   "t_end": 1796559167.5254915,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 824.261,
+   "rtt_p99_us": 1287.1108099999994,
+   "rtt_kernel_median_us": 581.8415,
+   "host": "rtx-node",
+   "phase": 2,
+   "where": "remote",
+   "t_start": 1796559167.5256908,
+   "t_end": 1796559197.1706011,
+   "n_rows": 300
+  },
+  {
+   "n": 500,
+   "n_ok": 500,
+   "kernel_ts": true,
+   "rtt_median_us": 1942.8110000000001,
+   "rtt_p99_us": 2108.8437,
+   "rtt_kernel_median_us": 1868.6509999999998,
+   "host": "sxm-node",
+   "phase": 3,
+   "where": "loopback",
+   "t_start": 1796559197.170749,
+   "t_end": 1796559320.3086832,
+   "n_rows": 500
+  },
+  {
+   "n": 500,
+   "n_ok": 500,
+   "kernel_ts": true,
+   "rtt_median_us": 2926.529,
+   "rtt_p99_us": 3236.33743,
+   "rtt_kernel_median_us": 2446.063,
+   "host": "rtx-node",
+   "phase": 4,
+   "where": "remote",
+   "t_start": 1796559320.3089764,
+   "t_end": 1796559446.3665519,
+   "n_rows": 500
+  },
+  {
+   "n": 500,
+   "n_ok": 500,
+   "kernel_ts": true,
+   "rtt_median_us": 1089.5035,
+   "rtt_p99_us": 1246.9457499999999,
+   "rtt_kernel_median_us": 1015.5045,
+   "host": "sxm-node",
+   "phase": 5,
+   "where": "loopback",
+   "t_start": 1796559446.366844,
+   "t_end": 1796559570.9320886,
+   "n_rows": 500
+  },
+  {
+   "n": 500,
+   "n_ok": 500,
+   "kernel_ts": true,
+   "rtt_median_us": 1992.3355000000001,
+   "rtt_p99_us": 2325.97816,
+   "rtt_kernel_median_us": 1536.4855,
+   "host": "rtx-node",
+   "phase": 6,
+   "where": "remote",
+   "t_start": 1796559570.9323697,
+   "t_end": 1796559696.8429315,
+   "n_rows": 500
+  }
+ ],
+ "dump_status": 0,
+ "time_end": "2026-12-06 13:21:36",
+ "gpu_after": {
+  "torch_name": "NVIDIA H100 80GB HBM3",
+  "sms": 132,
+  "uuid": "4fbb9af4-e0b3-9d5e-54ed-f3b9944cc281",
+  "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:9D:00.0, GPU-04, 81559 MiB, 16917 MiB, 1 %, 127.50 W, 700.00 W, 1980 MHz, 580.173.02",
+  "cuda_visible": "0"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "v1_bulk",
+ "rows_challenged": 7208960,
+ "honest_work": {
+  "hbm_bytes": 50331648000,
+  "hash_compressions": 163
+ },
+ "notes": "blue v1 alternative B (blue/v1_challenge.md): the v1 reducer over every byte of every tensor (bulk), 16 group sums hashed with keyed BLAKE3. No honest_measured_s: the v1 reducer was not measured. Model time 16.30 ms; v0's affine-key fold over the same bytes measured 16.297 ms (rt_honest.py, jobs 4661/4673) and 0.999x its read-only twin (core_ro_notes, job 4105).",
+ "honest_derived_s": 0.01631,
+ "referee": "2026-11-12 00:15 CET: hash_compressions 163 (160 table + 1 k0 + 2 response, RESULTS_v1_challenge.md); honest_derived_s = 16310.0 us (v0's fold over the same bytes measured 16.297 ms; +table keys and hash, rounded up). Not measured."
+}

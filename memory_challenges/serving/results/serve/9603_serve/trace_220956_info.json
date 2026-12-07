@@ -1,0 +1,14 @@
+{
+ "pid": 220956,
+ "start_req_ns": 1796563534284979160,
+ "started_ns": 1796563534318955049,
+ "step_start": 36635,
+ "stop_req_ns": 1796563555819773660,
+ "stopped_ns": 1796563561719203222,
+ "exported_ns": 1796563567227859882,
+ "step_stop": 37345,
+ "path": "<original tree>/challenge_reads/results/cr_serve/9603_serve/trace_220956.json",
+ "stop_ms": 5899.429562,
+ "export_s": 5.50865666,
+ "bytes": 1016647135
+}

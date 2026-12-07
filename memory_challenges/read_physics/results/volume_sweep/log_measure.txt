@@ -1,0 +1,47 @@
+== job 8965 on sxm-node, GPU 0, GPU-04, CUDA_VISIBLE_DEVICES=0
+== python challenge_reads/cr_volume.py measure
+== HK_GPU_PCI 9d:00
+19:35:40 GPU before allocation: {"torch_name": "NVIDIA H100 80GB HBM3", "sms": 132, "total_memory": 85017493504, "uuid": "4fbb9af4-e0b3-9d5e-54ed-f3b9944cc281", "l2_bytes": 52428800, "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:9D:00.0, 81559 MiB, 4 MiB, 0 %, 0 %, 71.50 W, 700.00 W, 345 MHz, 1980 MHz, 2619 MHz, 580.173.02, 96.00.CF.00.01", "compute_apps": "none", "torch": "2.14.1+cu130", "cuda": "13.0", "cuda_visible": "0"}
+19:35:40 region 46.88 GiB as 98304000 rows of 512 B, filled in 0.3 s
+19:35:40 full region: responses equal to the reference
+19:35:40 empty launches: {'S1_same_kernel_us': 8.832000195980072, 'torch_sleep0_us': 4.736000206321478}
+19:35:40 full_candidates T8_R4_b256_oneshot S=16777216 (2048.000 MiB): median 971.84 us, min 970.50, max 972.67, 2.210 TB/s; warps 6336 (48.0/SM), in flight 12.38 MiB
+19:35:40 full_candidates T8_R4_b256_bps4 S=16777216 (2048.000 MiB): median 1003.07 us, min 1000.61, max 1005.34, 2.141 TB/s; warps 4224 (32.0/SM), in flight 8.25 MiB
+19:35:40 full_candidates T8_R4_b256_bps8 S=16777216 (2048.000 MiB): median 1018.11 us, min 990.14, max 1021.57, 2.109 TB/s; warps 6336 (48.0/SM), in flight 12.38 MiB
+19:35:40 full_candidates T4_R4_b256_bps4 S=16777216 (2048.000 MiB): median 830.53 us, min 822.21, max 835.68, 2.586 TB/s; warps 4224 (32.0/SM), in flight 16.50 MiB
+19:35:40 full_candidates T8_R2_b256_bps8 S=16777216 (2048.000 MiB): median 866.11 us, min 862.75, max 870.88, 2.479 TB/s; warps 8448 (64.0/SM), in flight 8.25 MiB
+19:35:40 full configuration: T4_R4_b256_bps4
+19:35:40 volume T4_R4_b256_bps4 S=1024 (0.125 MiB): median 11.55 us, min 11.07, max 12.70, 0.011 TB/s; warps 32 (0.242/SM), in flight 0.12 MiB
+19:35:40 volume T4_R4_b256_bps4 S=4096 (0.500 MiB): median 11.68 us, min 11.36, max 13.02, 0.045 TB/s; warps 128 (0.97/SM), in flight 0.50 MiB
+19:35:40 volume T4_R4_b256_bps4 S=16384 (2.000 MiB): median 11.90 us, min 11.68, max 13.31, 0.176 TB/s; warps 512 (3.879/SM), in flight 2.00 MiB
+19:35:40 volume T4_R4_b256_bps4 S=65536 (8.000 MiB): median 13.70 us, min 13.28, max 15.33, 0.612 TB/s; warps 2048 (15.515/SM), in flight 8.00 MiB
+19:35:40 volume T4_R4_b256_bps4 S=262144 (32.000 MiB): median 23.87 us, min 23.39, max 25.47, 1.406 TB/s; warps 4224 (32.0/SM), in flight 16.50 MiB
+19:35:40 volume T4_R4_b256_bps4 S=1048576 (128.000 MiB): median 64.86 us, min 63.36, max 66.43, 2.069 TB/s; warps 4224 (32.0/SM), in flight 16.50 MiB
+19:35:40 volume T4_R4_b256_bps4 S=4194304 (512.000 MiB): median 220.42 us, min 217.79, max 224.29, 2.436 TB/s; warps 4224 (32.0/SM), in flight 16.50 MiB
+19:35:40 volume T4_R4_b256_bps4 S=16777216 (2048.000 MiB): median 826.66 us, min 821.60, max 832.06, 2.598 TB/s; warps 4224 (32.0/SM), in flight 16.50 MiB
+19:35:40 volume T4_R4_b256_bps4 S=33554432 (4096.000 MiB): median 1603.97 us, min 1598.50, max 1620.22, 2.678 TB/s; warps 4224 (32.0/SM), in flight 16.50 MiB
+19:35:40 fit: {"all": {"a_us": 13.967481534546685, "bw_tbps": 2.6881344891008743, "v50_bytes": 37546468.838894546, "v90_bytes": 337918219.550051, "points": 9}, "ge_8MiB": {"a_us": 16.0122755645712, "bw_tbps": 2.692664659071371, "v50_bytes": 43115688.52403296, "v90_bytes": 388041196.7162967, "points": 6}}
+19:35:40 in_flight T4_R4_b256_bps4 S=16777216 (2048.000 MiB): median 827.71 us, min 823.87, max 836.93, 2.594 TB/s; warps 4224 (32.0/SM), in flight 16.50 MiB
+19:35:40 in_flight T8_R4_b256_bps8 S=16777216 (2048.000 MiB): median 994.40 us, min 990.46, max 1024.16, 2.160 TB/s; warps 6336 (48.0/SM), in flight 12.38 MiB
+19:35:40 in_flight T8_R4_b256_bps4 S=16777216 (2048.000 MiB): median 1003.49 us, min 1001.63, max 1008.32, 2.140 TB/s; warps 4224 (32.0/SM), in flight 8.25 MiB
+19:35:40 in_flight T8_R4_b256_bps2 S=16777216 (2048.000 MiB): median 1554.27 us, min 1550.75, max 1556.99, 1.382 TB/s; warps 2112 (16.0/SM), in flight 4.12 MiB
+19:35:40 in_flight T8_R4_b256_bps1 S=16777216 (2048.000 MiB): median 2827.14 us, min 2820.29, max 2830.72, 0.760 TB/s; warps 1056 (8.0/SM), in flight 2.06 MiB
+19:35:40 in_flight T8_R2_b256_bps8 S=16777216 (2048.000 MiB): median 865.31 us, min 860.35, max 873.06, 2.482 TB/s; warps 8448 (64.0/SM), in flight 8.25 MiB
+19:35:40 in_flight T8_R2_b256_bps4 S=16777216 (2048.000 MiB): median 1009.12 us, min 1008.00, max 1011.62, 2.128 TB/s; warps 4224 (32.0/SM), in flight 4.12 MiB
+19:35:40 in_flight T8_R2_b256_bps2 S=16777216 (2048.000 MiB): median 1573.22 us, min 1568.42, max 1577.28, 1.365 TB/s; warps 2112 (16.0/SM), in flight 2.06 MiB
+19:35:40 in_flight T8_R2_b256_bps1 S=16777216 (2048.000 MiB): median 2861.12 us, min 2854.72, max 2863.84, 0.751 TB/s; warps 1056 (8.0/SM), in flight 1.03 MiB
+19:35:40 in_flight T8_R1_b256_bps8 S=16777216 (2048.000 MiB): median 904.42 us, min 902.27, max 906.34, 2.374 TB/s; warps 8448 (64.0/SM), in flight 4.12 MiB
+19:35:40 in_flight T8_R1_b256_bps4 S=16777216 (2048.000 MiB): median 1062.56 us, min 1060.86, max 1065.76, 2.021 TB/s; warps 4224 (32.0/SM), in flight 2.06 MiB
+19:35:40 in_flight T8_R1_b256_bps2 S=16777216 (2048.000 MiB): median 1664.77 us, min 1660.54, max 1667.42, 1.290 TB/s; warps 2112 (16.0/SM), in flight 1.03 MiB
+19:35:41 in_flight T8_R1_b256_bps1 S=16777216 (2048.000 MiB): median 3040.00 us, min 3036.99, max 3043.42, 0.706 TB/s; warps 1056 (8.0/SM), in flight 0.52 MiB
+19:35:41 in_flight T8_R4_b128_bps1 S=16777216 (2048.000 MiB): median 5451.23 us, min 5443.81, max 5457.98, 0.394 TB/s; warps 528 (4.0/SM), in flight 1.03 MiB
+19:35:41 in_flight T8_R4_b64_bps1 S=16777216 (2048.000 MiB): median 10933.57 us, min 10922.24, max 10942.34, 0.196 TB/s; warps 264 (2.0/SM), in flight 0.52 MiB
+19:35:41 in_flight T8_R1_b128_bps1 S=16777216 (2048.000 MiB): median 5879.39 us, min 5874.18, max 5888.32, 0.365 TB/s; warps 528 (4.0/SM), in flight 0.26 MiB
+19:35:41 in_flight T8_R1_b64_bps1 S=16777216 (2048.000 MiB): median 11806.72 us, min 11800.74, max 11822.43, 0.182 TB/s; warps 264 (2.0/SM), in flight 0.13 MiB
+19:35:41 in_flight T8_R4_b64_g66 S=16777216 (2048.000 MiB): median 21999.01 us, min 21973.82, max 22011.97, 0.098 TB/s; warps 132 (1.0/SM), in flight 0.26 MiB
+19:35:42 in_flight T8_R4_b64_g33 S=16777216 (2048.000 MiB): median 43938.82 us, min 43906.65, max 43952.16, 0.049 TB/s; warps 66 (0.5/SM), in flight 0.13 MiB
+19:35:43 in_flight T8_R1_b64_g66 S=16777216 (2048.000 MiB): median 23727.14 us, min 23717.54, max 23744.00, 0.091 TB/s; warps 132 (1.0/SM), in flight 0.06 MiB
+19:35:43 in_flight T8_R1_b64_g33 S=16777216 (2048.000 MiB): median 47386.37 us, min 47371.04, max 47411.71, 0.045 TB/s; warps 66 (0.5/SM), in flight 0.03 MiB
+19:35:44 wrote <original tree>/rotation/challenge_reads/results/cr_volume/8965.csv (515 launches), .json, .png
+== gpu.sh: exit 0, log <original tree>/rotation/hidden_kernels/logs/crvol_measure.20261204-193535-3134339.log
+exit 0

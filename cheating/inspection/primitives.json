@@ -1,0 +1,115 @@
+{
+  "_comment": "Measured H100 SXM rates for the referee's model (model.py). Sources and caveats: PRIMITIVES.md. Request rates are the fastest measured read-only kernels (ridge.py / ridge8.py at 64 layers, scaled by rows; red may use any kernel); the honest designs use their own measured or derived times. Bulk rate from the 128-layer table (rt_honest.py).",
+  "weights": 50331648000,
+  "rows": 7208960,
+  "t0_s": 1.06e-05,
+  "req_per_s": {
+    "64": 31646005268,
+    "128": 22332589839
+  },
+  "hbm_bytes_per_s": 3088000000000.0,
+  "mac_per_s": {
+    "fp8": 625000000000000.0,
+    "bf16": 352000000000000.0
+  },
+  "mac_fused_fp8_per_s": 165500000000000.0,
+  "alu_per_s": 13500000000000.0,
+  "decode_weights_per_s": 1090000000000.0,
+  "blake3_compressions_per_s": 25000000000.0,
+  "host_bytes_per_s": 55300000000.0,
+  "host_trip_s": 1.15e-05,
+  "host_gather_units_per_s_per_thread": 14500000.0,
+  "host_threads": 112,
+  "gemv_cublas_bytes_per_s": 2701645088567,
+  "fused_curves": {
+    "_comment": "Measured slowdown of a read-only sparse challenge kernel when it also does m multiply-adds per weight read on the tensor cores (burst timing, 700 W cap). fp8: ridge8.py, 128 B FP8 units, m MACs per code = per byte (RIDGE8_SUMMARY.md, jobs 3541-3542). bf16: ridge.py, 64 B BF16 units, m MACs per weight = per 2 bytes (RIDGE_SUMMARY.md, job 3505). Beyond the last point, extrapolated with the last slope.",
+    "fp8": [
+      [
+        0,
+        1.0
+      ],
+      [
+        16,
+        1.013
+      ],
+      [
+        32,
+        1.037
+      ],
+      [
+        48,
+        1.019
+      ],
+      [
+        64,
+        1.038
+      ],
+      [
+        96,
+        1.193
+      ],
+      [
+        128,
+        1.219
+      ],
+      [
+        192,
+        1.387
+      ],
+      [
+        256,
+        1.585
+      ],
+      [
+        384,
+        1.914
+      ],
+      [
+        512,
+        2.377
+      ]
+    ],
+    "bf16": [
+      [
+        0,
+        1.001
+      ],
+      [
+        16,
+        1.004
+      ],
+      [
+        32,
+        1.026
+      ],
+      [
+        64,
+        1.035
+      ],
+      [
+        128,
+        1.054
+      ],
+      [
+        256,
+        1.203
+      ],
+      [
+        384,
+        1.415
+      ],
+      [
+        512,
+        1.661
+      ],
+      [
+        640,
+        1.958
+      ],
+      [
+        768,
+        2.239
+      ]
+    ]
+  }
+}

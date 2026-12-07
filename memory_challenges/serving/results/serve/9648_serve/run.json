@@ -1,0 +1,383 @@
+{
+ "job": "9648",
+ "mode": "serve",
+ "model": "<POE_MODEL_CACHE>/models--Qwen--Qwen3-32B-FP8/snapshots/aa55da1ecc13d006e8b8e4f54579b1ea8c3db2df",
+ "serve_flags": [
+  "--attention-backend",
+  "FLASH_ATTN",
+  "--max-model-len",
+  "4096",
+  "--max-num-seqs",
+  "96",
+  "--max-num-batched-tokens",
+  "8192",
+  "--generation-config",
+  "auto",
+  "--compilation-config",
+  "{\"cudagraph_mode\": \"FULL_AND_PIECEWISE\", \"cudagraph_capture_sizes\": [1, 2, 4, 8, 16, 32, 48, 64, 96, 128]}"
+ ],
+ "gpu_util": "0.76",
+ "base_env": {
+  "HF_HOME": "<HF_HOME>",
+  "HF_HUB_OFFLINE": "1",
+  "TRANSFORMERS_OFFLINE": "1",
+  "VLLM_NO_USAGE_STATS": "1",
+  "DO_NOT_TRACK": "1",
+  "VLLM_DO_NOT_TRACK": "1",
+  "VLLM_USE_FLASHINFER_SAMPLER": "0",
+  "VLLM_PLUGINS": "cr_serve",
+  "VLLM_LOGGING_LEVEL": "INFO",
+  "TOKENIZERS_PARALLELISM": "false"
+ },
+ "module_hash": "bde1d44e62abddf4cd9d083a51ef641e89bbe0ba6c232d84ddc5a33168de9f60",
+ "source_tag": "b30223b756",
+ "time_start": "2026-12-06 14:26:50",
+ "node_ip": "<node-ip>",
+ "load": {
+  "conc": 96,
+  "prompts": "corpus slices",
+  "in_min": 64,
+  "in_max": 768,
+  "out_min": 257,
+  "out_max": 1024,
+  "sampling": "server default (--generation-config auto)",
+  "ignore_eos": false,
+  "start_token": 0
+ },
+ "plan": {
+  "n_chal": 1500,
+  "n_ping": 300,
+  "mean_ms": 100.0,
+  "warm_s": 120,
+  "base_s": 150,
+  "n_idle": 300,
+  "n_trace": 100,
+  "trace_mean_ms": 50.0,
+  "trace_base_s": 8
+ },
+ "remote_agent": {
+  "host": "rtx-node",
+  "python": "3.12.3",
+  "time_ns": 1796563613557840405,
+  "clock_res_ns": 1.0
+ },
+ "vllm_cmd": [
+  "<POE_VLLM_VENV>/bin/python",
+  "-m",
+  "vllm.entrypoints.cli.main",
+  "serve",
+  "<POE_MODEL_CACHE>/models--Qwen--Qwen3-32B-FP8/snapshots/aa55da1ecc13d006e8b8e4f54579b1ea8c3db2df",
+  "--served-model-name",
+  "m",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "33779",
+  "--gpu-memory-utilization",
+  "0.76",
+  "--attention-backend",
+  "FLASH_ATTN",
+  "--max-model-len",
+  "4096",
+  "--max-num-seqs",
+  "96",
+  "--max-num-batched-tokens",
+  "8192",
+  "--generation-config",
+  "auto",
+  "--compilation-config",
+  "{\"cudagraph_mode\": \"FULL_AND_PIECEWISE\", \"cudagraph_capture_sizes\": [1, 2, 4, 8, 16, 32, 48, 64, 96, 128]}"
+ ],
+ "ready": {
+  "pid": 250386,
+  "port": 57047,
+  "region_bytes": 17179869184,
+  "region_sum": "0xc3f627e46de555a6",
+  "seed": 20261206,
+  "lanes": 4224,
+  "S": 600,
+  "Bs": [
+   16,
+   8
+  ],
+  "info": {
+   "16": {
+    "regs": 62,
+    "local_bytes": 0,
+    "ctas_per_sm": 4,
+    "grid": 528
+   },
+   "8": {
+    "regs": 50,
+    "local_bytes": 0,
+    "ctas_per_sm": 4,
+    "grid": 528
+   },
+   "priority_greatest": -5,
+   "priority_least": 0
+  },
+  "free_before": [
+   48974921728,
+   85017493504
+  ],
+  "free_after": [
+   31795052544,
+   85017493504
+  ],
+  "gpu": {
+   "torch_name": "NVIDIA H100 80GB HBM3",
+   "sms": 132,
+   "uuid": "50b1db84-500f-6403-1d61-6ebfc4d68a2a",
+   "nvidia_smi": "NVIDIA H100 80GB HBM3, 00000000:C3:00.0, GPU-05, 81559 MiB, 50757 MiB, 0 %, 130.87 W, 700.00 W, 1980 MHz, 580.173.02",
+   "cuda_visible": "0"
+  },
+  "toolchain": {
+   "torch": "2.14.0+cu130",
+   "torch_cuda": "13.0",
+   "nvcc": "Build cuda_13.5.r13.5/compiler.39125733_0",
+   "vllm": "0.34.0",
+   "python": "3.12.3",
+   "cuda_home": "<original tree>/challenge_reads/build/cr_serve/cuda_home"
+  },
+  "time": "14:27:38",
+  "steps": true,
+  "carveout": 100
+ },
+ "t_ready_s": 48.1,
+ "trace": {
+  "pid": 250386,
+  "start_req_ns": 1796564936047302661,
+  "started_ns": 1796564936083260844,
+  "step_start": 36553,
+  "stop_req_ns": 1796564956080487595,
+  "stopped_ns": 1796564961793694439,
+  "exported_ns": 1796564966689496221,
+  "step_stop": 37198,
+  "path": "<original tree>/challenge_reads/results/cr_serve/9648_serve/trace_250386.json",
+  "stop_ms": 5713.206844,
+  "export_s": 4.895801782,
+  "bytes": 918030997
+ },
+ "phases": [
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 37.6465,
+   "rtt_p99_us": 151.47045,
+   "rtt_kernel_median_us": 6.6315,
+   "host": "sxm-node",
+   "phase": 1,
+   "where": "loopback",
+   "t_start": 1796563661.6451697,
+   "t_end": 1796563691.9706073,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 882.0435,
+   "rtt_p99_us": 1139.14881,
+   "rtt_kernel_median_us": 607.2825,
+   "host": "rtx-node",
+   "phase": 2,
+   "where": "remote",
+   "t_start": 1796563691.9707525,
+   "t_end": 1796563724.8432302,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 1952.4140000000002,
+   "rtt_p99_us": 1987.1390199999998,
+   "rtt_kernel_median_us": 1920.3575,
+   "host": "sxm-node",
+   "phase": 3,
+   "where": "loopback",
+   "t_start": 1796563724.8433778,
+   "t_end": 1796563753.844331,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 2992.21,
+   "rtt_p99_us": 3292.6129799999994,
+   "rtt_kernel_median_us": 2517.4995,
+   "host": "rtx-node",
+   "phase": 4,
+   "where": "remote",
+   "t_start": 1796563753.844501,
+   "t_end": 1796563788.2406654,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 1080.342,
+   "rtt_p99_us": 1248.1396399999999,
+   "rtt_kernel_median_us": 1009.5795,
+   "host": "sxm-node",
+   "phase": 5,
+   "where": "loopback",
+   "t_start": 1796563788.2408507,
+   "t_end": 1796563819.8706894,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 2052.9015,
+   "rtt_p99_us": 2311.26979,
+   "rtt_kernel_median_us": 1598.722,
+   "host": "rtx-node",
+   "phase": 6,
+   "where": "remote",
+   "t_start": 1796563819.8708708,
+   "t_end": 1796563849.4535062,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 63.7945,
+   "rtt_p99_us": 147.59230999999997,
+   "rtt_kernel_median_us": 9.841000000000001,
+   "host": "sxm-node",
+   "phase": 11,
+   "where": "loopback",
+   "t_start": 1796564119.4552681,
+   "t_end": 1796564150.9751081,
+   "n_rows": 300
+  },
+  {
+   "n": 300,
+   "n_ok": 300,
+   "kernel_ts": true,
+   "rtt_median_us": 883.7425000000001,
+   "rtt_p99_us": 1179.2538399999999,
+   "rtt_kernel_median_us": 591.607,
+   "host": "rtx-node",
+   "phase": 12,
+   "where": "remote",
+   "t_start": 1796564150.975245,
+   "t_end": 1796564180.9661422,
+   "n_rows": 300
+  },
+  {
+   "n": 1500,
+   "n_ok": 1500,
+   "kernel_ts": true,
+   "rtt_median_us": 2169.3774999999996,
+   "rtt_p99_us": 2926.7257299999997,
+   "rtt_kernel_median_us": 2099.159,
+   "host": "sxm-node",
+   "phase": 13,
+   "where": "loopback",
+   "t_start": 1796564180.9663043,
+   "t_end": 1796564330.0606244,
+   "n_rows": 1500
+  },
+  {
+   "n": 1500,
+   "n_ok": 1500,
+   "kernel_ts": true,
+   "rtt_median_us": 3191.743,
+   "rtt_p99_us": 3997.2876,
+   "rtt_kernel_median_us": 2711.922,
+   "host": "rtx-node",
+   "phase": 14,
+   "where": "remote",
+   "t_start": 1796564330.0613232,
+   "t_end": 1796564482.602456,
+   "n_rows": 1500
+  },
+  {
+   "n": 1500,
+   "n_ok": 1500,
+   "kernel_ts": true,
+   "rtt_median_us": 1202.461,
+   "rtt_p99_us": 1953.9266,
+   "rtt_kernel_median_us": 1144.1625,
+   "host": "sxm-node",
+   "phase": 15,
+   "where": "loopback",
+   "t_start": 1796564482.6031382,
+   "t_end": 1796564637.2191637,
+   "n_rows": 1500
+  },
+  {
+   "n": 1500,
+   "n_ok": 1500,
+   "kernel_ts": true,
+   "rtt_median_us": 2157.146,
+   "rtt_p99_us": 2912.15888,
+   "rtt_kernel_median_us": 1713.9485,
+   "host": "rtx-node",
+   "phase": 16,
+   "where": "remote",
+   "t_start": 1796564637.2197378,
+   "t_end": 1796564785.6408856,
+   "n_rows": 1500
+  },
+  {
+   "n": 100,
+   "n_ok": 100,
+   "kernel_ts": true,
+   "rtt_median_us": 2167.618,
+   "rtt_p99_us": 3335.22936,
+   "rtt_kernel_median_us": 2108.5725,
+   "host": "sxm-node",
+   "phase": 21,
+   "where": "loopback",
+   "t_start": 1796564946.6433327,
+   "t_end": 1796564951.3530855,
+   "n_rows": 100
+  },
+  {
+   "n": 100,
+   "n_ok": 100,
+   "kernel_ts": true,
+   "rtt_median_us": 1192.127,
+   "rtt_p99_us": 1976.9865900000052,
+   "rtt_kernel_median_us": 1146.6385,
+   "host": "sxm-node",
+   "phase": 22,
+   "where": "loopback",
+   "t_start": 1796564951.353175,
+   "t_end": 1796564955.7645245,
+   "n_rows": 100
+  }
+ ],
+ "windows": [
+  {
+   "name": "warmup",
+   "t0": 1796563849.454948,
+   "t1": 1796563969.4550297
+  },
+  {
+   "name": "load_only_1",
+   "t0": 1796563969.4550352,
+   "t1": 1796564119.4551191
+  },
+  {
+   "name": "load_only_2",
+   "t0": 1796564785.641477,
+   "t1": 1796564935.6415508
+  },
+  {
+   "name": "traced_load_only",
+   "t0": 1796564938.6432233,
+   "t1": 1796564946.64331
+  }
+ ],
+ "dump_status": 0,
+ "time_end": "2026-12-06 14:49:29"
+}

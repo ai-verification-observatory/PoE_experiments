@@ -1,0 +1,194 @@
+== 14:54:24 sxm-node, NVIDIA H100 80GB HBM3, GPU-05
+== emulator 3f7cdf7, torch/CUDA/transformers 2.14.1+cu130 13.0 5.20.2
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+cutlass_gemm_flex.cu: In function ‘int main(int, char**)’:
+cutlass_gemm_flex.cu:165:6: warning: ignoring return value of ‘size_t fread(void*, size_t, size_t, FILE*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  165 |     fread(h_A.data(), sizeof(float), M * K, f);
+      |     ~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cutlass_gemm_flex.cu:170:6: warning: ignoring return value of ‘size_t fread(void*, size_t, size_t, FILE*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  170 |     fread(h_B.data(), sizeof(float), K * N, f);
+      |     ~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Sequence length override: 256
+Data dir: ffn_chain_data/seq256
+================================================================================
+PHASE 1: INSTRUMENTED MODEL FORWARD PASS
+================================================================================
+Loading Qwen/Qwen3-4B...
+Loaded. 36 layers, targeting layer 20.
+ARCHITECTURE INSPECTION
+------------------------------------------------------------
+  model.config.hidden_size:       2560
+  model.config.intermediate_size:  9728
+  model.config.hidden_act:         silu
+  model.config.rms_norm_eps:       1e-06
+  LayerNorm type:  Qwen3RMSNorm
+  MLP type:        Qwen3MLP
+  act_fn type:     SiLUActivation
+  gate_proj:       torch.Size([9728, 2560])  bias=False
+  up_proj:         torch.Size([9728, 2560])  bias=False
+  down_proj:       torch.Size([2560, 9728])  bias=False
+  ln weight shape: torch.Size([2560])
+TOKENIZATION
+------------------------------------------------------------
+  No PDF found, using repeated text (like FA2 fallback)
+  Sequence length: 256 tokens
+INSTRUMENTED FORWARD PASS
+------------------------------------------------------------
+  Running model forward pass... done.
+  ffn_residual              [256, 2560]  dtype=torch.bfloat16  range=[-1288.0000, 6016.0000]
+  rms_out                   [256, 2560]  dtype=torch.bfloat16  range=[-16.2500, 6.6562]
+  gate_out                  [256, 9728]  dtype=torch.bfloat16  range=[-5.1562, 9.8125]
+  up_out                    [256, 9728]  dtype=torch.bfloat16  range=[-4.7812, 5.3125]
+  down_input                [256, 9728]  dtype=torch.bfloat16  range=[-6.6875, 8.3750]
+  down_out                  [256, 2560]  dtype=torch.bfloat16  range=[-2.9375, 6.6875]
+ARCHITECTURE VERIFICATION
+------------------------------------------------------------
+  SiLU(gate_out) * up_out == down_proj input?
+    0/2490368 BF16 diffs  *** CONFIRMED: act_fn is SiLU, no hidden casts or fused kernels ***
+  down_proj(captured_input) == captured_output?
+    0 diffs  *** CONFIRMED: down_proj is a plain linear, no hidden ops ***
+ELEMENT-WISE PRECISION VALIDATION
+------------------------------------------------------------
+  SiLU GPU torch vs CPU torch:    0/2490368 BF16 diffs
+  SiLU GPU torch vs CPU numpy:    0/2490368 BF16 diffs
+  SiLU CPU torch vs CPU numpy:    0/2490368 BF16 diffs
+  *** All three agree at BF16. Element-wise is safe. ***
+RMSNorm FP32 INTERMEDIATE CAPTURE
+------------------------------------------------------------
+  gpu_sumsq:      [256, 1]  range=[2617.9395, 37250176.0000]
+  gpu_variance:   [256, 1]  range=[1.022633, 14550.850586]
+  gpu_rsqrt:      [256, 1]  range=[0.008290, 0.988872]
+SAVING DATA
+------------------------------------------------------------
+  ffn_chain_data/seq256/model_ffn_residual.bin
+  ffn_chain_data/seq256/model_rms_out.bin
+  ffn_chain_data/seq256/model_gate_out.bin
+  ffn_chain_data/seq256/model_up_out.bin
+  ffn_chain_data/seq256/model_down_input.bin
+  ffn_chain_data/seq256/model_down_out.bin
+  ffn_chain_data/seq256/model_ffn_block_out.bin
+  ffn_chain_data/seq256/model_silu_gate.bin
+  ffn_chain_data/seq256/gpu_rms_sumsq.bin       [256, 1]
+  ffn_chain_data/seq256/gpu_rms_variance.bin     [256, 1]
+  ffn_chain_data/seq256/gpu_rms_rsqrt.bin        [256, 1]
+  ffn_chain_data/seq256/gpu_rms_normed_f32.bin   [256, 2560]
+  ffn_chain_data/seq256/gpu_rms_normed_bf16.bin  [256, 2560]
+  ffn_chain_data/seq256/ln_weight.bin
+  ffn_chain_data/seq256/gate_w.bin  [2560, 9728]
+  ffn_chain_data/seq256/up_w.bin    [2560, 9728]
+  ffn_chain_data/seq256/down_w.bin  [9728, 2560]
+  ffn_chain_data/seq256/meta.json
+Phase 1 complete. 8 tensors captured from layer 20.
+Next: python3 ffn_chain_test.py cutlass
+================================================================================
+================================================================================
+PHASE 2: CUTLASS MATMULS + CHAINED GROUND TRUTH
+================================================================================
+  gate_proj: [256,2560]x[2560,9728]... OK
+  gate_proj (FP32): [256,2560]x[2560,9728]... OK
+  up_proj: [256,2560]x[2560,9728]... OK
+  up_proj (FP32): [256,2560]x[2560,9728]... OK
+  SiLU(gate)*up... OK
+  down_proj: [256,9728]x[9728,2560]... OK
+  down_proj (FP32): [256,9728]x[9728,2560]... OK
+  residual add... OK
+Phase 2 complete. CUTLASS chain intermediates saved.
+Next: python3 ffn_chain_test.py compare
+================================================================================
+================================================================================
+PHASE 3: CPU EMULATOR + THREE-WAY DIAGNOSTIC
+================================================================================
+Layer 20, seq_len=256, hidden=2560, ffn=9728
+Activation: silu, eps: 1e-06
+Estimated CPU emulator time: ~9563s for 3 matmuls (19126M MAC ops)
+MUFU.RSQ: no cache for H100, probing hardware...
+  even (biased_exp=127): 6505163/8388608 exact, ±1: 1883437, ±2: 8
+  odd (biased_exp=128): 6637923/8388608 exact, ±1: 1750685, ±2: 0
+MUFU.RSQ: cached to mufu_cache/H100/
+MUFU.EX2: generating full table for H100 (4GB, ~60s)...
+  Compiled --use_fast_math exp2 kernel
+    Done (85s)
+MUFU.EX2: cached to mufu_cache/H100/mufu_ex2_full.npy
+MUFU.RCP: no cache for H100, probing hardware...
+  Compiled --use_fast_math RCP kernel
+  biased_exp=127: 7280086/8388608 exact, ±1: 1108522, ±2: 0
+  verify exp=128 vs exp=127: 8388608/8388608 (100.0%)
+MUFU.RCP: cached to mufu_cache/H100/
+GPU detected: H100
+Emulator: H100 bf16→fp32: NFMA=16, neab=2, window=(2,23,2)=27b, round=trunc, denorm=True, MMA=(16, 8, 16), c_order=early, interleaved=False
+EMULATOR CHAIN
+------------------------------------------------------------
+  [1/7] RMSNorm... done (0.5s)
+  [2/7] gate_proj [256,2560]x[2560,9728]... done (7.9s)
+  [3/7] up_proj [256,2560]x[2560,9728]... done (7.4s)
+  [4/7] SiLU... done (0.0s)
+  [5/7] SiLU*up... done (0.0s)
+  [6/7] down_proj [256,9728]x[9728,2560]... done (8.0s)
+  [7/7] residual add... done (0.0s)
+  Total: 23.8s
+  Saving emulator intermediates...
+  Saved 7 BF16 + 8 raw FP32 tensors to ffn_chain_data/seq256/emu_*.bin
+================================================================================
+THREE-WAY DIAGNOSTIC (every intermediate)
+================================================================================
+  Stage                    Emu vs CUT     Emu vs Model     CUT vs Model
+  ---------------------------------------------------------------------
+  RMSNorm out              N/A            0/655360 ***       N/A       
+  gate_proj out         0/2490368 ***    0/2490368 ***    0/2490368 ***
+  up_proj out           0/2490368 ***    0/2490368 ***    0/2490368 ***
+  SiLU(gate)            0/2490368 ***    0/2490368 ***    0/2490368 ***
+  SiLU*up               0/2490368 ***    0/2490368 ***    0/2490368 ***
+  down_proj out          0/655360 *** 2969/655360 (0.45%) 2969/655360 (0.45%)
+  FFN block out          0/655360 *** 597/655360 (0.09%) 597/655360 (0.09%)
+================================================================================
+RMSNorm FP32 INTERMEDIATE DIAGNOSTIC
+================================================================================
+  Stage                    FP32 diffs       BF16 diffs    rows affected
+  ----------------------------------------------------------------------
+  sum_of_squares                0/256            0/256            0/256
+  variance                      0/256            0/256            0/256
+  rsqrt                         0/256            0/256            0/256
+  normed_f32                 0/655360         0/655360            0/256
+  normed_bf16                0/655360         0/655360            0/256
+================================================================================
+FP32 RAW ACCUMULATOR DIAGNOSTIC (before BF16 epilogue)
+================================================================================
+  Stage                FP32 diffs   Hidden by BF16   BF16 diffs
+  --------------------------------------------------------------
+  gate_proj             0/2490368                0            0
+  up_proj               0/2490368                0            0
+  down_proj              0/655360                0            0
+================================================================================
+ALL EMULATOR vs CUTLASS COMPARISONS: 0 DIFFS
+  11,272,192 total elements checked across 6 stages
+The CPU emulator predicts every BF16 bit of a full FFN block
+at layer 20 of Qwen/Qwen3-4B on 256 real tokens,
+targeting the cutlass kernel family.
+torch 2.14.1+cu130, CUDA 13.0, cuBLAS _BlasBackend.Cublas, GPU NVIDIA H100 80GB HBM3
+    M GEMM      |      F.linear BF16 out |      mm out_dtype=FP32 | kernels (BF16 out ; FP32 out)
+    1 gate_proj |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_128x8_64x12_4x1_v_bz_TNT ; nvjet_sm90_tss_128x8_64x12_4x1_v_bz_TNT  [emu 0s]
+    1 up_proj   |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_128x8_64x12_4x1_v_bz_TNT ; nvjet_sm90_tss_128x8_64x12_4x1_v_bz_TNT  [emu 0s]
+    1 down_proj |   0.547% BF16 differ   | 99.687% FP32 differ (9e-06) | nvjet_sm90_tst_64x8_64x16_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel ; nvjet_sm90_tss_64x8_64x16_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel  [emu 0s]
+   16 gate_proj |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_128x16_64x11_4x1_v_bz_TNT ; nvjet_sm90_tss_128x16_64x11_4x1_v_bz_TNT  [emu 1s]
+   16 up_proj   |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_128x16_64x11_4x1_v_bz_TNT ; nvjet_sm90_tss_128x16_64x11_4x1_v_bz_TNT  [emu 1s]
+   16 down_proj |   0.549% BF16 differ   | 99.851% FP32 differ (1e-05) | nvjet_sm90_tst_64x16_64x16_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel ; nvjet_sm90_tss_64x16_64x16_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel  [emu 1s]
+   64 gate_proj |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_80x64_64x11_2x1_v_bz_TNN ; nvjet_sm90_tss_80x64_64x11_2x1_v_bz_TNN  [emu 2s]
+   64 up_proj   |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_80x64_64x11_2x1_v_bz_TNN ; nvjet_sm90_tss_80x64_64x11_2x1_v_bz_TNN  [emu 2s]
+   64 down_proj |   0.517% BF16 differ   | 99.849% FP32 differ (1e-05) | nvjet_sm90_tst_64x64_64x13_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel ; nvjet_sm90_tss_64x64_64x13_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel  [emu 2s]
+  100 gate_proj |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_80x128_64x8_2x1_v_bz_TNN ; nvjet_sm90_tss_80x128_64x8_2x1_v_bz_TNN  [emu 3s]
+  100 up_proj   |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_80x128_64x8_2x1_v_bz_TNN ; nvjet_sm90_tss_80x128_64x8_2x1_v_bz_TNN  [emu 3s]
+  100 down_proj |   0.539% BF16 differ   | 99.858% FP32 differ (1e-05) | nvjet_sm90_tst_64x104_64x10_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel ; nvjet_sm90_tss_64x104_64x10_4x1_v_bz_splitK_TNT,void cublasLt::splitKreduce_kernel  [emu 3s]
+  256 gate_proj |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_168x128_64x5_4x2_h_bz_TNN ; nvjet_sm90_tss_168x128_64x5_4x2_h_bz_TNN  [emu 8s]
+  256 up_proj   |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_168x128_64x5_4x2_h_bz_TNN ; nvjet_sm90_tss_168x128_64x5_4x2_h_bz_TNN  [emu 7s]
+  256 down_proj |   0.453% BF16 differ   | 99.699% FP32 differ (8e-06) | nvjet_sm90_tst_80x128_64x8_2x1_v_bz_splitK_TNN,void cublasLt::splitKreduce_kernel ; nvjet_sm90_tss_80x128_64x8_2x1_v_bz_splitK_TNN,void cublasLt::splitKreduce_kernel  [emu 8s]
+ 1024 gate_proj |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_320x128_64x3_1x2_h_bz_coopB_TNT ; nvjet_sm90_tss_320x128_64x3_1x2_h_bz_coopB_TNT  [emu 29s]
+ 1024 up_proj   |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_320x128_64x3_1x2_h_bz_coopB_TNT ; nvjet_sm90_tss_320x128_64x3_1x2_h_bz_coopB_TNT  [emu 29s]
+ 1024 down_proj |   0.000% BF16 differ   |  0.000% FP32 differ (0e+00) | nvjet_sm90_tst_168x128_64x5_1x2_h_bz_TNN ; nvjet_sm90_tss_168x128_64x5_1x2_h_bz_TNN  [emu 31s]
+M=   1: ceil64 S=3 tree: FP32 100.000% BF16 100.000% | ceil64 S=3 seq: FP32 100.000% BF16 100.000% | balanced S=3 tree: FP32 10.078% BF16 99.961%
+M=  16: ceil64 S=3 tree: FP32 100.000% BF16 100.000% | ceil64 S=3 seq: FP32 100.000% BF16 100.000% | balanced S=3 tree: FP32 8.977% BF16 99.934%
+M=  64: ceil64 S=3 tree: FP32 100.000% BF16 100.000% | ceil64 S=3 seq: FP32 100.000% BF16 100.000% | balanced S=3 tree: FP32 10.447% BF16 99.954%
+M= 100: ceil64 S=3 tree: FP32 100.000% BF16 100.000% | ceil64 S=3 seq: FP32 100.000% BF16 100.000% | balanced S=3 tree: FP32 10.572% BF16 99.957%
+M= 256: ceil64 S=2 tree: FP32 100.000% BF16 100.000% | ceil64 S=2 seq: FP32 100.000% BF16 100.000% | balanced S=2 tree: FP32 100.000% BF16 100.000%
+== 15:06:11 done

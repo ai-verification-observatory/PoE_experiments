@@ -1,0 +1,1 @@
+{"model": "RedHatAI/Qwen3-0.6B-quantized.w4a16", "master": "Qwen/Qwen3-0.6B", "format": "int4", "rotation": "haar_gptq_full", "seed": 1000, "quant": "gptq", "cal": "1024x8192", "ppl": 21.859312687842607, "kl": 0.0948587607685158, "kl_published": 0.1772647274373273, "hessian_retries": 1, "job": "2151", "seconds": 119}

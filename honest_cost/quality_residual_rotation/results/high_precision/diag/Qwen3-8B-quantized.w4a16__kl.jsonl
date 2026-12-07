@@ -1,0 +1,3 @@
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "master": "Qwen/Qwen3-8B", "variant": "gptq_full", "seed": 0, "kl": 0.0619656889393205, "kl_vs_own_reference": 0.06188370462854606, "reference_kl": 0.0006113678915767362, "seconds": 493}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "master": "Qwen/Qwen3-8B", "variant": "fold_gptq_full", "seed": 0, "kl": 0.08274633102901517, "kl_vs_own_reference": 0.08267042027721769, "reference_kl": 0.0009456876943795111, "seconds": 484}
+{"model": "RedHatAI/Qwen3-8B-quantized.w4a16", "master": "Qwen/Qwen3-8B", "variant": "haar_gptq_full", "seed": 1000, "kl": 0.05647652942376074, "kl_vs_own_reference": 0.05583239626639869, "reference_kl": 0.0013858818198391794, "seconds": 103}

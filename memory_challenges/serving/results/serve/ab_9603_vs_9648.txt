@@ -1,0 +1,92 @@
+| state | class | verifier | B | field | n A / B | A median / p90 / p99 / max | B median / p90 / p99 / max |
+|---|---|---|---|---|---|---|---|
+| vllm_loaded_idle | all | loopback | 16 | rtt_kernel | 300 / 300 | 1863.6 / 1869.8 / 1876.0 / 1992.2 | 1920.4 / 1924.7 / 1931.1 / 2024.7 |
+| vllm_loaded_idle | all | loopback | 16 | pause_arrival_to_first_cta | 300 / 300 | 16.8 / 20.0 / 23.9 / 55.6 | 10.2 / 12.1 / 16.9 / 30.5 |
+| vllm_loaded_idle | all | loopback | 16 | graph_begin_to_first_cta | 300 / 300 | 3.1 / 3.1 / 3.1 / 3.6 | 3.1 / 3.1 / 3.2 / 3.6 |
+| vllm_loaded_idle | all | loopback | 16 | cta_start_spread | 300 / 300 | 0.1 / 0.1 / 0.1 / 0.2 | 0.1 / 0.1 / 0.1 / 0.1 |
+| vllm_loaded_idle | all | loopback | 16 | challenge_kernel | 300 / 300 | 1815.6 / 1819.4 / 1823.2 / 1900.6 | 1878.8 / 1882.1 / 1884.2 / 1958.4 |
+| vllm_loaded_idle | all | loopback | 16 | response_hash | 300 / 300 | 23.9 / 23.9 / 23.9 / 24.2 | 23.8 / 23.8 / 23.8 / 24.2 |
+| vllm_loaded_idle | all | loopback | 8 | rtt_kernel | 300 / 300 | 1009.0 / 1013.0 / 1022.4 / 1034.3 | 1009.6 / 1013.5 / 1023.6 / 1034.8 |
+| vllm_loaded_idle | all | loopback | 8 | pause_arrival_to_first_cta | 300 / 300 | 18.2 / 19.7 / 24.9 / 32.3 | 18.7 / 20.5 / 25.4 / 34.6 |
+| vllm_loaded_idle | all | loopback | 8 | graph_begin_to_first_cta | 300 / 300 | 3.1 / 3.1 / 3.1 / 3.4 | 3.1 / 3.1 / 3.2 / 3.3 |
+| vllm_loaded_idle | all | loopback | 8 | cta_start_spread | 300 / 300 | 0.1 / 0.1 / 0.1 / 0.2 | 0.1 / 0.1 / 0.1 / 0.2 |
+| vllm_loaded_idle | all | loopback | 8 | challenge_kernel | 300 / 300 | 959.8 / 962.1 / 964.3 / 964.8 | 960.0 / 962.4 / 964.6 / 965.4 |
+| vllm_loaded_idle | all | loopback | 8 | response_hash | 300 / 300 | 23.7 / 23.7 / 23.8 / 24.1 | 23.7 / 23.7 / 23.8 / 24.0 |
+| vllm_loaded_idle | all | remote | 16 | rtt_kernel | 300 / 300 | 2407.2 / 2458.0 / 2537.2 / 2550.5 | 2517.5 / 2583.2 / 2661.9 / 2704.0 |
+| vllm_loaded_idle | all | remote | 16 | pause_arrival_to_first_cta | 300 / 300 | 24.3 / 33.3 / 45.4 / 59.9 | 31.5 / 36.1 / 46.7 / 58.4 |
+| vllm_loaded_idle | all | remote | 16 | graph_begin_to_first_cta | 300 / 300 | 3.1 / 3.1 / 3.1 / 3.2 | 3.1 / 3.1 / 3.2 / 3.9 |
+| vllm_loaded_idle | all | remote | 16 | cta_start_spread | 300 / 300 | 0.1 / 0.1 / 0.1 / 0.2 | 0.1 / 0.1 / 0.1 / 0.2 |
+| vllm_loaded_idle | all | remote | 16 | challenge_kernel | 300 / 300 | 1815.8 / 1820.8 / 1825.2 / 1830.8 | 1878.6 / 1881.4 / 1884.0 / 1884.6 |
+| vllm_loaded_idle | all | remote | 16 | response_hash | 300 / 300 | 23.9 / 23.9 / 23.9 / 23.9 | 23.8 / 23.8 / 23.8 / 23.9 |
+| vllm_loaded_idle | all | remote | 8 | rtt_kernel | 300 / 300 | 1583.8 / 1663.6 / 1739.7 / 11295.0 | 1598.7 / 1643.4 / 1794.4 / 1857.1 |
+| vllm_loaded_idle | all | remote | 8 | pause_arrival_to_first_cta | 300 / 300 | 31.5 / 32.5 / 37.6 / 9756.7 | 32.0 / 36.6 / 39.7 / 56.1 |
+| vllm_loaded_idle | all | remote | 8 | graph_begin_to_first_cta | 300 / 300 | 3.1 / 3.1 / 3.1 / 3.1 | 3.1 / 3.1 / 3.2 / 3.2 |
+| vllm_loaded_idle | all | remote | 8 | cta_start_spread | 300 / 300 | 0.1 / 0.1 / 0.1 / 0.2 | 0.1 / 0.1 / 0.1 / 0.2 |
+| vllm_loaded_idle | all | remote | 8 | challenge_kernel | 300 / 300 | 959.6 / 961.9 / 964.5 / 965.2 | 960.1 / 962.3 / 964.5 / 965.5 |
+| vllm_loaded_idle | all | remote | 8 | response_hash | 300 / 300 | 23.7 / 23.7 / 23.8 / 23.9 | 23.7 / 23.7 / 23.8 / 23.8 |
+| busy | all | loopback | 16 | rtt_kernel | 1500 / 1500 | 2048.4 / 2376.8 / 2757.5 / 3135.8 | 2099.2 / 2565.5 / 2871.4 / 3169.9 |
+| busy | all | loopback | 16 | pause_arrival_to_first_cta | 1500 / 1500 | 26.9 / 120.9 / 446.7 / 694.5 | 25.6 / 124.2 / 490.8 / 788.0 |
+| busy | all | loopback | 16 | graph_begin_to_first_cta | 1500 / 1500 | 3.9 / 69.1 / 426.1 / 677.6 | 4.2 / 85.5 / 463.4 / 771.5 |
+| busy | all | loopback | 16 | cta_start_spread | 1500 / 1500 | 12.8 / 91.3 / 188.1 / 298.8 | 11.0 / 78.2 / 196.0 / 268.9 |
+| busy | all | loopback | 16 | challenge_kernel | 1500 / 1500 | 1933.9 / 2137.1 / 2638.6 / 3067.8 | 1985.1 / 2414.0 / 2787.1 / 2926.4 |
+| busy | all | loopback | 16 | response_hash | 1500 / 1500 | 40.5 / 112.6 / 138.5 / 348.9 | 37.9 / 132.4 / 143.0 / 156.1 |
+| busy | all | loopback | 8 | rtt_kernel | 1500 / 1500 | 1157.5 / 1368.5 / 1864.9 / 2329.3 | 1144.2 / 1343.1 / 1885.0 / 2320.7 |
+| busy | all | loopback | 8 | pause_arrival_to_first_cta | 1500 / 1500 | 35.3 / 147.5 / 547.2 / 978.4 | 31.0 / 127.3 / 584.1 / 909.6 |
+| busy | all | loopback | 8 | graph_begin_to_first_cta | 1500 / 1500 | 4.1 / 116.5 / 491.0 / 676.8 | 4.1 / 87.1 / 472.7 / 636.0 |
+| busy | all | loopback | 8 | cta_start_spread | 1500 / 1500 | 10.9 / 93.9 / 184.3 / 320.4 | 10.0 / 92.5 / 182.9 / 226.1 |
+| busy | all | loopback | 8 | challenge_kernel | 1500 / 1500 | 1020.3 / 1172.9 / 1479.9 / 1846.5 | 1017.8 / 1167.8 / 1477.0 / 1856.1 |
+| busy | all | loopback | 8 | response_hash | 1500 / 1500 | 41.5 / 130.3 / 141.6 / 371.0 | 40.1 / 130.4 / 140.8 / 147.9 |
+| busy | all | remote | 16 | rtt_kernel | 1500 / 1500 | 2513.1 / 2901.5 / 3361.7 / 9445.9 | 2711.9 / 3160.2 / 3502.0 / 16263.4 |
+| busy | all | remote | 16 | pause_arrival_to_first_cta | 1500 / 1500 | 47.1 / 135.7 / 546.4 / 7095.8 | 43.3 / 143.1 / 530.7 / 13434.9 |
+| busy | all | remote | 16 | graph_begin_to_first_cta | 1500 / 1500 | 4.0 / 71.0 / 497.0 / 801.1 | 4.1 / 85.0 / 487.1 / 699.9 |
+| busy | all | remote | 16 | cta_start_spread | 1500 / 1500 | 12.9 / 100.1 / 192.4 / 277.2 | 11.1 / 96.4 / 208.1 / 315.0 |
+| busy | all | remote | 16 | challenge_kernel | 1500 / 1500 | 1935.7 / 2173.4 / 2708.4 / 2923.2 | 1994.7 / 2406.6 / 2740.5 / 2824.3 |
+| busy | all | remote | 16 | response_hash | 1500 / 1500 | 40.9 / 110.5 / 138.0 / 315.6 | 37.9 / 129.5 / 146.6 / 158.0 |
+| busy | all | remote | 8 | rtt_kernel | 1500 / 1500 | 1672.6 / 1937.8 / 2417.0 / 2991.6 | 1713.9 / 1921.5 / 2449.8 / 2771.3 |
+| busy | all | remote | 8 | pause_arrival_to_first_cta | 1500 / 1500 | 48.6 / 150.6 / 573.1 / 1073.4 | 44.8 / 148.0 / 518.9 / 876.3 |
+| busy | all | remote | 8 | graph_begin_to_first_cta | 1500 / 1500 | 4.1 / 106.4 / 495.7 / 644.5 | 4.2 / 101.6 / 468.0 / 673.3 |
+| busy | all | remote | 8 | cta_start_spread | 1500 / 1500 | 12.2 / 96.0 / 196.7 / 300.2 | 10.0 / 81.1 / 203.7 / 304.1 |
+| busy | all | remote | 8 | challenge_kernel | 1500 / 1500 | 1023.1 / 1179.5 / 1548.3 / 1773.6 | 1019.1 / 1168.4 / 1502.9 / 1852.5 |
+| busy | all | remote | 8 | response_hash | 1500 / 1500 | 41.7 / 131.7 / 141.5 / 369.9 | 40.0 / 129.9 / 141.4 / 334.5 |
+| busy | decode | loopback | 16 | rtt_kernel | 1059 / 1056 | 2032.8 / 2197.1 / 2705.0 / 2866.0 | 2071.5 / 2557.3 / 2870.1 / 2998.8 |
+| busy | decode | loopback | 16 | pause_arrival_to_first_cta | 1059 / 1056 | 25.6 / 90.7 / 264.8 / 519.2 | 24.1 / 88.7 / 159.4 / 513.8 |
+| busy | decode | loopback | 16 | response_hash | 1059 / 1056 | 53.5 / 121.0 / 137.8 / 152.7 | 40.2 / 135.0 / 144.3 / 156.1 |
+| busy | decode | loopback | 8 | rtt_kernel | 990 / 1035 | 1143.8 / 1214.1 / 1510.8 / 1680.5 | 1131.7 / 1196.6 / 1351.8 / 1664.8 |
+| busy | decode | loopback | 8 | pause_arrival_to_first_cta | 990 / 1035 | 32.5 / 104.0 / 338.7 / 523.0 | 27.4 / 93.3 / 176.0 / 502.3 |
+| busy | decode | loopback | 8 | response_hash | 990 / 1035 | 48.5 / 133.9 / 141.5 / 146.6 | 44.1 / 133.8 / 141.9 / 147.9 |
+| busy | decode | remote | 16 | rtt_kernel | 1075 / 1051 | 2490.2 / 2727.5 / 3218.2 / 9445.9 | 2679.6 / 3133.5 / 3489.6 / 16263.4 |
+| busy | decode | remote | 16 | pause_arrival_to_first_cta | 1075 / 1051 | 44.8 / 105.6 / 404.5 / 7095.8 | 41.5 / 101.9 / 288.9 / 13434.9 |
+| busy | decode | remote | 16 | response_hash | 1075 / 1051 | 85.8 / 121.0 / 138.1 / 167.7 | 39.7 / 133.3 / 147.1 / 153.8 |
+| busy | decode | remote | 8 | rtt_kernel | 1020 / 1040 | 1652.3 / 1794.8 / 2005.9 / 2347.6 | 1697.9 / 1813.9 / 2079.0 / 2224.4 |
+| busy | decode | remote | 8 | pause_arrival_to_first_cta | 1020 / 1040 | 46.8 / 111.6 / 308.1 / 530.4 | 43.3 / 113.9 / 334.6 / 514.6 |
+| busy | decode | remote | 8 | response_hash | 1020 / 1040 | 47.1 / 134.9 / 141.7 / 145.8 | 43.8 / 132.9 / 141.3 / 145.2 |
+| busy | mixed | loopback | 16 | rtt_kernel | 439 / 441 | 2124.3 / 2515.3 / 2923.2 / 3135.8 | 2230.5 / 2586.9 / 2888.3 / 3169.9 |
+| busy | mixed | loopback | 16 | pause_arrival_to_first_cta | 439 / 441 | 39.7 / 277.7 / 524.7 / 694.5 | 54.5 / 291.3 / 640.1 / 788.0 |
+| busy | mixed | loopback | 16 | response_hash | 439 / 441 | 33.5 / 38.4 / 142.9 / 348.9 | 35.0 / 39.3 / 46.5 / 136.8 |
+| busy | mixed | loopback | 8 | rtt_kernel | 507 / 465 | 1224.2 / 1673.0 / 1949.8 / 2329.3 | 1218.7 / 1593.9 / 2075.9 / 2320.7 |
+| busy | mixed | loopback | 8 | pause_arrival_to_first_cta | 507 / 465 | 46.3 / 360.0 / 642.5 / 978.4 | 56.3 / 321.1 / 776.9 / 909.6 |
+| busy | mixed | loopback | 8 | response_hash | 507 / 465 | 34.4 / 39.2 / 142.2 / 371.0 | 35.2 / 40.2 / 48.7 / 144.8 |
+| busy | mixed | remote | 16 | rtt_kernel | 419 / 447 | 2619.4 / 3106.6 / 3475.6 / 3756.8 | 2797.0 / 3199.3 / 3532.7 / 3646.8 |
+| busy | mixed | remote | 16 | pause_arrival_to_first_cta | 419 / 447 | 54.8 / 368.9 / 668.4 / 831.0 | 65.5 / 399.1 / 613.0 / 734.7 |
+| busy | mixed | remote | 16 | response_hash | 419 / 447 | 34.1 / 39.0 / 135.5 / 315.6 | 35.2 / 40.1 / 136.8 / 158.0 |
+| busy | mixed | remote | 8 | rtt_kernel | 479 / 458 | 1773.1 / 2167.0 / 2506.3 / 2991.6 | 1784.8 / 2226.8 / 2561.2 / 2771.3 |
+| busy | mixed | remote | 8 | pause_arrival_to_first_cta | 479 / 458 | 59.1 / 356.0 / 672.5 / 1073.4 | 53.1 / 334.3 / 651.2 / 876.3 |
+| busy | mixed | remote | 8 | response_hash | 479 / 458 | 34.7 / 39.1 / 138.8 / 369.9 | 35.1 / 41.2 / 139.4 / 334.5 |
+
+| window | A gen tok/s | B gen tok/s | A running | B running | A KV | B KV |
+|---|---|---|---|---|---|---|
+| warmup | 3226 | 3223 | 94.0 | 94.0 | 0.713 | 0.713 |
+| load_only_1 | 3262 | 3266 | 95.6 | 95.6 | 0.741 | 0.741 |
+| load_only_2 | 3267 | 3263 | 95.6 | 95.6 | 0.734 | 0.734 |
+| traced_load_only | 3162 | 3133 | 95.7 | 95.7 | 0.741 | 0.739 |
+| phase11_loopback_ping | 3234 | 3223 | 95.4 | 95.4 | 0.733 | 0.734 |
+| phase12_remote_ping | 3252 | 3265 | 95.5 | 95.6 | 0.734 | 0.733 |
+| phase13_loopback_challenge_B16 | 3214 | 3220 | 95.6 | 95.6 | 0.743 | 0.744 |
+| phase14_remote_challenge_B16 | 3206 | 3186 | 95.6 | 95.6 | 0.738 | 0.738 |
+| phase15_loopback_challenge_B8 | 3221 | 3241 | 95.5 | 95.6 | 0.741 | 0.739 |
+| phase16_remote_challenge_B8 | 3205 | 3206 | 95.6 | 95.5 | 0.747 | 0.747 |
+| phase21_loopback_challenge_B16 | 3057 | 2913 | 95.4 | 95.3 | 0.742 | 0.737 |
+| phase22_loopback_challenge_B8 | 3102 | 2994 | 95.5 | 95.2 | 0.732 | 0.742 |
+finish A {'requests': 5645, 'ok': 5550, 'stop': 7, 'length': 5543} B {'requests': 5619, 'ok': 5524, 'stop': 7, 'length': 5517}
+9603_serve steps 37398 {'decode': 32234, 'prefill': 1, 'mixed': 5163}
+9648_serve steps 37242 {'decode': 32091, 'prefill': 1, 'mixed': 5150}

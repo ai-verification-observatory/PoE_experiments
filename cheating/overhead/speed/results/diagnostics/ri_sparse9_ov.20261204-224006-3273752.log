@@ -1,0 +1,14 @@
+== job 9105 on sxm-node, GPU 0, GPU-04, CUDA_VISIBLE_DEVICES=0
+== python infer_redteam/ri_sparse9.py diago --f 0.25
+== HK_GPU_PCI 9d:00
+<original tree>/infer_redteam/ri_sparse9.py:348: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  C = torch.from_numpy(np.ascontiguousarray(codes[l, :R])).to(dev)
+22:40:27   sparse_resid f=0.25: fused nwc=16 lw=-8
+22:40:27     fused_step: 1201.1 us
+22:40:27     compact_only: 886.7 us
+22:40:27     literal_only: 468.7 us
+22:40:27     serial_step: 1351.8 us
+22:40:27     fused_step: 1194.5 us
+22:40:27     compact_only: 882.8 us
+22:40:27     literal_only: 469.6 us
+22:40:27     serial_step: 1339.5 us

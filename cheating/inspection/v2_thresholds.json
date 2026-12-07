@@ -1,0 +1,1482 @@
+{
+ "cross|-|E5_dup_units": {
+  "dir": "count",
+  "tau": 0.0001,
+  "real": 0.0
+ },
+ "cross|-|R2_lammin_mean": {
+  "dir": -1,
+  "tau": 0.27936687406219435,
+  "real": 0.3549597423442635,
+  "sd": 0.020487477722287803,
+  "widened": false
+ },
+ "cross|-|R2_lammin_min": {
+  "dir": -1,
+  "tau": -0.14087462975625784,
+  "real": 0.0063725769495332355,
+  "sd": 0.039907519526806726,
+  "widened": false
+ },
+ "cross|-|R2_loo_count05": {
+  "dir": "count",
+  "tau": 0.022512109375,
+  "real": 0.0179296875,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 0,
+   "8B": 0
+  },
+  "tau_fit_only": 0.013739322916666666
+ },
+ "cross|-|R2_loo_max": {
+  "dir": 1,
+  "tau": 1.2558444397337327,
+  "real": 0.9872977703684009,
+  "sd": 0.07278257897937024,
+  "widened": false
+ },
+ "cross|-|R2_loo_mean": {
+  "dir": 1,
+  "tau": 0.6408565372293696,
+  "real": 0.5139534277110849,
+  "sd": 0.042665193772175744,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 0,
+   "8B": 0
+  },
+  "tau_fit_only": 0.5112786874331475
+ },
+ "cross|-|R3_count03": {
+  "dir": "count",
+  "tau": 0.7424990885416666,
+  "real": 0.5939192708333333
+ },
+ "cross|-|R3_count05": {
+  "dir": "count",
+  "tau": 0.415914208984375,
+  "real": 0.3326513671875,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 0,
+   "8B": 0
+  },
+  "tau_fit_only": 0.2805585774739583
+ },
+ "cross|-|R3_exact_max": {
+  "dir": 1,
+  "tau": 1.0122012917891658,
+  "real": 0.9999865293502808,
+  "sd": 0.0033104931594328153,
+  "widened": false
+ },
+ "cross|-|R3_sketch_cand03": {
+  "dir": "count",
+  "tau": 0.7626508626302082,
+  "real": 0.6100406901041666
+ },
+ "cross|-|R3_sketch_max": {
+  "dir": 1,
+  "tau": 1.0119505726404894,
+  "real": 1.0,
+  "sd": 0.003238891396831445,
+  "widened": false
+ },
+ "cross|-|R3c_count05": {
+  "dir": "count",
+  "tau": 0.081398828125,
+  "real": 0.0650390625
+ },
+ "cross|-|R3c_max": {
+  "dir": 1,
+  "tau": 1.1425383208004214,
+  "real": 0.96484375,
+  "sd": 0.048159484398195125,
+  "widened": false
+ },
+ "cross|-|R3p_count03": {
+  "dir": "count",
+  "tau": 0.7371076497395833,
+  "real": 0.5896061197916667
+ },
+ "cross|-|R3p_count05": {
+  "dir": "count",
+  "tau": 0.414925439453125,
+  "real": 0.3318603515625,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 0,
+   "8B": 0
+  },
+  "tau_fit_only": 0.28014150390625
+ },
+ "cross|-|R3p_exact_max": {
+  "dir": 1,
+  "tau": 1.014821291955503,
+  "real": 0.9999719858169556,
+  "sd": 0.004024517598270444,
+  "widened": false
+ },
+ "cross|-|R3p_sketch_cand03": {
+  "dir": "count",
+  "tau": 0.75680166015625,
+  "real": 0.605361328125
+ },
+ "cross|-|R3p_sketch_max": {
+  "dir": 1,
+  "tau": 1.0119505726404894,
+  "real": 1.0,
+  "sd": 0.003238891396831445,
+  "widened": false
+ },
+ "cross|-|R3x_count03": {
+  "dir": "count",
+  "tau": 0.402535302734375,
+  "real": 0.3219482421875
+ },
+ "cross|-|R3x_count05": {
+  "dir": "count",
+  "tau": 0.18267242838541664,
+  "real": 0.14605794270833333,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 0,
+   "8B": 0
+  },
+  "tau_fit_only": 0.12943146158854166
+ },
+ "cross|-|R3x_exact_max": {
+  "dir": 1,
+  "tau": 1.0122012917891658,
+  "real": 0.9999865293502808,
+  "sd": 0.0033104931594328153,
+  "widened": false
+ },
+ "cross|-|R3x_sketch_cand03": {
+  "dir": "count",
+  "tau": 0.43484731445312497,
+  "real": 0.3477978515625
+ },
+ "cross|-|R3x_sketch_max": {
+  "dir": 1,
+  "tau": 1.0119505726404894,
+  "real": 1.0,
+  "sd": 0.003238891396831445,
+  "widened": false
+ },
+ "cross|-|R4_R2_k16_count05": {
+  "dir": "count",
+  "tau": 0.20273671875,
+  "real": 0.162109375,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.13468251953125
+ },
+ "cross|-|R4_R2_k16_mean": {
+  "dir": 1,
+  "tau": 0.3985873971712416,
+  "real": 0.2423629973709015,
+  "sd": 0.042340553855481286,
+  "widened": false
+ },
+ "cross|-|R4_R2_k1_count05": {
+  "dir": "count",
+  "tau": 0.160012109375,
+  "real": 0.1279296875,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.11332021484375
+ },
+ "cross|-|R4_R2_k1_mean": {
+  "dir": 1,
+  "tau": 0.32454036103307293,
+  "real": 0.19127926463358225,
+  "sd": 0.03611694867225751,
+  "widened": false
+ },
+ "cross|-|R4_R2_k2_count05": {
+  "dir": "count",
+  "tau": 0.17801748046875,
+  "real": 0.142333984375,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.12308583984375
+ },
+ "cross|-|R4_R2_k2_mean": {
+  "dir": 1,
+  "tau": 0.3594539687798717,
+  "real": 0.2154387602583318,
+  "sd": 0.03903157061385844,
+  "widened": false
+ },
+ "cross|-|R4_R2_k4_count05": {
+  "dir": "count",
+  "tau": 0.191750390625,
+  "real": 0.1533203125,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 0,
+   "8B": 0
+  },
+  "tau_fit_only": 0.12979970703125
+ },
+ "cross|-|R4_R2_k4_mean": {
+  "dir": 1,
+  "tau": 0.37798540374229567,
+  "real": 0.22764417865627043,
+  "sd": 0.0407460726083073,
+  "widened": false
+ },
+ "cross|-|R4_R2_k8_count05": {
+  "dir": "count",
+  "tau": 0.1996849609375,
+  "real": 0.15966796875,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.13285146484375
+ },
+ "cross|-|R4_R2_k8_mean": {
+  "dir": 1,
+  "tau": 0.3893990715936057,
+  "real": 0.23522464454952463,
+  "sd": 0.041784962142537706,
+  "widened": false
+ },
+ "cross|-|R4p_R2_k16_count05": {
+  "dir": "count",
+  "tau": 0.20792470703125,
+  "real": 0.166259765625,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.1301048828125
+ },
+ "cross|-|R4p_R2_k16_mean": {
+  "dir": 1,
+  "tau": 0.3847076723448025,
+  "real": 0.23786062273860786,
+  "sd": 0.03979906736921951,
+  "widened": false
+ },
+ "cross|-|R4p_R2_k1_count05": {
+  "dir": "count",
+  "tau": 0.17069326171875,
+  "real": 0.136474609375,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.10965810546875
+ },
+ "cross|-|R4p_R2_k1_mean": {
+  "dir": 1,
+  "tau": 0.30716198306917725,
+  "real": 0.1828656929999593,
+  "sd": 0.03368727145335969,
+  "widened": false
+ },
+ "cross|-|R4p_R2_k2_count05": {
+  "dir": "count",
+  "tau": 0.18900380859375,
+  "real": 0.151123046875,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.11820302734375
+ },
+ "cross|-|R4p_R2_k2_mean": {
+  "dir": 1,
+  "tau": 0.34301127510980034,
+  "real": 0.20769444751027355,
+  "sd": 0.03667410106137703,
+  "widened": false
+ },
+ "cross|-|R4p_R2_k4_count05": {
+  "dir": "count",
+  "tau": 0.19632802734375,
+  "real": 0.156982421875,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.123391015625
+ },
+ "cross|-|R4p_R2_k4_mean": {
+  "dir": 1,
+  "tau": 0.36167548776533537,
+  "real": 0.22031855855736107,
+  "sd": 0.03831111325519499,
+  "widened": false
+ },
+ "cross|-|R4p_R2_k8_count05": {
+  "dir": "count",
+  "tau": 0.205178125,
+  "real": 0.1640625,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 0.127053125
+ },
+ "cross|-|R4p_R2_k8_mean": {
+  "dir": 1,
+  "tau": 0.3737076587889902,
+  "real": 0.229047615405447,
+  "sd": 0.039206336304988876,
+  "widened": false
+ },
+ "cross|-|R6_lammin": {
+  "dir": -1,
+  "tau": 0.27432508437102127,
+  "real": 0.4719427379667766,
+  "sd": 0.05355911698530148,
+  "widened": false
+ },
+ "cross|-|R6_max_offdiag": {
+  "dir": 1,
+  "tau": 0.6604323707440155,
+  "real": 0.4989666885464544,
+  "sd": 0.043761066911668034,
+  "widened": false
+ },
+ "cross|-|R7_global_E1": {
+  "dir": 1,
+  "tau": 0.004834891544005266,
+  "real": 0.003049784790060022,
+  "sd": 0.0004838066828856362,
+  "widened": false
+ },
+ "cross|-|R7_global_E16": {
+  "dir": 1,
+  "tau": 0.01693851902749076,
+  "real": 0.011189038240683511,
+  "sd": 0.0015582469909053043,
+  "widened": false
+ },
+ "cross|-|R7_global_E4": {
+  "dir": 1,
+  "tau": 0.009761380969521229,
+  "real": 0.006312914186530968,
+  "sd": 0.0009346170875397374,
+  "widened": false
+ },
+ "cross|-|R7_global_E64": {
+  "dir": 1,
+  "tau": 0.034476187510557324,
+  "real": 0.022951418709081833,
+  "sd": 0.003123488358633346,
+  "widened": false
+ },
+ "cross|-|R7_meancos2_max": {
+  "dir": 1,
+  "tau": 0.7016616386141626,
+  "real": 0.5901646614074707,
+  "sd": 0.03021835112937994,
+  "widened": false
+ },
+ "cross|-|R7_meancos2_mean": {
+  "dir": 1,
+  "tau": 0.1448705051524059,
+  "real": 0.09516382678006978,
+  "sd": 0.013471700293236804,
+  "widened": false
+ },
+ "layer|-|R1_gd_count05": {
+  "dir": "count",
+  "tau": 0.19632802734375,
+  "real": 0.156982421875,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 2
+  },
+  "tau_fit_only": 0.0797875
+ },
+ "layer|-|R1_gd_max": {
+  "dir": 1,
+  "tau": 1.1448748294074589,
+  "real": 0.8868908286094666,
+  "sd": 0.07408298134009769,
+  "widened": false
+ },
+ "layer|-|R1_gd_mean": {
+  "dir": 1,
+  "tau": 0.3612412389703496,
+  "real": 0.19694656661033966,
+  "sd": 0.04717904641014777,
+  "widened": false
+ },
+ "layer|-|R1_gu_count05": {
+  "dir": "count",
+  "tau": 0.18535390624999998,
+  "real": 0.148203125
+ },
+ "layer|-|R1_gu_max": {
+  "dir": 1,
+  "tau": 1.3849356871980643,
+  "real": 0.9935800433158875,
+  "sd": 0.11238213522305698,
+  "widened": false
+ },
+ "layer|-|R1_gu_mean": {
+  "dir": 1,
+  "tau": 0.47425766363236554,
+  "real": 0.2704058754762557,
+  "sd": 0.058538313117873615,
+  "widened": false
+ },
+ "layer|-|R1_ud_count05": {
+  "dir": "count",
+  "tau": 0.67422109375,
+  "real": 0.539296875
+ },
+ "layer|-|R1_ud_max": {
+  "dir": 1,
+  "tau": 1.0897738565498436,
+  "real": 0.9134644269943237,
+  "sd": 0.050629217856313226,
+  "widened": false
+ },
+ "layer|-|R1_ud_mean": {
+  "dir": 1,
+  "tau": 0.9072707974602411,
+  "real": 0.4867936602269561,
+  "sd": 0.12074469662939488,
+  "widened": false
+ },
+ "layer|-|R5_gd_R2": {
+  "dir": 1,
+  "tau": 1.0573595051154052,
+  "real": 0.7165951194095191,
+  "sd": 0.11468277949048944,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.6763780023215115
+ },
+ "layer|-|R5_gu_R2": {
+  "dir": 1,
+  "tau": 1.1094661771101852,
+  "real": 0.7499129124690816,
+  "sd": 0.12100609539493033,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.7073131522762812
+ },
+ "layer|-|R5_gu_diff_E1": {
+  "dir": 1,
+  "tau": 0.016948679927636906,
+  "real": 0.009715563187067722,
+  "sd": 0.002077070092970296,
+  "widened": false
+ },
+ "layer|-|R5_gu_diff_E16": {
+  "dir": 1,
+  "tau": 0.0859592600657802,
+  "real": 0.05153810352151134,
+  "sd": 0.009884418762737069,
+  "widened": false
+ },
+ "layer|-|R5_gu_diff_E64": {
+  "dir": 1,
+  "tau": 0.2040060179313826,
+  "real": 0.11928353921057401,
+  "sd": 0.02432900408841682,
+  "widened": false
+ },
+ "layer|-|R5_ud_R2": {
+  "dir": 1,
+  "tau": 0.8716663353338785,
+  "real": 0.5264520354432003,
+  "sd": 0.09913213400067183,
+  "widened": false
+ },
+ "tensor|down|E1_nonfinite": {
+  "dir": "hard",
+  "tau": 0
+ },
+ "tensor|down|E1_subnormal_share": {
+  "dir": 1,
+  "tau": 0.0,
+  "real": 0.0,
+  "sd": 0.0,
+  "widened": false
+ },
+ "tensor|down|E2_zero_cols": {
+  "dir": "count",
+  "tau": 0.0001,
+  "real": 0.0
+ },
+ "tensor|down|E2_zero_rows": {
+  "dir": "count",
+  "tau": 0.0001,
+  "real": 0.0
+ },
+ "tensor|down|E2_zero_share": {
+  "dir": 1,
+  "tau": 1.576625930016455e-07,
+  "real": 0.0,
+  "sd": 0.0,
+  "widened": false
+ },
+ "tensor|down|E3_H16": {
+  "dir": -1,
+  "tau": 9.896635448341799,
+  "real": 10.473923033918886,
+  "sd": 0.1657745646935105,
+  "widened": false
+ },
+ "tensor|down|E3_Hhi": {
+  "dir": -1,
+  "tau": 2.21194838502841,
+  "real": 2.706272591959045,
+  "sd": 0.14195070579851948,
+  "widened": false
+ },
+ "tensor|down|E3_Hlo": {
+  "dir": -1,
+  "tau": 7.968952404945225,
+  "real": 7.970286850026367,
+  "sd": 0.0003832007788850783,
+  "widened": false
+ },
+ "tensor|down|E3_top_share": {
+  "dir": 1,
+  "tau": 0.0021944374584390277,
+  "real": 0.0017147903442382812,
+  "sd": 0.0001377360150290456,
+  "widened": false
+ },
+ "tensor|down|E4_max_over_median": {
+  "dir": 1,
+  "tau": 33.53044291556312,
+  "real": 21.39920997619629,
+  "sd": 3.4836187542622423,
+  "widened": false
+ },
+ "tensor|down|E4_sd_log2norm": {
+  "dir": 1,
+  "tau": 3.546623621395496,
+  "real": 2.084702968597412,
+  "sd": 0.4198068101391607,
+  "widened": false
+ },
+ "tensor|down|E4_share_below_med16": {
+  "dir": 1,
+  "tau": 0.4908739004058219,
+  "real": 0.3721093535423279,
+  "sd": 0.039969694341795536,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 1,
+   "8B": 1
+  },
+  "tau_fit_only": 0.06661126601712734
+ },
+ "tensor|down|E_kurt_el": {
+  "dir": 1,
+  "tau": 45.03607400409715,
+  "real": 27.66306890485334,
+  "sd": 4.9888520551958075,
+  "widened": false
+ },
+ "tensor|down|G1_lzma": {
+  "dir": -1,
+  "tau": 0.6899383444948549,
+  "real": 0.7211456298828125,
+  "sd": 0.008961519838129262,
+  "widened": false
+ },
+ "tensor|down|G1_zlib9": {
+  "dir": -1,
+  "tau": 0.7723790017827542,
+  "real": 0.7954738140106201,
+  "sd": 0.0066319327479138854,
+  "widened": false
+ },
+ "tensor|down|G1_zlib9_hi": {
+  "dir": -1,
+  "tau": 0.3367646625041251,
+  "real": 0.40067100524902344,
+  "sd": 0.018351418624565463,
+  "widened": false
+ },
+ "tensor|down|G1_zlib9_planes": {
+  "dir": -1,
+  "tau": 0.6686364376416528,
+  "real": 0.7004895210266113,
+  "sd": 0.009146967931085806,
+  "widened": false
+ },
+ "tensor|down|S1_E1": {
+  "dir": 1,
+  "tau": 0.05600482067718557,
+  "real": 0.04193096636742998,
+  "sd": 0.004736494769086707,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.027853511899906768
+ },
+ "tensor|down|S1_E1024": {
+  "dir": 1,
+  "tau": 0.46326637882985144,
+  "real": 0.2687020806651337,
+  "sd": 0.05587130684771579,
+  "widened": false
+ },
+ "tensor|down|S1_E16": {
+  "dir": 1,
+  "tau": 0.10272139667458671,
+  "real": 0.07465687727410415,
+  "sd": 0.009444992566476733,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 2
+  },
+  "tau_fit_only": 0.06682470080110002
+ },
+ "tensor|down|S1_E256": {
+  "dir": 1,
+  "tau": 0.218582065322552,
+  "real": 0.12446248110549524,
+  "sd": 0.027027487672577524,
+  "widened": false
+ },
+ "tensor|down|S1_E4": {
+  "dir": 1,
+  "tau": 0.07988474372267247,
+  "real": 0.05845372383226569,
+  "sd": 0.007212517010122991,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 2
+  },
+  "tau_fit_only": 0.04407515075489588
+ },
+ "tensor|down|S1_E64": {
+  "dir": 1,
+  "tau": 0.16273223503832465,
+  "real": 0.11878461193650065,
+  "sd": 0.014790382389513202,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.11403235568473509
+ },
+ "tensor|down|S2_smin_smax": {
+  "dir": -1,
+  "tau": -0.07254271118977482,
+  "real": 0.024913054780267764,
+  "sd": 0.027985509448304427,
+  "widened": false
+ },
+ "tensor|down|S3_max_offdiag_corr": {
+  "dir": 1,
+  "tau": 1.187250202791673,
+  "real": 0.7391087339669858,
+  "sd": 0.1286888177947879,
+  "widened": false
+ },
+ "tensor|down|S4_kurt_cols": {
+  "dir": 1,
+  "tau": 11.96665162046372,
+  "real": 8.610053062438965,
+  "sd": 0.9638846888612241,
+  "widened": false
+ },
+ "tensor|down|S4_kurt_r0": {
+  "dir": 1,
+  "tau": 408.50738260274403,
+  "real": 313.4804992675781,
+  "sd": 31.980886396389227,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 171.04556354067896
+ },
+ "tensor|down|S4_kurt_r16": {
+  "dir": 1,
+  "tau": 12.01360905797918,
+  "real": 9.261787414550781,
+  "sd": 0.9261136667105767,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 1,
+   "8B": 1
+  },
+  "tau_fit_only": 9.151885365772248
+ },
+ "tensor|down|S4_kurt_r256": {
+  "dir": 1,
+  "tau": 6.156751570769488,
+  "real": 4.947962760925293,
+  "sd": 0.34711718000654923,
+  "widened": false
+ },
+ "tensor|down|S4_kurt_r64": {
+  "dir": 1,
+  "tau": 8.072753532255177,
+  "real": 6.099125862121582,
+  "sd": 0.5667491836956791,
+  "widened": false
+ },
+ "tensor|down|S4_top64_cols": {
+  "dir": 1,
+  "tau": 0.3382485545364013,
+  "real": 0.2554381191730499,
+  "sd": 0.02377993952652999,
+  "widened": false
+ },
+ "tensor|down|S4_top64_r0": {
+  "dir": 1,
+  "tau": 0.4896737098219054,
+  "real": 0.38564181327819824,
+  "sd": 0.0350114846262037,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 2
+  },
+  "tau_fit_only": 0.3173743091261979
+ },
+ "tensor|down|S4_top64_r16": {
+  "dir": 1,
+  "tau": 0.23251363620403548,
+  "real": 0.19794246554374695,
+  "sd": 0.011634777893086217,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.19586153881680254
+ },
+ "tensor|down|S4_top64_r256": {
+  "dir": 1,
+  "tau": 0.17946631056758894,
+  "real": 0.16025319695472717,
+  "sd": 0.006466090249499582,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.15785888928069353
+ },
+ "tensor|down|S4_top64_r64": {
+  "dir": 1,
+  "tau": 0.17919752237085115,
+  "real": 0.15550091862678528,
+  "sd": 0.006804743889408592,
+  "widened": false
+ },
+ "tensor|down|S5_top64_dct_d": {
+  "dir": 1,
+  "tau": 0.12011057016247599,
+  "real": 0.11937098950147629,
+  "sd": 0.00021237883023312042,
+  "widened": false
+ },
+ "tensor|down|S5_top64_dct_n": {
+  "dir": 1,
+  "tau": 0.12861415527095718,
+  "real": 0.12511885166168213,
+  "sd": 0.0010037153903456873,
+  "widened": false
+ },
+ "tensor|down|S5_top64_haar": {
+  "dir": 1,
+  "tau": 0.41556539175510643,
+  "real": 0.3356698751449585,
+  "sd": 0.026888490399899392,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 2
+  },
+  "tau_fit_only": 0.2647630057908692
+ },
+ "tensor|down|S5_top64_wht": {
+  "dir": 1,
+  "tau": 0.1225102414726321,
+  "real": 0.1210896223783493,
+  "sd": 0.0004079466072609182,
+  "widened": false
+ },
+ "tensor|gate|E1_nonfinite": {
+  "dir": "hard",
+  "tau": 0
+ },
+ "tensor|gate|E1_subnormal_share": {
+  "dir": 1,
+  "tau": 0.0,
+  "real": 0.0,
+  "sd": 0.0,
+  "widened": false
+ },
+ "tensor|gate|E2_zero_cols": {
+  "dir": "count",
+  "tau": 0.0001,
+  "real": 0.0
+ },
+ "tensor|gate|E2_zero_rows": {
+  "dir": "count",
+  "tau": 0.0001,
+  "real": 0.0
+ },
+ "tensor|gate|E2_zero_share": {
+  "dir": 1,
+  "tau": 3.001032249324915e-07,
+  "real": 0.0,
+  "sd": 0.0,
+  "widened": false
+ },
+ "tensor|gate|E3_H16": {
+  "dir": -1,
+  "tau": 9.729375343818612,
+  "real": 10.472765867993907,
+  "sd": 0.2134728749090413,
+  "widened": false
+ },
+ "tensor|gate|E3_Hhi": {
+  "dir": -1,
+  "tau": 2.0526206031190743,
+  "real": 2.7084847808808568,
+  "sd": 0.1883387089605238,
+  "widened": false
+ },
+ "tensor|gate|E3_Hlo": {
+  "dir": -1,
+  "tau": 7.968722402214468,
+  "real": 7.970299215411369,
+  "sd": 0.000452799484780504,
+  "widened": false
+ },
+ "tensor|gate|E3_top_share": {
+  "dir": 1,
+  "tau": 0.002282922889947976,
+  "real": 0.0016901168823242186,
+  "sd": 0.00017023085255382393,
+  "widened": false
+ },
+ "tensor|gate|E4_max_over_median": {
+  "dir": 1,
+  "tau": 30.668284032972196,
+  "real": 19.799379348754883,
+  "sd": 3.121127125781195,
+  "widened": false
+ },
+ "tensor|gate|E4_sd_log2norm": {
+  "dir": 1,
+  "tau": 2.6589164770318754,
+  "real": 1.5296865701675415,
+  "sd": 0.32427095424578645,
+  "widened": false
+ },
+ "tensor|gate|E4_share_below_med16": {
+  "dir": 1,
+  "tau": 0.0,
+  "real": 0.0,
+  "sd": 0.0,
+  "widened": false
+ },
+ "tensor|gate|E_kurt_el": {
+  "dir": 1,
+  "tau": 103.23665542982673,
+  "real": 82.41588911984574,
+  "sd": 7.007138808254035,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 1,
+   "8B": 0
+  },
+  "tau_fit_only": 12.265206305348896
+ },
+ "tensor|gate|G1_lzma": {
+  "dir": -1,
+  "tau": 0.70752734821879,
+  "real": 0.7207794189453125,
+  "sd": 0.003805479817794418,
+  "widened": false
+ },
+ "tensor|gate|G1_zlib9": {
+  "dir": -1,
+  "tau": 0.7793890702636138,
+  "real": 0.7947793006896973,
+  "sd": 0.00441947620762774,
+  "widened": false
+ },
+ "tensor|gate|G1_zlib9_hi": {
+  "dir": -1,
+  "tau": 0.36997333879560734,
+  "real": 0.3983731269836426,
+  "sd": 0.008155315724576178,
+  "widened": false
+ },
+ "tensor|gate|G1_zlib9_planes": {
+  "dir": -1,
+  "tau": 0.6851406877999033,
+  "real": 0.6993405818939209,
+  "sd": 0.004077657862288089,
+  "widened": false
+ },
+ "tensor|gate|S1_E1": {
+  "dir": 1,
+  "tau": 0.08094102325953302,
+  "real": 0.04850277634843361,
+  "sd": 0.009315004159898123,
+  "widened": false
+ },
+ "tensor|gate|S1_E1024": {
+  "dir": 1,
+  "tau": 1.3628936134835088,
+  "real": 0.8263110855598232,
+  "sd": 0.15408565368640562,
+  "widened": false
+ },
+ "tensor|gate|S1_E16": {
+  "dir": 1,
+  "tau": 0.19326579651387862,
+  "real": 0.11907046423364169,
+  "sd": 0.02130601665156406,
+  "widened": false
+ },
+ "tensor|gate|S1_E256": {
+  "dir": 1,
+  "tau": 0.6979023465436984,
+  "real": 0.421366601325468,
+  "sd": 0.0794103215296427,
+  "widened": false
+ },
+ "tensor|gate|S1_E4": {
+  "dir": 1,
+  "tau": 0.115623642366905,
+  "real": 0.07001920169740307,
+  "sd": 0.013095823449105128,
+  "widened": false
+ },
+ "tensor|gate|S1_E64": {
+  "dir": 1,
+  "tau": 0.37507403173607035,
+  "real": 0.2320901405256046,
+  "sd": 0.041059418071331524,
+  "widened": false
+ },
+ "tensor|gate|S2_smin_smax": {
+  "dir": -1,
+  "tau": -0.04382395245916927,
+  "real": 0.002940592193483655,
+  "sd": 0.013428960238481627,
+  "widened": false
+ },
+ "tensor|gate|S3_max_offdiag_corr": {
+  "dir": 1,
+  "tau": 1.2299505950180338,
+  "real": 0.9641798187403668,
+  "sd": 0.07631904071112806,
+  "widened": false
+ },
+ "tensor|gate|S4_kurt_cols": {
+  "dir": 1,
+  "tau": 12.012182630497572,
+  "real": 8.629400253295898,
+  "sd": 0.9714036643848849,
+  "widened": false
+ },
+ "tensor|gate|S4_kurt_r0": {
+  "dir": 1,
+  "tau": 484.40371643302456,
+  "real": 327.32794189453125,
+  "sd": 52.8631722396121,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 282.0700446502331
+ },
+ "tensor|gate|S4_kurt_r16": {
+  "dir": 1,
+  "tau": 188.68827652158856,
+  "real": 135.2742919921875,
+  "sd": 17.976245366148035,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 1,
+   "8B": 2
+  },
+  "tau_fit_only": 76.3000381612291
+ },
+ "tensor|gate|S4_kurt_r256": {
+  "dir": 1,
+  "tau": 54.76595473481602,
+  "real": 33.801361083984375,
+  "sd": 6.020216739926523,
+  "widened": false
+ },
+ "tensor|gate|S4_kurt_r64": {
+  "dir": 1,
+  "tau": 125.37269865339779,
+  "real": 89.40206909179688,
+  "sd": 12.105759730735572,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 2
+  },
+  "tau_fit_only": 68.9540851957609
+ },
+ "tensor|gate|S4_top64_cols": {
+  "dir": 1,
+  "tau": 0.3382958113892356,
+  "real": 0.25609487295150757,
+  "sd": 0.023604915690834245,
+  "widened": false
+ },
+ "tensor|gate|S4_top64_r0": {
+  "dir": 1,
+  "tau": 0.9369734739707878,
+  "real": 0.617365837097168,
+  "sd": 0.09177889530134518,
+  "widened": false
+ },
+ "tensor|gate|S4_top64_r16": {
+  "dir": 1,
+  "tau": 0.4908939050948862,
+  "real": 0.3422290086746216,
+  "sd": 0.042690782038277954,
+  "widened": false
+ },
+ "tensor|gate|S4_top64_r256": {
+  "dir": 1,
+  "tau": 0.32578010222643733,
+  "real": 0.24034780263900757,
+  "sd": 0.024532837061989034,
+  "widened": false
+ },
+ "tensor|gate|S4_top64_r64": {
+  "dir": 1,
+  "tau": 0.378544916135657,
+  "real": 0.26975828409194946,
+  "sd": 0.031239293936125276,
+  "widened": false
+ },
+ "tensor|gate|S5_top64_dct_d": {
+  "dir": 1,
+  "tau": 0.12064824312373634,
+  "real": 0.11933621764183044,
+  "sd": 0.00037676274107352784,
+  "widened": false
+ },
+ "tensor|gate|S5_top64_dct_n": {
+  "dir": 1,
+  "tau": 0.17179767751738817,
+  "real": 0.1500367820262909,
+  "sd": 0.0062488836890048005,
+  "widened": false
+ },
+ "tensor|gate|S5_top64_haar": {
+  "dir": 1,
+  "tau": 0.745702704023363,
+  "real": 0.5033063292503357,
+  "sd": 0.06960682078606348,
+  "widened": false
+ },
+ "tensor|gate|S5_top64_wht": {
+  "dir": 1,
+  "tau": 0.13158324661451912,
+  "real": 0.12436152249574661,
+  "sd": 0.0024304400031086677,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 0,
+   "8B": 0
+  },
+  "tau_fit_only": 0.12050141563039418
+ },
+ "tensor|up|E1_nonfinite": {
+  "dir": "hard",
+  "tau": 0
+ },
+ "tensor|up|E1_subnormal_share": {
+  "dir": 1,
+  "tau": 0.0,
+  "real": 0.0,
+  "sd": 0.0,
+  "widened": false
+ },
+ "tensor|up|E2_zero_cols": {
+  "dir": "count",
+  "tau": 0.0001,
+  "real": 0.0
+ },
+ "tensor|up|E2_zero_rows": {
+  "dir": "count",
+  "tau": 0.0001,
+  "real": 0.0
+ },
+ "tensor|up|E2_zero_share": {
+  "dir": 1,
+  "tau": 2.4118993931454584e-07,
+  "real": 0.0,
+  "sd": 0.0,
+  "widened": false
+ },
+ "tensor|up|E3_H16": {
+  "dir": -1,
+  "tau": 9.862368908318714,
+  "real": 10.47403750797248,
+  "sd": 0.17564745609924723,
+  "widened": false
+ },
+ "tensor|up|E3_Hhi": {
+  "dir": -1,
+  "tau": 2.196296652124826,
+  "real": 2.7053814230846003,
+  "sd": 0.14618936628195114,
+  "widened": false
+ },
+ "tensor|up|E3_Hlo": {
+  "dir": -1,
+  "tau": 7.968772571678213,
+  "real": 7.970248382866691,
+  "sd": 0.00042379563228459456,
+  "widened": false
+ },
+ "tensor|up|E3_top_share": {
+  "dir": 1,
+  "tau": 0.0022769919031674795,
+  "real": 0.0017492904663085937,
+  "sd": 0.0001515353493977748,
+  "widened": false
+ },
+ "tensor|up|E4_max_over_median": {
+  "dir": 1,
+  "tau": 78.19332909397104,
+  "real": 49.24032974243164,
+  "sd": 8.314176476313666,
+  "widened": false
+ },
+ "tensor|up|E4_sd_log2norm": {
+  "dir": 1,
+  "tau": 3.615660311311838,
+  "real": 2.0777428150177,
+  "sd": 0.4416301508161394,
+  "widened": false
+ },
+ "tensor|up|E4_share_below_med16": {
+  "dir": 1,
+  "tau": 0.39247437828040055,
+  "real": 0.29343748092651367,
+  "sd": 0.03333043926269042,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 1,
+   "14B": 2,
+   "8B": 1
+  },
+  "tau_fit_only": 0.0051842039272437974
+ },
+ "tensor|up|E_kurt_el": {
+  "dir": 1,
+  "tau": 14.802161339055763,
+  "real": 9.21622690446319,
+  "sd": 1.6040633341792532,
+  "widened": false
+ },
+ "tensor|up|G1_lzma": {
+  "dir": -1,
+  "tau": 0.7122895651254856,
+  "real": 0.7206344604492188,
+  "sd": 0.002396329705101635,
+  "widened": false
+ },
+ "tensor|up|G1_zlib9": {
+  "dir": -1,
+  "tau": 0.7850063906997561,
+  "real": 0.7947359085083008,
+  "sd": 0.002793939484731699,
+  "widened": false
+ },
+ "tensor|up|G1_zlib9_hi": {
+  "dir": -1,
+  "tau": 0.37916353606059666,
+  "real": 0.3982396125793457,
+  "sd": 0.005477907995881276,
+  "widened": false
+ },
+ "tensor|up|G1_zlib9_planes": {
+  "dir": -1,
+  "tau": 0.689735786432398,
+  "real": 0.6992738246917725,
+  "sd": 0.002738953997940638,
+  "widened": false
+ },
+ "tensor|up|S1_E1": {
+  "dir": 1,
+  "tau": 0.016949594978474904,
+  "real": 0.009715155421462125,
+  "sd": 0.002077449954456297,
+  "widened": false
+ },
+ "tensor|up|S1_E1024": {
+  "dir": 1,
+  "tau": 1.3233600357807775,
+  "real": 0.8046414314366738,
+  "sd": 0.14895582891776288,
+  "widened": false
+ },
+ "tensor|up|S1_E16": {
+  "dir": 1,
+  "tau": 0.08595713467120455,
+  "real": 0.0515352863561454,
+  "sd": 0.009884617412430038,
+  "widened": false
+ },
+ "tensor|up|S1_E256": {
+  "dir": 1,
+  "tau": 0.5301656655627037,
+  "real": 0.30996767348042326,
+  "sd": 0.06323230777141088,
+  "widened": false
+ },
+ "tensor|up|S1_E4": {
+  "dir": 1,
+  "tau": 0.03724331216424925,
+  "real": 0.022032452483665334,
+  "sd": 0.004367967898776424,
+  "widened": false
+ },
+ "tensor|up|S1_E64": {
+  "dir": 1,
+  "tau": 0.20402037571461906,
+  "real": 0.11929338306634285,
+  "sd": 0.02433030031300176,
+  "widened": false
+ },
+ "tensor|up|S2_smin_smax": {
+  "dir": -1,
+  "tau": -0.10114457869630639,
+  "real": 0.010138982301913733,
+  "sd": 0.03195631491638965,
+  "widened": false
+ },
+ "tensor|up|S3_max_offdiag_corr": {
+  "dir": 1,
+  "tau": 1.1505621587037784,
+  "real": 0.7455626508398725,
+  "sd": 0.11630012284104393,
+  "widened": false
+ },
+ "tensor|up|S4_kurt_cols": {
+  "dir": 1,
+  "tau": 17.87782294964222,
+  "real": 12.26862907409668,
+  "sd": 1.6107425419005448,
+  "widened": false
+ },
+ "tensor|up|S4_kurt_r0": {
+  "dir": 1,
+  "tau": 101.2316475339136,
+  "real": 81.37580108642578,
+  "sd": 6.682399203828921,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 11.545521894552955
+ },
+ "tensor|up|S4_kurt_r16": {
+  "dir": 1,
+  "tau": 50.359604762501505,
+  "real": 40.346961975097656,
+  "sd": 3.369711604474871,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 10.965728002194888
+ },
+ "tensor|up|S4_kurt_r256": {
+  "dir": 1,
+  "tau": 29.596182783451184,
+  "real": 23.362892150878906,
+  "sd": 2.0977869903705497,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 10.642055309271761
+ },
+ "tensor|up|S4_kurt_r64": {
+  "dir": 1,
+  "tau": 49.23781888161009,
+  "real": 39.48683166503906,
+  "sd": 3.281652554318797,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 1,
+   "8B": 1
+  },
+  "tau_fit_only": 10.27572982349127
+ },
+ "tensor|up|S4_top64_cols": {
+  "dir": 1,
+  "tau": 0.366460783031973,
+  "real": 0.27239906787872314,
+  "sd": 0.027010869925892002,
+  "widened": false
+ },
+ "tensor|up|S4_top64_r0": {
+  "dir": 1,
+  "tau": 0.4018704668969342,
+  "real": 0.32887348532676697,
+  "sd": 0.024566818282789244,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.251583322027648
+ },
+ "tensor|up|S4_top64_r16": {
+  "dir": 1,
+  "tau": 0.3733318500583983,
+  "real": 0.3056544065475464,
+  "sd": 0.022776550767056952,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.2406809103505008
+ },
+ "tensor|up|S4_top64_r256": {
+  "dir": 1,
+  "tau": 0.3059367651277181,
+  "real": 0.25021377205848694,
+  "sd": 0.01875333219893562,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.2287128424716337
+ },
+ "tensor|up|S4_top64_r64": {
+  "dir": 1,
+  "tau": 0.36008197829724026,
+  "real": 0.2954462170600891,
+  "sd": 0.0217528857594818,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.2322774638064034
+ },
+ "tensor|up|S5_top64_dct_d": {
+  "dir": 1,
+  "tau": 0.12003479938464487,
+  "real": 0.11948488652706146,
+  "sd": 0.00015791360642914714,
+  "widened": false
+ },
+ "tensor|up|S5_top64_dct_n": {
+  "dir": 1,
+  "tau": 0.12480923066134486,
+  "real": 0.12272126972675323,
+  "sd": 0.0005995812549528036,
+  "widened": false
+ },
+ "tensor|up|S5_top64_haar": {
+  "dir": 1,
+  "tau": 0.31876598594075944,
+  "real": 0.27198922634124756,
+  "sd": 0.015742516035876317,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 0,
+   "8B": 1
+  },
+  "tau_fit_only": 0.18644890684351714
+ },
+ "tensor|up|S5_top64_wht": {
+  "dir": 1,
+  "tau": 0.12294840636502984,
+  "real": 0.1221194788813591,
+  "sd": 0.00027897195778395125,
+  "widened": true,
+  "failed_before_widening": {
+   "hold32": 0,
+   "14B": 1,
+   "8B": 3
+  },
+  "tau_fit_only": 0.11971444783272835
+ }
+}

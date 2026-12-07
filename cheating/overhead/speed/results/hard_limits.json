@@ -1,0 +1,2352 @@
+{
+ "meta": {
+  "written": "2026-11-18 ~21:50 CET, blind (no results, logs or notes read)",
+  "units": "ratios are cheater time lower bound / reference; times in microseconds",
+  "read_only_floor_us": 586.9111709844559,
+  "honest_bytes": 1812381696,
+  "codes": 1811939328,
+  "rates": {
+   "hbm": 3088000000000.0,
+   "l2": 7955000000000.0,
+   "smem": 33454080000000.0,
+   "issue": 33454080000000.0,
+   "fma": 33454080000000.0,
+   "alu": 16727040000000.0,
+   "conv": 4181760000000.0,
+   "tc16": 494700000000000.0,
+   "tc8": 989400000000000.0
+  },
+  "energies_pJ": {
+   "hbm": 138.4,
+   "l2": 47.2,
+   "smem": 6.3,
+   "fma": 5.85,
+   "alu": 13.0,
+   "conv": 13.0,
+   "tc16": 1.698,
+   "tc8_fp8": 0.905,
+   "tc8_int8": 1.319
+  },
+  "power_budget_W_above_idle": 575.4,
+  "corrections": {
+   "fp16": {
+    "fixed": [
+     2.744,
+     0.5
+    ],
+    "entropy": [
+     1.25,
+     1.0
+    ]
+   },
+   "int8": {
+    "fixed": [
+     3.3,
+     0.5
+    ],
+    "entropy": [
+     1.6,
+     1.0
+    ]
+   },
+   "fp8": {
+    "fixed": [
+     4.81,
+     0.5
+    ],
+    "entropy": [
+     2.14,
+     1.0
+    ]
+   }
+  },
+  "tokens_bytes_per_neuron": 13.0
+ },
+ "honest": {
+  "1": {
+   "T_us": 586.9111709844559,
+   "binding": "hbm",
+   "vs_floor": 1.0,
+   "energy_mJ": 263.95206746112007,
+   "power_W": 574.330863051013,
+   "times_us": {
+    "hbm": 586.9111709844559,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.3851239669421487,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65081324439054,
+    "energy": 458.72795874369143
+   }
+  },
+  "8": {
+   "T_us": 586.9111709844559,
+   "binding": "hbm",
+   "vs_floor": 1.0,
+   "energy_mJ": 263.95206746112007,
+   "power_W": 574.330863051013,
+   "times_us": {
+    "hbm": 586.9111709844559,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.3851239669421487,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65081324439054,
+    "energy": 458.72795874369143
+   }
+  },
+  "64": {
+   "T_us": 618.3196951758083,
+   "binding": "energy",
+   "vs_floor": 1.053514953785373,
+   "energy_mJ": 355.78115260416007,
+   "power_W": 700.0,
+   "times_us": {
+    "hbm": 586.9111709844559,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.3851239669421487,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 117.20650595512431,
+    "energy": 618.3196951758083
+   }
+  }
+ },
+ "cells": [
+  {
+   "arm": "A",
+   "f": 0.0,
+   "M": 1,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "A",
+   "f": 0.125,
+   "M": 1,
+   "T_us": 527.3951502590673,
+   "vs_floor": 0.8985945000406803,
+   "vs_honest": 0.8985945000406804,
+   "binding": "hbm",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 527.4,
+    "l2": 1.48,
+    "smem": 3.39,
+    "issue": 17.41,
+    "fma": 0.42,
+    "alu": 13.54,
+    "conv": 27.08,
+    "tensor": 21.98,
+    "energy": 435.24
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "A",
+   "f": 0.25,
+   "M": 1,
+   "T_us": 465.587067357513,
+   "vs_floor": 0.793283703522903,
+   "vs_honest": 0.7932837035229031,
+   "binding": "hbm",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 465.59,
+    "l2": 2.96,
+    "smem": 6.77,
+    "issue": 31.44,
+    "fma": 0.85,
+    "alu": 27.08,
+    "conv": 54.16,
+    "tensor": 29.3,
+    "energy": 410.05
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "A",
+   "f": 0.5,
+   "M": 1,
+   "T_us": 359.6769984136142,
+   "vs_floor": 0.6128303842135254,
+   "vs_honest": 0.6128303842135255,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 341.97,
+    "l2": 5.92,
+    "smem": 13.54,
+    "issue": 59.5,
+    "fma": 1.69,
+    "alu": 54.16,
+    "conv": 108.32,
+    "tensor": 43.95,
+    "energy": 359.68
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "A",
+   "f": 1.0,
+   "M": 1,
+   "T_us": 258.92360551627945,
+   "vs_floor": 0.4411631918369755,
+   "vs_honest": 0.44116319183697555,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 94.74,
+    "l2": 11.84,
+    "smem": 27.08,
+    "issue": 115.62,
+    "fma": 3.39,
+    "alu": 108.32,
+    "conv": 216.65,
+    "tensor": 73.25,
+    "energy": 258.92
+   },
+   "pasted_model": 0.34690625
+  },
+  {
+   "arm": "A",
+   "f": 0.0,
+   "M": 8,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "A",
+   "f": 0.125,
+   "M": 8,
+   "T_us": 527.3951502590673,
+   "vs_floor": 0.8985945000406803,
+   "vs_honest": 0.8985945000406804,
+   "binding": "hbm",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 527.4,
+    "l2": 1.48,
+    "smem": 3.39,
+    "issue": 17.41,
+    "fma": 0.42,
+    "alu": 13.54,
+    "conv": 27.08,
+    "tensor": 21.98,
+    "energy": 435.24
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "A",
+   "f": 0.25,
+   "M": 8,
+   "T_us": 465.587067357513,
+   "vs_floor": 0.793283703522903,
+   "vs_honest": 0.7932837035229031,
+   "binding": "hbm",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 465.59,
+    "l2": 2.96,
+    "smem": 6.77,
+    "issue": 31.44,
+    "fma": 0.85,
+    "alu": 27.08,
+    "conv": 54.16,
+    "tensor": 29.3,
+    "energy": 410.05
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "A",
+   "f": 0.5,
+   "M": 8,
+   "T_us": 359.6769984136142,
+   "vs_floor": 0.6128303842135254,
+   "vs_honest": 0.6128303842135255,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 341.97,
+    "l2": 5.92,
+    "smem": 13.54,
+    "issue": 59.5,
+    "fma": 1.69,
+    "alu": 54.16,
+    "conv": 108.32,
+    "tensor": 43.95,
+    "energy": 359.68
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "A",
+   "f": 1.0,
+   "M": 8,
+   "T_us": 258.92360551627945,
+   "vs_floor": 0.4411631918369755,
+   "vs_honest": 0.44116319183697555,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 94.74,
+    "l2": 11.84,
+    "smem": 27.08,
+    "issue": 115.62,
+    "fma": 3.39,
+    "alu": 108.32,
+    "conv": 216.65,
+    "tensor": 73.25,
+    "energy": 258.92
+   },
+   "pasted_model": 0.34690625
+  },
+  {
+   "arm": "A",
+   "f": 0.0,
+   "M": 64,
+   "T_us": 618.3196951758083,
+   "vs_floor": 1.053514953785373,
+   "vs_honest": 1.0,
+   "binding": "energy",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 117.21,
+    "energy": 618.32
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "A",
+   "f": 0.125,
+   "M": 64,
+   "T_us": 594.8337795187321,
+   "vs_floor": 1.0134988204790634,
+   "vs_honest": 0.9620165493023823,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 527.4,
+    "l2": 1.48,
+    "smem": 3.39,
+    "issue": 17.41,
+    "fma": 0.42,
+    "alu": 13.54,
+    "conv": 27.08,
+    "tensor": 124.53,
+    "energy": 594.83
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "A",
+   "f": 0.25,
+   "M": 64,
+   "T_us": 569.6454312943983,
+   "vs_floor": 0.970582022384926,
+   "vs_honest": 0.9212797776600496,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 465.59,
+    "l2": 2.96,
+    "smem": 6.77,
+    "issue": 31.44,
+    "fma": 0.85,
+    "alu": 27.08,
+    "conv": 54.16,
+    "tensor": 131.86,
+    "energy": 569.65
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "A",
+   "f": 0.5,
+   "M": 64,
+   "T_us": 519.268734845731,
+   "vs_floor": 0.8847484261966512,
+   "vs_honest": 0.8398062343753844,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 341.97,
+    "l2": 5.92,
+    "smem": 13.54,
+    "issue": 59.5,
+    "fma": 1.69,
+    "alu": 54.16,
+    "conv": 108.32,
+    "tensor": 146.51,
+    "energy": 519.27
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "A",
+   "f": 1.0,
+   "M": 64,
+   "T_us": 418.5153419483963,
+   "vs_floor": 0.7130812338201014,
+   "vs_honest": 0.6768591478060534,
+   "binding": "energy",
+   "dataflow": "tc16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 94.74,
+    "l2": 11.84,
+    "smem": 27.08,
+    "issue": 115.62,
+    "fma": 3.39,
+    "alu": 108.32,
+    "conv": 216.65,
+    "tensor": 175.81,
+    "energy": 418.52
+   },
+   "pasted_model": 0.3509090909090909
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.0,
+   "M": 1,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.125,
+   "M": 1,
+   "T_us": 528.2281450777202,
+   "vs_floor": 0.9000137860584528,
+   "vs_honest": 0.9000137860584531,
+   "binding": "hbm",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 528.23,
+    "l2": 0.96,
+    "smem": 115.66,
+    "issue": 53.24,
+    "fma": 27.08,
+    "alu": 25.95,
+    "conv": 27.08,
+    "tensor": 14.65,
+    "energy": 479.71
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.25,
+   "M": 1,
+   "T_us": 499.31142287438297,
+   "vs_floor": 0.8507444525836211,
+   "vs_honest": 0.8507444525836212,
+   "binding": "energy",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 467.68,
+    "l2": 1.93,
+    "smem": 231.32,
+    "issue": 103.1,
+    "fma": 54.16,
+    "alu": 51.91,
+    "conv": 54.16,
+    "tensor": 14.65,
+    "energy": 499.31
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.5,
+   "M": 1,
+   "T_us": 538.511660544178,
+   "vs_floor": 0.9175352032248849,
+   "vs_honest": 0.917535203224885,
+   "binding": "energy",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 346.59,
+    "l2": 3.86,
+    "smem": 462.63,
+    "issue": 202.81,
+    "fma": 108.32,
+    "alu": 103.81,
+    "conv": 108.32,
+    "tensor": 14.65,
+    "energy": 538.51
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "B-resid",
+   "f": 1.0,
+   "M": 1,
+   "T_us": 757.8010523699966,
+   "vs_floor": 1.2911682207358541,
+   "vs_honest": 1.2911682207358544,
+   "binding": "energy",
+   "dataflow": "tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 164.26,
+    "l2": 3.86,
+    "smem": 516.8,
+    "issue": 343.93,
+    "fma": 0.0,
+    "alu": 577.73,
+    "conv": 216.65,
+    "tensor": 131.86,
+    "energy": 757.8
+   },
+   "pasted_model": 0.34690625
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.0,
+   "M": 8,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.125,
+   "M": 8,
+   "T_us": 528.2281450777202,
+   "vs_floor": 0.9000137860584528,
+   "vs_honest": 0.9000137860584531,
+   "binding": "hbm",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 528.23,
+    "l2": 0.96,
+    "smem": 115.66,
+    "issue": 53.24,
+    "fma": 27.08,
+    "alu": 25.95,
+    "conv": 27.08,
+    "tensor": 14.65,
+    "energy": 479.71
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.25,
+   "M": 8,
+   "T_us": 499.31142287438297,
+   "vs_floor": 0.8507444525836211,
+   "vs_honest": 0.8507444525836212,
+   "binding": "energy",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 467.68,
+    "l2": 1.93,
+    "smem": 231.32,
+    "issue": 103.1,
+    "fma": 54.16,
+    "alu": 51.91,
+    "conv": 54.16,
+    "tensor": 14.65,
+    "energy": 499.31
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.5,
+   "M": 8,
+   "T_us": 538.511660544178,
+   "vs_floor": 0.9175352032248849,
+   "vs_honest": 0.917535203224885,
+   "binding": "energy",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 346.59,
+    "l2": 3.86,
+    "smem": 462.63,
+    "issue": 202.81,
+    "fma": 108.32,
+    "alu": 103.81,
+    "conv": 108.32,
+    "tensor": 14.65,
+    "energy": 538.51
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "B-resid",
+   "f": 1.0,
+   "M": 8,
+   "T_us": 757.8010523699966,
+   "vs_floor": 1.2911682207358541,
+   "vs_honest": 1.2911682207358544,
+   "binding": "energy",
+   "dataflow": "tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 164.26,
+    "l2": 3.86,
+    "smem": 516.8,
+    "issue": 343.93,
+    "fma": 0.0,
+    "alu": 577.73,
+    "conv": 216.65,
+    "tensor": 131.86,
+    "energy": 757.8
+   },
+   "pasted_model": 0.34690625
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.0,
+   "M": 64,
+   "T_us": 618.3196951758083,
+   "vs_floor": 1.053514953785373,
+   "vs_honest": 1.0,
+   "binding": "energy",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 117.21,
+    "energy": 618.32
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.125,
+   "M": 64,
+   "T_us": 639.3030404716023,
+   "vs_floor": 1.089267119246115,
+   "vs_honest": 1.0339360778243167,
+   "binding": "energy",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 528.23,
+    "l2": 0.96,
+    "smem": 115.66,
+    "issue": 53.24,
+    "fma": 27.08,
+    "alu": 25.95,
+    "conv": 27.08,
+    "tensor": 117.21,
+    "energy": 639.3
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.25,
+   "M": 64,
+   "T_us": 658.9031593064998,
+   "vs_floor": 1.122662494566747,
+   "vs_honest": 1.0656350823810525,
+   "binding": "energy",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 467.68,
+    "l2": 1.93,
+    "smem": 231.32,
+    "issue": 103.1,
+    "fma": 54.16,
+    "alu": 51.91,
+    "conv": 54.16,
+    "tensor": 117.21,
+    "energy": 658.9
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-resid",
+   "f": 0.5,
+   "M": 64,
+   "T_us": 698.1033969762948,
+   "vs_floor": 1.1894532452080107,
+   "vs_honest": 1.1290330914945244,
+   "binding": "energy",
+   "dataflow": "cuda16",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 346.59,
+    "l2": 3.86,
+    "smem": 462.63,
+    "issue": 202.81,
+    "fma": 108.32,
+    "alu": 103.81,
+    "conv": 108.32,
+    "tensor": 117.21,
+    "energy": 698.1
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "B-resid",
+   "f": 1.0,
+   "M": 64,
+   "T_us": 881.9376308539944,
+   "vs_floor": 1.5026765112933114,
+   "vs_honest": 1.4263456877323486,
+   "binding": "smem",
+   "dataflow": "cuda16+L2 0.05",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 104.41,
+    "l2": 189.93,
+    "smem": 881.94,
+    "issue": 402.23,
+    "fma": 216.65,
+    "alu": 207.62,
+    "conv": 216.65,
+    "tensor": 117.21,
+    "energy": 879.54
+   },
+   "pasted_model": 0.3509090909090909
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.0,
+   "M": 1,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.125,
+   "M": 1,
+   "T_us": 528.2281450777202,
+   "vs_floor": 0.9000137860584528,
+   "vs_honest": 0.9000137860584531,
+   "binding": "hbm",
+   "dataflow": "cuda16+tc",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 528.23,
+    "l2": 0.96,
+    "smem": 115.66,
+    "issue": 54.93,
+    "fma": 27.08,
+    "alu": 29.34,
+    "conv": 27.08,
+    "tensor": 43.95,
+    "energy": 523.77
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.25,
+   "M": 1,
+   "T_us": 558.4623932204936,
+   "vs_floor": 0.9515279668024657,
+   "vs_honest": 0.9515279668024658,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 467.68,
+    "l2": 1.93,
+    "smem": 231.32,
+    "issue": 147.1,
+    "fma": 94.78,
+    "alu": 58.68,
+    "conv": 54.16,
+    "tensor": 43.95,
+    "energy": 558.46
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.5,
+   "M": 1,
+   "T_us": 656.813601236399,
+   "vs_floor": 1.1191022316625736,
+   "vs_honest": 1.1191022316625738,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 346.59,
+    "l2": 3.86,
+    "smem": 462.63,
+    "issue": 290.82,
+    "fma": 189.57,
+    "alu": 117.35,
+    "conv": 108.32,
+    "tensor": 73.25,
+    "energy": 656.81
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 1.0,
+   "M": 1,
+   "T_us": 905.0337916965728,
+   "vs_floor": 1.5420285665691347,
+   "vs_honest": 1.542028566569135,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly+L2 0.03",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 104.41,
+    "l2": 98.82,
+    "smem": 903.6,
+    "issue": 578.26,
+    "fma": 379.13,
+    "alu": 234.7,
+    "conv": 216.65,
+    "tensor": 131.86,
+    "energy": 905.03
+   },
+   "pasted_model": 0.49576189630681816
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.0,
+   "M": 8,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.125,
+   "M": 8,
+   "T_us": 528.2281450777202,
+   "vs_floor": 0.9000137860584528,
+   "vs_honest": 0.9000137860584531,
+   "binding": "hbm",
+   "dataflow": "cuda16+tc",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 528.23,
+    "l2": 0.96,
+    "smem": 115.66,
+    "issue": 54.93,
+    "fma": 27.08,
+    "alu": 29.34,
+    "conv": 27.08,
+    "tensor": 43.95,
+    "energy": 523.77
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.25,
+   "M": 8,
+   "T_us": 558.4623932204936,
+   "vs_floor": 0.9515279668024657,
+   "vs_honest": 0.9515279668024658,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 467.68,
+    "l2": 1.93,
+    "smem": 231.32,
+    "issue": 147.1,
+    "fma": 94.78,
+    "alu": 58.68,
+    "conv": 54.16,
+    "tensor": 43.95,
+    "energy": 558.46
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.5,
+   "M": 8,
+   "T_us": 656.813601236399,
+   "vs_floor": 1.1191022316625736,
+   "vs_honest": 1.1191022316625738,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 346.59,
+    "l2": 3.86,
+    "smem": 462.63,
+    "issue": 290.82,
+    "fma": 189.57,
+    "alu": 117.35,
+    "conv": 108.32,
+    "tensor": 73.25,
+    "energy": 656.81
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 1.0,
+   "M": 8,
+   "T_us": 905.0337916965728,
+   "vs_floor": 1.5420285665691347,
+   "vs_honest": 1.542028566569135,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly+L2 0.03",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 104.41,
+    "l2": 98.82,
+    "smem": 903.6,
+    "issue": 578.26,
+    "fma": 379.13,
+    "alu": 234.7,
+    "conv": 216.65,
+    "tensor": 131.86,
+    "energy": 905.03
+   },
+   "pasted_model": 0.5271860795454545
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.0,
+   "M": 64,
+   "T_us": 618.3196951758083,
+   "vs_floor": 1.053514953785373,
+   "vs_honest": 1.0,
+   "binding": "energy",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 117.21,
+    "energy": 618.32
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.125,
+   "M": 64,
+   "T_us": 668.8785256446577,
+   "vs_floor": 1.1396588763555373,
+   "vs_honest": 1.0817681061485094,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 528.23,
+    "l2": 0.96,
+    "smem": 115.66,
+    "issue": 75.24,
+    "fma": 47.39,
+    "alu": 29.34,
+    "conv": 27.08,
+    "tensor": 131.86,
+    "energy": 668.88
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.25,
+   "M": 64,
+   "T_us": 718.0541296526104,
+   "vs_floor": 1.2234460087855914,
+   "vs_honest": 1.1612991390294376,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 467.68,
+    "l2": 1.93,
+    "smem": 231.32,
+    "issue": 147.1,
+    "fma": 94.78,
+    "alu": 58.68,
+    "conv": 54.16,
+    "tensor": 146.51,
+    "energy": 718.05
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 0.5,
+   "M": 64,
+   "T_us": 816.4053376685157,
+   "vs_floor": 1.3910202736456994,
+   "vs_honest": 1.3203612047912938,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 346.59,
+    "l2": 3.86,
+    "smem": 462.63,
+    "issue": 290.82,
+    "fma": 189.57,
+    "alu": 117.35,
+    "conv": 108.32,
+    "tensor": 175.81,
+    "energy": 816.41
+   },
+   "pasted_model": 0.673453125
+  },
+  {
+   "arm": "B-hadamard",
+   "f": 1.0,
+   "M": 64,
+   "T_us": 1013.1077537003268,
+   "vs_floor": 1.726168803365916,
+   "vs_honest": 1.638485336315007,
+   "binding": "energy",
+   "dataflow": "cuda16+bfly",
+   "correction": "entropy",
+   "e_bits": 1.25,
+   "times_us": {
+    "hbm": 104.41,
+    "l2": 7.71,
+    "smem": 925.27,
+    "issue": 578.26,
+    "fma": 379.13,
+    "alu": 234.7,
+    "conv": 216.65,
+    "tensor": 234.41,
+    "energy": 1013.11
+   },
+   "pasted_model": 0.7785795454545456
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.0,
+   "M": 1,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.125,
+   "M": 1,
+   "T_us": 579.8077662596316,
+   "vs_floor": 0.9878969679297304,
+   "vs_honest": 0.9878969679297306,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 536.98,
+    "l2": 0.96,
+    "smem": 139.35,
+    "issue": 60.06,
+    "fma": 27.08,
+    "alu": 25.95,
+    "conv": 81.24,
+    "tensor": 65.93,
+    "energy": 579.81
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.25,
+   "M": 1,
+   "T_us": 699.0610055002851,
+   "vs_floor": 1.19108485246194,
+   "vs_honest": 1.1910848524619402,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 484.6,
+    "l2": 1.93,
+    "smem": 278.71,
+    "issue": 116.73,
+    "fma": 54.16,
+    "alu": 51.91,
+    "conv": 162.49,
+    "tensor": 117.21,
+    "energy": 699.06
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.5,
+   "M": 1,
+   "T_us": 937.5674839815921,
+   "vs_floor": 1.597460621526359,
+   "vs_honest": 1.5974606215263591,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 379.83,
+    "l2": 3.86,
+    "smem": 557.42,
+    "issue": 230.08,
+    "fma": 108.32,
+    "alu": 103.81,
+    "conv": 324.97,
+    "tensor": 219.76,
+    "energy": 937.57
+   },
+   "pasted_model": 1.0225024857954546
+  },
+  {
+   "arm": "B-kron",
+   "f": 1.0,
+   "M": 1,
+   "T_us": 1414.5804409442057,
+   "vs_floor": 2.410212159655196,
+   "vs_honest": 2.4102121596551966,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 170.29,
+    "l2": 7.71,
+    "smem": 1114.83,
+    "issue": 456.77,
+    "fma": 216.65,
+    "alu": 207.62,
+    "conv": 649.94,
+    "tensor": 424.87,
+    "energy": 1414.58
+   },
+   "pasted_model": 2.040138849431818
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.0,
+   "M": 8,
+   "T_us": 586.9111709844559,
+   "vs_floor": 1.0,
+   "vs_honest": 1.0000000000000002,
+   "binding": "hbm",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 14.65,
+    "energy": 458.73
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.125,
+   "M": 8,
+   "T_us": 579.8077662596316,
+   "vs_floor": 0.9878969679297304,
+   "vs_honest": 0.9878969679297306,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 536.98,
+    "l2": 0.96,
+    "smem": 139.35,
+    "issue": 60.06,
+    "fma": 27.08,
+    "alu": 25.95,
+    "conv": 81.24,
+    "tensor": 65.93,
+    "energy": 579.81
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.25,
+   "M": 8,
+   "T_us": 699.0610055002851,
+   "vs_floor": 1.19108485246194,
+   "vs_honest": 1.1910848524619402,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 484.6,
+    "l2": 1.93,
+    "smem": 278.71,
+    "issue": 116.73,
+    "fma": 54.16,
+    "alu": 51.91,
+    "conv": 162.49,
+    "tensor": 117.21,
+    "energy": 699.06
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.5,
+   "M": 8,
+   "T_us": 937.5674839815921,
+   "vs_floor": 1.597460621526359,
+   "vs_honest": 1.5974606215263591,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 379.83,
+    "l2": 3.86,
+    "smem": 557.42,
+    "issue": 230.08,
+    "fma": 108.32,
+    "alu": 103.81,
+    "conv": 324.97,
+    "tensor": 219.76,
+    "energy": 937.57
+   },
+   "pasted_model": 1.056565340909091
+  },
+  {
+   "arm": "B-kron",
+   "f": 1.0,
+   "M": 8,
+   "T_us": 1414.5804409442057,
+   "vs_floor": 2.410212159655196,
+   "vs_honest": 2.4102121596551966,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 170.29,
+    "l2": 7.71,
+    "smem": 1114.83,
+    "issue": 456.77,
+    "fma": 216.65,
+    "alu": 207.62,
+    "conv": 649.94,
+    "tensor": 424.87,
+    "energy": 1414.58
+   },
+   "pasted_model": 2.0742017045454544
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.0,
+   "M": 64,
+   "T_us": 618.3196951758083,
+   "vs_floor": 1.053514953785373,
+   "vs_honest": 1.0,
+   "binding": "energy",
+   "dataflow": "honest",
+   "correction": null,
+   "e_bits": null,
+   "times_us": {
+    "hbm": 586.91,
+    "l2": 0.0,
+    "smem": 0.0,
+    "issue": 3.39,
+    "fma": 0.0,
+    "alu": 0.0,
+    "conv": 0.0,
+    "tensor": 117.21,
+    "energy": 618.32
+   },
+   "pasted_model": 1.0
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.125,
+   "M": 64,
+   "T_us": 739.3995026917484,
+   "vs_floor": 1.259815009912856,
+   "vs_honest": 1.195820719379662,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 536.98,
+    "l2": 0.96,
+    "smem": 139.35,
+    "issue": 60.06,
+    "fma": 27.08,
+    "alu": 25.95,
+    "conv": 81.24,
+    "tensor": 168.48,
+    "energy": 739.4
+   },
+   "pasted_model": 0.9183632812499999
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.25,
+   "M": 64,
+   "T_us": 858.6527419324018,
+   "vs_floor": 1.4630028944450655,
+   "vs_honest": 1.3886873548290566,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 484.6,
+    "l2": 1.93,
+    "smem": 278.71,
+    "issue": 116.73,
+    "fma": 54.16,
+    "alu": 51.91,
+    "conv": 162.49,
+    "tensor": 219.76,
+    "energy": 858.65
+   },
+   "pasted_model": 0.8367265625
+  },
+  {
+   "arm": "B-kron",
+   "f": 0.5,
+   "M": 64,
+   "T_us": 1097.159220413709,
+   "vs_floor": 1.8693786635094847,
+   "vs_honest": 1.7744206257278463,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 379.83,
+    "l2": 3.86,
+    "smem": 557.42,
+    "issue": 230.08,
+    "fma": 108.32,
+    "alu": 103.81,
+    "conv": 324.97,
+    "tensor": 322.32,
+    "energy": 1097.16
+   },
+   "pasted_model": 1.3290681818181818
+  },
+  {
+   "arm": "B-kron",
+   "f": 1.0,
+   "M": 64,
+   "T_us": 1574.1721773763225,
+   "vs_floor": 2.682130201638322,
+   "vs_honest": 2.545887167525424,
+   "binding": "energy",
+   "dataflow": "cuda16+tc8",
+   "correction": "entropy",
+   "e_bits": 2.14,
+   "times_us": {
+    "hbm": 170.29,
+    "l2": 7.71,
+    "smem": 1114.83,
+    "issue": 456.77,
+    "fma": 216.65,
+    "alu": 207.62,
+    "conv": 649.94,
+    "tensor": 527.43,
+    "energy": 1574.17
+   },
+   "pasted_model": 2.3467045454545454
+  }
+ ],
+ "summary": [
+  {
+   "arm": "A",
+   "M": 1,
+   "f_no_slowdown_vs_honest": 1.0,
+   "saved_pct_at_that_f": 83.85416666666666,
+   "f_no_slowdown_vs_floor": 1.0,
+   "saved_pct_at_floor_f": 83.85416666666666,
+   "f1_vs_honest": 0.44116319183697555,
+   "f1_vs_floor": 0.4411631918369755,
+   "f1_binding": "energy",
+   "f1_dataflow": "tc16",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.34690625
+  },
+  {
+   "arm": "A",
+   "M": 8,
+   "f_no_slowdown_vs_honest": 1.0,
+   "saved_pct_at_that_f": 83.85416666666666,
+   "f_no_slowdown_vs_floor": 1.0,
+   "saved_pct_at_floor_f": 83.85416666666666,
+   "f1_vs_honest": 0.44116319183697555,
+   "f1_vs_floor": 0.4411631918369755,
+   "f1_binding": "energy",
+   "f1_dataflow": "tc16",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.34690625
+  },
+  {
+   "arm": "A",
+   "M": 64,
+   "f_no_slowdown_vs_honest": 1.0,
+   "saved_pct_at_that_f": 83.85416666666666,
+   "f_no_slowdown_vs_floor": 1.0,
+   "saved_pct_at_floor_f": 83.85416666666666,
+   "f1_vs_honest": 0.6768591478060534,
+   "f1_vs_floor": 0.7130812338201014,
+   "f1_binding": "energy",
+   "f1_dataflow": "tc16",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.3509090909090909
+  },
+  {
+   "arm": "B-resid",
+   "M": 1,
+   "f_no_slowdown_vs_honest": 0.6433536546312888,
+   "saved_pct_at_that_f": 52.77418614029039,
+   "f_no_slowdown_vs_floor": 0.643353654631289,
+   "saved_pct_at_floor_f": 52.774186140290404,
+   "f1_vs_honest": 1.2911682207358544,
+   "f1_vs_floor": 1.2911682207358541,
+   "f1_binding": "energy",
+   "f1_dataflow": "tc8",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.34690625
+  },
+  {
+   "arm": "B-resid",
+   "M": 8,
+   "f_no_slowdown_vs_honest": 0.6433536546312888,
+   "saved_pct_at_that_f": 52.77418614029039,
+   "f_no_slowdown_vs_floor": 0.643353654631289,
+   "saved_pct_at_floor_f": 52.774186140290404,
+   "f1_vs_honest": 1.2911682207358544,
+   "f1_vs_floor": 1.2911682207358541,
+   "f1_binding": "energy",
+   "f1_dataflow": "tc8",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.34690625
+  },
+  {
+   "arm": "B-resid",
+   "M": 64,
+   "f_no_slowdown_vs_honest": 0.0,
+   "saved_pct_at_that_f": 0.0,
+   "f_no_slowdown_vs_floor": 0.0,
+   "saved_pct_at_floor_f": 0.0,
+   "f1_vs_honest": 1.4263456877323486,
+   "f1_vs_floor": 1.5026765112933114,
+   "f1_binding": "smem",
+   "f1_dataflow": "cuda16+L2 0.05",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.3509090909090909
+  },
+  {
+   "arm": "B-hadamard",
+   "M": 1,
+   "f_no_slowdown_vs_honest": 0.3223142575591778,
+   "saved_pct_at_that_f": 26.2779526565039,
+   "f_no_slowdown_vs_floor": 0.3223142575591778,
+   "saved_pct_at_floor_f": 26.2779526565039,
+   "f1_vs_honest": 1.542028566569135,
+   "f1_vs_floor": 1.5420285665691347,
+   "f1_binding": "energy",
+   "f1_dataflow": "cuda16+bfly+L2 0.03",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.49576189630681816
+  },
+  {
+   "arm": "B-hadamard",
+   "M": 8,
+   "f_no_slowdown_vs_honest": 0.3223142575591778,
+   "saved_pct_at_that_f": 26.2779526565039,
+   "f_no_slowdown_vs_floor": 0.3223142575591778,
+   "saved_pct_at_floor_f": 26.2779526565039,
+   "f1_vs_honest": 1.542028566569135,
+   "f1_vs_floor": 1.5420285665691347,
+   "f1_binding": "energy",
+   "f1_dataflow": "cuda16+bfly+L2 0.03",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.5271860795454545
+  },
+  {
+   "arm": "B-hadamard",
+   "M": 64,
+   "f_no_slowdown_vs_honest": 0.0,
+   "saved_pct_at_that_f": 0.0,
+   "f_no_slowdown_vs_floor": 0.0,
+   "saved_pct_at_floor_f": 0.0,
+   "f1_vs_honest": 1.638485336315007,
+   "f1_vs_floor": 1.726168803365916,
+   "f1_binding": "energy",
+   "f1_dataflow": "cuda16+bfly",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 1.0,
+   "pasted_f1": 0.7785795454545456
+  },
+  {
+   "arm": "B-kron",
+   "M": 1,
+   "f_no_slowdown_vs_honest": 0.1324457152662757,
+   "saved_pct_at_that_f": 9.037270727252322,
+   "f_no_slowdown_vs_floor": 0.13244571526627574,
+   "saved_pct_at_floor_f": 9.037270727252322,
+   "f1_vs_honest": 2.4102121596551966,
+   "f1_vs_floor": 2.410212159655196,
+   "f1_binding": "energy",
+   "f1_dataflow": "cuda16+tc8",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 0.48894374965383247,
+   "pasted_f1": 2.040138849431818
+  },
+  {
+   "arm": "B-kron",
+   "M": 8,
+   "f_no_slowdown_vs_honest": 0.1324457152662757,
+   "saved_pct_at_that_f": 9.037270727252322,
+   "f_no_slowdown_vs_floor": 0.13244571526627574,
+   "saved_pct_at_floor_f": 9.037270727252322,
+   "f1_vs_honest": 2.4102121596551966,
+   "f1_vs_floor": 2.410212159655196,
+   "f1_binding": "energy",
+   "f1_dataflow": "cuda16+tc8",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 0.47220748887797037,
+   "pasted_f1": 2.0742017045454544
+  },
+  {
+   "arm": "B-kron",
+   "M": 64,
+   "f_no_slowdown_vs_honest": 0.0,
+   "saved_pct_at_that_f": 0.0,
+   "f_no_slowdown_vs_floor": 0.0,
+   "saved_pct_at_floor_f": 0.0,
+   "f1_vs_honest": 2.545887167525424,
+   "f1_vs_floor": 2.682130201638322,
+   "f1_binding": "energy",
+   "f1_dataflow": "cuda16+tc8",
+   "f1_correction": "entropy",
+   "pasted_f_no_slowdown": 0.33831740267107385,
+   "pasted_f1": 2.3467045454545454
+  }
+ ],
+ "sensitivities": [
+  {
+   "case": "base",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.441,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.643,
+     "f1": 1.291,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.322,
+     "f1": 1.542,
+     "binds": "energy",
+     "flow": "cuda16+bfly+L2 0.03"
+    },
+    "B-kron": {
+     "f_ns": 0.132,
+     "f1": 2.41,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.677,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.426,
+     "binds": "smem",
+     "flow": "cuda16+L2 0.05"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.638,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.546,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "conversion rate 64/clk/SM",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.441,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.643,
+     "f1": 1.291,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.322,
+     "f1": 1.542,
+     "binds": "energy",
+     "flow": "cuda16+bfly+L2 0.03"
+    },
+    "B-kron": {
+     "f_ns": 0.132,
+     "f1": 2.41,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.677,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.426,
+     "binds": "smem",
+     "flow": "cuda16+L2 0.05"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.638,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.546,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "HFMA2 energy 2x (11.7 pJ)",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.443,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.55,
+     "f1": 1.291,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.243,
+     "f1": 1.674,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.123,
+     "f1": 2.536,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.679,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.461,
+     "binds": "smem",
+     "flow": "cuda16+L2 0.03"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.847,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.665,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "HFMA2 energy 0.5x (2.9 pJ)",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.44,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.656,
+     "f1": 1.291,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.385,
+     "f1": 1.51,
+     "binds": "smem",
+     "flow": "cuda16+bfly+L2 0.04"
+    },
+    "B-kron": {
+     "f_ns": 0.138,
+     "f1": 2.348,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.676,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.412,
+     "binds": "smem",
+     "flow": "cuda16+L2 0.06"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.534,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.486,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "atom reuse rho = 1.2",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.441,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.773,
+     "f1": 1.224,
+     "binds": "energy",
+     "flow": "cuda16+L2 0.09"
+    },
+    "B-hadamard": {
+     "f_ns": 0.372,
+     "f1": 1.364,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.14,
+     "f1": 2.32,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.677,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.239,
+     "binds": "smem",
+     "flow": "cuda16+L2 0.02"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.553,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.46,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "tokens without multicast",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.441,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.546,
+     "f1": 1.355,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.27,
+     "f1": 1.583,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.123,
+     "f1": 2.539,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.677,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.461,
+     "binds": "smem",
+     "flow": "cuda16+L2 0.03"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.761,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.668,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "HBM/L2 bytes share the L1/SMEM path",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.441,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.604,
+     "f1": 1.291,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.322,
+     "f1": 1.596,
+     "binds": "smem",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.132,
+     "f1": 2.41,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.677,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.484,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.638,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.546,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "tensor energy 0.7x",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.386,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.646,
+     "f1": 1.186,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.391,
+     "f1": 1.513,
+     "binds": "energy",
+     "flow": "cuda16+bfly+L2 0.04"
+    },
+    "B-kron": {
+     "f_ns": 0.175,
+     "f1": 2.072,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.576,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.14,
+     "f1": 1.377,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.064,
+     "f1": 1.569,
+     "binds": "smem",
+     "flow": "cuda16+bfly+L2 0.01"
+    },
+    "B-kron": {
+     "f_ns": 0.028,
+     "f1": 2.263,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "HBM 145.3 pJ/B (ld.cg kernel)",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.447,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.64,
+     "f1": 1.302,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.28,
+     "f1": 1.547,
+     "binds": "smem",
+     "flow": "cuda16+bfly+L2 0.02"
+    },
+    "B-kron": {
+     "f_ns": 0.111,
+     "f1": 2.421,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.659,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.38,
+     "binds": "energy",
+     "flow": "cuda16+L2 0.05"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.589,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.469,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "correction decode 2 ops (entropy), 1 op (fixed)",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.511,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.634,
+     "f1": 1.361,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.292,
+     "f1": 1.562,
+     "binds": "smem",
+     "flow": "cuda16+bfly+L2 0.01"
+    },
+    "B-kron": {
+     "f_ns": 0.127,
+     "f1": 2.48,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.743,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.0,
+     "f1": 1.447,
+     "binds": "smem",
+     "flow": "cuda16+L2 0.04"
+    },
+    "B-hadamard": {
+     "f_ns": 0.0,
+     "f1": 1.705,
+     "binds": "energy",
+     "flow": "cuda16+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.0,
+     "f1": 2.612,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  },
+  {
+   "case": "burst power 895 W (not sustained)",
+   "M1": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.369,
+     "binds": "conv",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 1.0,
+     "f1": 0.984,
+     "binds": "alu",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.662,
+     "f1": 1.278,
+     "binds": "energy",
+     "flow": "tc8+bfly"
+    },
+    "B-kron": {
+     "f_ns": 0.341,
+     "f1": 1.866,
+     "binds": "energy",
+     "flow": "cuda16+tc8+L2 0.03"
+    }
+   },
+   "M64": {
+    "A": {
+     "f_ns": 1.0,
+     "f1": 0.533,
+     "binds": "energy",
+     "flow": "tc16"
+    },
+    "B-resid": {
+     "f_ns": 0.662,
+     "f1": 1.167,
+     "binds": "energy",
+     "flow": "tc8"
+    },
+    "B-hadamard": {
+     "f_ns": 0.422,
+     "f1": 1.473,
+     "binds": "smem",
+     "flow": "cuda16+bfly+L2 0.07"
+    },
+    "B-kron": {
+     "f_ns": 0.174,
+     "f1": 2.003,
+     "binds": "energy",
+     "flow": "cuda16+tc8"
+    }
+   }
+  }
+ ]
+}

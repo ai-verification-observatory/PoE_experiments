@@ -2,7 +2,7 @@
 # the later whole-model run. out [M, N] BF16 = dequant(x8, xs) @ dequant(W8, Ws)^T with
 #   x8 [M, K] e4m3, xs FP32 one scale per token and 128 channels ("1 x 128"), token-major: (m, kb) at kb * ld + m;
 #   W8 [N, K] e4m3, Ws FP32 [N/128, K/128] row-major (one scale per 128 x 128 block, as Qwen3-*-FP8).
-# Libraries (DeepGEMM is out of this run, the user's decision 08:50):
+# Libraries (DeepGEMM is not part of this comparison):
 #   cublas_bw     torch.nn.functional.scaled_mm, BlockWise1x128 x BlockWise128x128 (cuBLAS). scale_a strides must be
 #                 exactly (1, M); M that cuBLAS refuses (host-side CUBLAS_STATUS_NOT_SUPPORTED) are padded to the next
 #                 multiple of 8, then 16 (rows of zeros with scale 1; the time is for the padded call, `M_run`).

@@ -1,7 +1,7 @@
 """Orthogonal and Hadamard matrices used by the transforms (float64, on the GPU, row-major contiguous).
 
-Shared by honest_cost/quality_neuron_side, honest_cost/transform_overhead (re-exported from hidden_kernels/common.py) and
-memory_challenges/declared_table. The bodies are unchanged from the code that produced the published rows.
+Shared by transforms/quality_neuron_side, transforms/transform_overhead (re-exported from hidden_kernels/common.py) and
+commitment/declared_table. The bodies are unchanged from the code that produced the published rows.
 """
 import math
 

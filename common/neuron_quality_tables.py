@@ -6,7 +6,7 @@ import numpy as np
 
 KINDS = ["unrot", "resid", "block32", "block128", "block256", "hadamard", "kron"]
 import os
-OUT = os.environ.get("NQ_OUT_DIR", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "honest_cost",
+OUT = os.environ.get("NQ_OUT_DIR", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "transforms",
                                                 "quality_neuron_side", "results"))   # results_v1: version 1, 1 x 128 FP8 activations
 B, SEED = 10000, 0
 REPS = {}                         # repeats of a configuration in other jobs (NQ_REPEAT): the cross-job spread
@@ -110,7 +110,7 @@ def final(model, budget="1024x8192"):
 def draws(model, budget="1024x8192"):
     # per transform, format and quantiser: KL146 of each draw, mean +- sd over draws, against resid (GPTQ: the mean of its
     # cross-job repeats, per window), per-draw paired bootstrap CIs, and the verdict of the rule fixed before the runs
-    # (README.md of honest_cost/quality_neuron_side): s = sqrt(s_draw^2 + s_job^2); resolved if |mean d| > 2 s and every per-draw CI excludes 0
+    # (README.md of transforms/quality_neuron_side): s = sqrt(s_draw^2 + s_job^2); resolved if |mean d| > 2 s and every per-draw CI excludes 0
     # with the sign of mean d; not resolved if |mean d| < s or per-draw CIs of opposite signs; marginal otherwise
     R = rows(model)
     for fmt in ("fp8", "mxfp4"):

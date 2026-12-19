@@ -5,12 +5,12 @@ names the variable. The READMEs write these placeholders as <POE_MODEL_CACHE> an
 
   POE_MODEL_CACHE   the Hugging Face hub cache that holds the model snapshots, e.g. ~/.cache/huggingface/hub
                     (only for code that reads safetensors files directly; transformers itself uses HF_HOME as usual)
-  POE_DECLARED_DIR  root of the declared tables: memory_challenges/declared_table writes <kind>/ and <kind>_v1/ below it
+  POE_DECLARED_DIR  root of the declared tables: commitment/declared_table writes <kind>/ and <kind>_v1/ below it
                     (about 47 GB per table, plus about 17 GB for each _v1 variant)
   POE_SCRATCH       a local disk for large intermediate outputs: quantised checkpoints, export streams, kernel builds
   POE_ASSETS        the unpacked release assets (raw records that are not in git), one folder per study
   CUTLASS_DIR       a CUTLASS 4.8.1 checkout (headers only), for the block-FP8 GEMM
-  POE_VLLM_VENV     the root of a Python 3.12 venv with vllm==0.34.0 (torch 2.14.0+cu130), for memory_challenges/serving
+  POE_VLLM_VENV     the root of a Python 3.12 venv with vllm==0.34.0 (torch 2.14.0+cu130), for challenges/serving
   VARENA_SRC        a clone of github.com/sg-ai-safety-hub/verification-arena at 9dfbc91 (comparison reference check)
   AMODO_SRC         a clone of github.com/Amodo-Design/Memory-Accounting at c2c06a2 (comparison reference check)
 Some studies read their placeholders with a local helper that fails the same way (named in their READMEs).
@@ -22,7 +22,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 VARS = {
     "POE_MODEL_CACHE": "the Hugging Face hub cache with the model snapshots (e.g. ~/.cache/huggingface/hub)",
-    "POE_DECLARED_DIR": "the root folder of the declared tables (written by memory_challenges/declared_table)",
+    "POE_DECLARED_DIR": "the root folder of the declared tables (written by commitment/declared_table)",
     "POE_SCRATCH": "a local disk for large intermediate outputs",
     "POE_ASSETS": "the folder where the release assets are unpacked",
     "CUTLASS_DIR": "a CUTLASS 4.8.1 checkout",

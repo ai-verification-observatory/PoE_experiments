@@ -34,14 +34,14 @@ and "Differences from the measured code".
 ## Commands
 ```bash
 pip install -r requirements.txt && export PYTHONPATH=$PWD          # from the repository root
-python cheating/inspection/fold_audits/tables.py                     # CPU table scripts, from the shipped rows
-python cheating/overhead/speed/tables.py
-(cd honest_cost/quality_neuron_side && python ../../common/neuron_quality_tables.py Qwen3-8B)
-(cd honest_cost/transform_overhead && python -m hidden_kernels.v1_tables)
-python memory_challenges/committed_formats/kernels/tables.py
-python memory_challenges/committed_formats/packed/tables.py
-python memory_challenges/comparison/tables.py
-python memory_challenges/serving/serving_tables.py
+python commitment/inspection/fold_audits/tables.py                   # CPU table scripts, from the shipped rows
+python transforms/cheater_overhead/speed/tables.py
+(cd transforms/quality_neuron_side && python ../../common/neuron_quality_tables.py Qwen3-8B)
+(cd transforms/transform_overhead && python -m hidden_kernels.v1_tables)
+python commitment/committed_formats/kernels/tables.py
+python commitment/committed_formats/packed/tables.py
+python challenges/comparison/tables.py
+python challenges/serving/serving_tables.py
 python accounting_protocol/tables.py
 python accounting_protocol/baseline/tables.py
 python accounting_protocol/anomalies/tables.py
@@ -51,15 +51,15 @@ python incompressible_encodings/demo/decoder/tables.py
 python incompressible_encodings/demo/vllm/tables.py
 python common/neuron_quality.py selftest                             # CPU self-test of the neuron-side transforms
 ```
-The analysis notebooks (`*/analysis.ipynb`, `honest_cost/quality_residual_rotation/*.ipynb`) rerun on a CPU from the
+The analysis notebooks (`*/analysis.ipynb`, `transforms/quality_residual_rotation/*.ipynb`) rerun on a CPU from the
 rows. GPU commands are in each study's README ("Running it").
 
 ## Layout
 | Path | What |
 |---|---|
-| `honest_cost/` | what the transforms cost an honest prover: quality (residual rotation, neuron side) and kernel overhead |
-| `cheating/` | what a cheater must store and compute (`overhead/`), whether a bypass shows (`detectability/`), inspection of committed weights (`inspection/`) |
-| `memory_challenges/` | the declared table, committed formats, read physics, the red-team exercise, tile and lane-chain challenges, the comparison with other designs, the challenge during serving |
+| `transforms/` | the transforms of the weights: what they cost an honest prover in quality (residual rotation, neuron side) and kernel overhead, what a cheater who rebuilds the declared weights must store and compute (`cheater_overhead/`), whether a bypass shows (`detectability/`) |
+| `commitment/` | the commitment and its checks: the declared table, committed formats, inspection of committed weights (`inspection/`) |
+| `challenges/` | timed memory challenges: read physics, the red-team exercise, tile and lane-chain challenges, the comparison with other designs, the challenge during serving, network round trips (`network_rtt/`) |
 | `accounting_protocol/` | an accounting protocol for all of a serving GPU's memory, emulated on one H100 NVL |
 | `incompressible_encodings/` | encodings of weights and KV that a cheater can't keep compressed: the cost model, the H100 NVL constants it needs, the KV referees' reports, an S2-64 decoder and its vLLM integration, the 7 Dec record |
 | `common/` | modules used by more than one study; `corpus/` the prompt text |

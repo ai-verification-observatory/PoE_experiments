@@ -1,9 +1,9 @@
 # Neuron-side quality: output quality (KL to the BF16 master) of Qwen3 models whose MLPs carry the dense residual Haar
 # rotation (seed 1000, as the residual-rotation study) plus a neuron-side (hidden-side) transform, both folded into the
 # BF16 master in float64, rounded to BF16 once and quantised once (FP8 W8A8: the 128 x 128 block-FP8 recipe; MXFP4 W4A8:
-# fp4a8.py). Write-up and results: honest_cost/quality_neuron_side/README.md and results/.
+# fp4a8.py). Write-up and results: transforms/quality_neuron_side/README.md and results/.
 #
-# Convention (honest_cost/transform_overhead/hidden_kernels/common.py; row vectors, y = x @ T). Per layer: a random permutation P of the
+# Convention (transforms/transform_overhead/hidden_kernels/common.py; row vectors, y = x @ T). Per layer: a random permutation P of the
 # n neurons and online orthogonal n x n transforms U (un-mixes gate and up) and V (re-mixes h):
 #   stored   gate' = U P^T gate Q,  up' = U P^T up Q,  down' = Q^T down P V        ((out, in) tensors; Q: residual Haar)
 #   online   g = gate'(x) @ U,  u = up'(x) @ U,  h = silu(g) * u,  y = h @ V,  h' = act_quant(y),  out = h' @ down'^T
@@ -24,7 +24,7 @@
 #   python common/neuron_quality.py rows <master> <fp8,mxfp4> <quants> <kinds> <small|full> <cal modes> [tag]
 #       quants: comma list of none, rtn, gptq; kinds: comma list of KINDS; cal modes: deployed, logged (GPTQ only)
 # Environment (defaults reproduce the rows of 2026-11): NQ_VERSION=v1 the declared table's version 1 (an independent
-# neuron-side U_up for up: memory_challenges/declared_table/pipeline_v1.py; v0 = one U for gate and up); NQ_ACT=fp8g128
+# neuron-side U_up for up: commitment/declared_table/pipeline_v1.py; v0 = one U for gate and up); NQ_ACT=fp8g128
 # FP8 activations per token and group of 128 channels, the block-FP8 kernels' rule (common_bfp8.quant_groups; default
 # fp8tok, one scale per token). Rows record both (fields version, act); write them to a fresh NQ_OUT_DIR.
 import os, sys, json, time, math, types, subprocess, glob, hashlib
@@ -33,7 +33,7 @@ from common import master_rotation as MR
 from common import fp4a8 as FA
 from common import transforms as C
 
-OUT = os.environ.get("NQ_OUT_DIR", f"{MR.REPO}/honest_cost/quality_neuron_side/results")
+OUT = os.environ.get("NQ_OUT_DIR", f"{MR.REPO}/transforms/quality_neuron_side/results")
 NSEED = int(os.environ.get("NQ_NSEED", "5000"))   # neuron-side draw: layer l uses permutation seed NSEED + 10 l, factors
                                                    # + 1..4, signs + 5, 6 (draw 1: 5000; further draws NQ_NSEED=6000, 7000)
 FP8_CAL_SEED = 0                  # torch.manual_seed before every FP8 GPTQ (llm-compressor): makes it deterministic (diag det)
@@ -488,7 +488,7 @@ def selftest():
     VERSION = os.environ.get("NQ_VERSION", "v0")
     y = torch.randn(7, 3, 512) * torch.logspace(-3, 2, 512)              # fp8g128 = the kernels' quant_groups rule
     try:
-        sys.path.insert(0, os.path.join(MR.REPO, "honest_cost", "transform_overhead"))   # hidden_kernels' package root
+        sys.path.insert(0, os.path.join(MR.REPO, "transforms", "transform_overhead"))   # hidden_kernels' package root
         from hidden_kernels import common_bfp8 as CB
         q, sc = CB.quant_groups(y.reshape(-1, 512)); ref8, src = (q.float().reshape(-1, 4, 128) * sc[..., None]).reshape(7, 3, 512), "common_bfp8"
     except ImportError as e:

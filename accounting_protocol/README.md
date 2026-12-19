@@ -197,7 +197,7 @@ messages are one-way.
   is appended to the nonce before any byte is read.
 - The challenge reads the whole layout as lane chains: 4,224 lanes × 600 rounds × 16 dependent random reads of 128
   bytes, addresses from a keyed fold of the data just read, through a page table, in 16 slices
-  (`../memory_challenges/lane_chain/`). Workspace and KV pages are read as they are, live activations included.
+  (`../challenges/lane_chain/`). Workspace and KV pages are read as they are, live activations included.
 - The reply is 64 bytes: the commit count t, the gate, the kind, and the root over every lane's state after every
   round. This exchange, nonce then reply, is the only timed part (R6).
 - The witness logs the reply, then derives and sends the draw: m = 128 elements, from its key and the reply bytes.

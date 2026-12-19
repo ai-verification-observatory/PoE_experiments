@@ -1,8 +1,8 @@
-# M1a with FP4A8 (honest_cost/quality_residual_rotation/high_precision.ipynb, section "M1a with FP4A8"): Qwen3-1.7B and 8B, the BF16 master
+# M1a with FP4A8 (transforms/quality_residual_rotation/high_precision.ipynb, section "M1a with FP4A8"): Qwen3-1.7B and 8B, the BF16 master
 # (rotated or not) quantised once to MXFP4 weights and run with MXFP8 activations: the OCP MX formats of Blackwell's
 # block-scaled FP4 x FP8 tensor-core MMA (kind::mxf8f6f4). Hopper has no FP4 tensor cores, so both are simulated:
 # MXFP4 and MXFP8 values are exact in BF16, and the GEMMs run in BF16 with FP32 accumulation. Our own quantisers on
-# the OCP grids, and GPTQ on the MXFP4 grid, layer by layer (the MXFP4 GPTQ of honest_cost/quality_residual_rotation/low_precision.ipynb, M1c).
+# the OCP grids, and GPTQ on the MXFP4 grid, layer by layer (the MXFP4 GPTQ of transforms/quality_residual_rotation/low_precision.ipynb, M1c).
 # Rows already in a job's results file are skipped.
 # Usage (from the repository root, PYTHONPATH=., POE_SCRATCH set): python common/fp4a8.py <unit> <master repo>
 import os, sys, time, json

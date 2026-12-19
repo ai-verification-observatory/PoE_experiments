@@ -1,13 +1,13 @@
 # Quality (rows; "M1a" = FP8, "M1b" = INT4 in the row labels) and detectability ("M2": honest vs bypass, per GEMM) with
-# the rotation folded into the BF16 master weights (see honest_cost/quality_residual_rotation/high_precision.ipynb and
-# cheating/detectability/analysis.ipynb). Qwen's FP8 and RedHat's INT4 checkpoints of Qwen3 are post-training quantisations of
+# the rotation folded into the BF16 master weights (see transforms/quality_residual_rotation/high_precision.ipynb and
+# transforms/detectability/analysis.ipynb). Qwen's FP8 and RedHat's INT4 checkpoints of Qwen3 are post-training quantisations of
 # Qwen's public BF16 weights, so the rotation goes into those masters and the rotated model is quantised once, with the
 # publisher's recipe. Every row is compared with the BF16 master (and with the published checkpoint). Code ported from
-# honest_cost/quality_residual_rotation/low_precision.ipynb.
+# transforms/quality_residual_rotation/low_precision.ipynb.
 # One job runs one unit of rows (UNITS) for one model (MODELS); rows already in its results file are skipped:
 #   POE_SCRATCH=<POE_SCRATCH> python common/master_rotation.py <unit> <published repo>      (from the repository root)
-# Quality rows go to MASTER_OUT_DIR (default honest_cost/quality_residual_rotation/results/high_precision), M2 rows to
-# MASTER_M2_OUT_DIR/m2 (default cheating/detectability/results/high_precision/m2).
+# Quality rows go to MASTER_OUT_DIR (default transforms/quality_residual_rotation/results/high_precision), M2 rows to
+# MASTER_M2_OUT_DIR/m2 (default transforms/detectability/results/high_precision/m2).
 import os, sys, re, json, math, time, gc, shutil, glob
 import torch, torch.nn as nn
 from transformers import AutoConfig, AutoModelForCausalLM, AutoTokenizer, FineGrainedFP8Config, CompressedTensorsConfig
@@ -20,7 +20,7 @@ MODELS = {   # published checkpoint: (format, the BF16 master it was quantised f
     "RedHatAI/Qwen3-8B-quantized.w4a16": ("int4", "Qwen/Qwen3-8B"),
     "RedHatAI/Qwen3-14B-quantized.w4a16": ("int4", "Qwen/Qwen3-14B"),
     "RedHatAI/Qwen3-32B-quantized.w4a16": ("int4", "Qwen/Qwen3-32B")}
-SEED0 = 1000                                     # the one Haar draw, as in honest_cost/quality_residual_rotation/low_precision.ipynb
+SEED0 = 1000                                     # the one Haar draw, as in transforms/quality_residual_rotation/low_precision.ipynb
 UNITS = {    # rows: (name, Haar seed or None, fold, quantiser: None, "rtn" or "gptq"); one job per unit and model
     "rtn": [("haar_bf16", SEED0, True, None), ("rtn", None, False, "rtn"), ("fold_rtn", None, True, "rtn"),
             ("haar_rtn", SEED0, True, "rtn")],   # also logs the reference rows "master" and "published"
@@ -41,8 +41,8 @@ FP8_BLOCK_SCHEME = {"group_0": {"targets": ["Linear"], "weights": {          # Q
     "num_bits": 8, "type": "float", "symmetric": True, "strategy": "block", "block_structure": [128, 128], "dynamic": False}}}
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
-OUT_DIR = os.environ.get("MASTER_OUT_DIR", f"{REPO}/honest_cost/quality_residual_rotation/results/high_precision")
-M2_OUT_DIR = os.environ.get("MASTER_M2_OUT_DIR", f"{REPO}/cheating/detectability/results/high_precision")
+OUT_DIR = os.environ.get("MASTER_OUT_DIR", f"{REPO}/transforms/quality_residual_rotation/results/high_precision")
+M2_OUT_DIR = os.environ.get("MASTER_M2_OUT_DIR", f"{REPO}/transforms/detectability/results/high_precision")
 JOB = os.environ.get("SLURM_JOB_ID", str(os.getpid()))      # a run label only (the Slurm job id where there is one)
 SCRATCH = os.path.join(os.environ["POE_SCRATCH"], f"master_{JOB}") if os.environ.get("POE_SCRATCH") else None
 
@@ -315,7 +315,7 @@ def setup_llmcompressor(log_file):
     def factorize_hessian_fp64_on_failure(weights, hessians, percdamp, used_rtn_fallback):
         # llm-compressor replaces a Hessian whose FP32 Cholesky factorisation fails with the identity, i.e. quantises that
         # module by round-to-nearest. Redo such a factorisation in FP64, and if that fails too with 5x the damping (as in
-        # honest_cost/quality_residual_rotation/low_precision.ipynb, M1b note). Wherever FP32 succeeds, its result stands unchanged
+        # transforms/quality_residual_rotation/low_precision.ipynb, M1b note). Wherever FP32 succeeds, its result stands unchanged
         before, saved = used_rtn_fallback.clone(), hessians.to("cpu", copy=True)
         out = _factorize_fp32(weights, hessians, percdamp, used_rtn_fallback)
         for i in (used_rtn_fallback & ~before).nonzero().flatten().tolist():
@@ -445,7 +445,7 @@ def m2_capture(model, layers, x):
 @torch.no_grad()
 def m2(repo, fmt, honest, h, stored, Q, caps, master_w, pub_m2, layers, path):
     # Per GEMM, relative L2 distances from the verifier (the honest GEMM in float64) of the honest prover (the rotated,
-    # quantised model on the tensor cores), the bypass with the published weights (as in honest_cost/quality_residual_rotation/low_precision.ipynb), and
+    # quantised model on the tensor cores), the bypass with the published weights (as in transforms/quality_residual_rotation/low_precision.ipynb), and
     # the bypass with the BF16 master weights, which are public too. Both bypasses rotate the vectors instead (float64).
     precise = torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction
     torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction = False      # precise BF16 accumulation

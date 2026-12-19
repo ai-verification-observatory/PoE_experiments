@@ -1,9 +1,9 @@
 # Third-party code and data
 
 ## BLAKE3 round and permutation: Pearl Research Labs
-`memory_challenges/read_physics/core_b3.py`, `b3_u32.py`, `b3_u64.py`, `b3_u128.py` and `b3_bulk.py`, and
-`memory_challenges/lane_chain/lane_chain_kernels.cuh`, `cache_hard_kernels.cuh` and
-`memory_challenges/serving/serve_challenge_kernels.cuh`, and the CUDA sources in
+`challenges/read_physics/core_b3.py`, `b3_u32.py`, `b3_u64.py`, `b3_u128.py` and `b3_bulk.py`, and
+`challenges/lane_chain/lane_chain_kernels.cuh`, `cache_hard_kernels.cuh` and
+`challenges/serving/serve_challenge_kernels.cuh`, and the CUDA sources in
 `accounting_protocol/src/b3k.py` (also compiled into `src/chal.py`), contain the
 BLAKE3 round and message permutation of Pearl Research Labs' CUDA code
 (github.com/pearl-research-labs/pearl, `miner/pearl-gemm/csrc/blake3/blake3.cuh`, commit d7c517d), used verbatim on
@@ -36,7 +36,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 not included. Licence: BSD-3-Clause, as in the next section.
 
 ## CUTLASS example 67: NVIDIA
-`honest_cost/transform_overhead/hidden_kernels/bfp8_gemm_cutlass.cu` is adapted from CUTLASS 4.8.1,
+`transforms/transform_overhead/hidden_kernels/bfp8_gemm_cutlass.cu` is adapted from CUTLASS 4.8.1,
 `examples/67_hopper_fp8_warp_specialized_gemm_with_blockwise_scaling`. The CUTLASS headers themselves are not included
 (`CUTLASS_DIR` points at a checkout). Licence:
 
@@ -90,10 +90,10 @@ every Project Gutenberg header, footer and reference removed (`common/corpus/REA
 - Model weights and datasets from the Hugging Face Hub (Qwen3, RedHatAI's quantised Qwen3 checkpoints, gpt-oss-20b,
   WikiText-2, `neuralmagic/LLM_compression_calibration`, the lm-evaluation-harness tasks), under their own licences.
 - The tensor-core emulator github.com/NaciCankaya/hardware_rounding_error_predictor (Apache 2.0), used by
-  `cheating/detectability/emulator_check/` and `honest_cost/quality_residual_rotation/low_precision.ipynb`.
+  `transforms/detectability/emulator_check/` and `transforms/quality_residual_rotation/low_precision.ipynb`.
 
 ## verification-arena: sg-ai-safety-hub
-`memory_challenges/comparison/verification_arena_chase.cu` and `verification_arena_bfly.cuh` are verbatim copies of
+`challenges/comparison/verification_arena_chase.cu` and `verification_arena_bfly.cuh` are verbatim copies of
 `schemes/memory_link_exhaustion/gpu/cuda/chase.cu` and `bfly.cuh` of github.com/sg-ai-safety-hub/verification-arena at
 commit 9dfbc91469c4c4e388fab4827f72da4813d04164; the only change is a 3-line provenance header.
 `verification_arena.py` ports `mix64`, `ch_scale`, `ch_granules_mix`, `ch_geometry` and `ch_chain` of
@@ -102,7 +102,7 @@ Licence: Apache License 2.0, the same text as this repository's `LICENSE`; that 
 copyright holder and it has no NOTICE file.
 
 ## Memory-Accounting: Amodo Design
-`memory_challenges/comparison/amodo_posm.cu`, `amodo_posm_core.h`, `amodo_codec89.h` and `amodo_field89.h` are
+`challenges/comparison/amodo_posm.cu`, `amodo_posm_core.h`, `amodo_codec89.h` and `amodo_field89.h` are
 verbatim copies of `memory_accounting/kernels/posm.cu`, `posm_core.h`, `codec89.h` and `field89.h` of
 github.com/Amodo-Design/Memory-Accounting at commit c2c06a22871be4ae1529a4f13e830b4b58b05e3a; the only change is a
 3-line provenance header. `amodo_accounting.py` ports `splitmix64`, `siphash24_128`, `red61`, `chain_polyk`,
@@ -111,14 +111,14 @@ and `Keys.deterministic`, `pack_params` and `P_FIELDS` of `core/params.py`, to n
 kernels as `core/backend.py` and `prover/strategies.py` do. That repository has no licence file at this commit; the
 files are included from the public repository with their provenance stated.
 
-`memory_challenges/comparison/reference_check.py` imports both projects' reference code from clones the user supplies
+`challenges/comparison/reference_check.py` imports both projects' reference code from clones the user supplies
 (`AMODO_SRC`, `VARENA_SRC`); none of that code is shipped.
 
 ## DeepGEMM: DeepSeek (as vendored in vLLM 0.34.0)
-`memory_challenges/serving/deepgemm_interruptible_1d2d.cuh` and `deepgemm_interruptible_sched.cuh` are modified copies
+`challenges/serving/deepgemm_interruptible_1d2d.cuh` and `deepgemm_interruptible_sched.cuh` are modified copies
 of `deep_gemm/impls/sm90_fp8_gemm_1d2d.cuh` (sha256 fe9a88b1…) and `deep_gemm/scheduler/gemm.cuh` (sha256 7b53d5a9…)
 of DeepGEMM 2.8.1 (github.com/deepseek-ai/DeepGEMM) as vendored in vLLM 0.34.0 (`vllm/third_party/deep_gemm/`); the
-modification adds cooperative preemption at tile boundaries. `memory_challenges/serving/deepgemm_patch/*.diff` contain
+modification adds cooperative preemption at tile boundaries. `challenges/serving/deepgemm_patch/*.diff` contain
 upstream lines as context. The vendored copy ships no licence file and its headers carry no notice.
 Licence (upstream `LICENSE`, main branch, read 2026-12-06; vLLM's vendored copy ships none):
 
@@ -148,7 +148,7 @@ SOFTWARE.
 
 ## vLLM
 The serving study runs vLLM 0.34.0 (Apache License 2.0) from its own venv (`POE_VLLM_VENV`) and hooks into it at run
-time (`memory_challenges/serving/serve_vllm_hooks.py`, `pause_vllm.py`); no vLLM code is copied, apart from the
+time (`challenges/serving/serve_vllm_hooks.py`, `pause_vllm.py`); no vLLM code is copied, apart from the
 DeepGEMM files above.
 
 

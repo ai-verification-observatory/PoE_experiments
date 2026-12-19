@@ -1,8 +1,8 @@
 # Prompt corpus
 
 Four public-domain novels, used as prompt text wherever a study runs a model on real input: the decode step of
-[`honest_cost/transform_overhead/`](../../honest_cost/transform_overhead/) (KV-cache prefill and FP8 calibration) and
-the serving load of [`memory_challenges/serving/`](../../memory_challenges/serving/). Prompts are consecutive,
+[`transforms/transform_overhead/`](../../transforms/transform_overhead/) (KV-cache prefill and FP8 calibration) and
+the serving load of [`challenges/serving/`](../../challenges/serving/). Prompts are consecutive,
 non-overlapping slices, so no two sequences share a prefix. Real prose keeps the model in distribution; random token
 ids would time the same but can drive activations somewhere degenerate.
 
